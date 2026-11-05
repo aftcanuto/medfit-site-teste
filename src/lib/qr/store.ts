@@ -48,12 +48,28 @@ export async function readStoreFresh(): Promise<QrStore> {
     `${API()}/v1/edge-config/${id}/item/${STORE_KEY}${qs}`,
     { headers: { Authorization: `Bearer ${token}` }, cache: "no-store" }
   );
-  if (res.status === 404) return {};
+  if (res.status === 404 || res.status === 204) return {};
   if (!res.ok) {
     throw new Error(`Erro ao ler o Edge Config (${res.status}): ${await safeText(res)}`);
   }
-  const body = (await res.json()) as { value?: QrStore };
-  return body?.value ?? {};
+  // Edge Config recém-criado responde sem corpo: trata como lista vazia.
+  const text = (await res.text()).trim();
+  if (!text) return {};
+  let body: unknown;
+  try {
+    body = JSON.parse(text);
+  } catch {
+    throw new Error("Resposta inesperada do Edge Config ao ler os QR codes.");
+  }
+  if (body && typeof body === "object" && "value" in body) {
+    const value = (body as { value?: unknown }).value;
+    return isStore(value) ? value : {};
+  }
+  return isStore(body) ? body : {};
+}
+
+function isStore(v: unknown): v is QrStore {
+  return !!v && typeof v === "object" && !Array.isArray(v);
 }
 
 /** Grava a lista inteira de QR codes. */
