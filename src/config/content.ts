@@ -279,6 +279,7 @@ export const FOOTER = {
       { label: "Início",        href: "/"                },
       { label: "Quem somos",    href: "/sobre-a-medfit"  },
       { label: "Contato",       href: "/contato"         },
+      { label: "Política de agendamento", href: "/politica" },
       // { label: "Serviços MedFit", href: "https://avaliacao.medfit.med.br/catalogo" },  // ← removido temporariamente, descomente para reativar
     ],
   },
