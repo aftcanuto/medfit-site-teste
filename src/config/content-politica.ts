@@ -3,29 +3,48 @@
 
 export const POLITICA = {
   eyebrow: "Política institucional",
-  title: "Política de Agendamento, Cancelamento e Remarcação",
+  title: "Agendamento, cancelamento",
+  titleAccent: "e remarcação",
   subtitle:
-    "Regras para reserva de horário, cancelamento, remarcação e devolução de valores.",
+    "Regras claras para reserva de horário, cancelamento, remarcação e devolução de valores das consultas e avaliações da MedFit.",
+  cta: { label: "Tirar dúvidas no WhatsApp", href: "https://wa.me/5531995995428" },
+
+  resumo: {
+    eyebrow: "Prazos de cancelamento",
+    title: "O que acontece com o sinal",
+    body: "O horário é confirmado com o pagamento de 50% do valor. O prazo do aviso define o destino desse sinal.",
+  },
+
+  regras: {
+    eyebrow: "Política completa",
+    title: "Todas as regras",
+  },
+
+  final: {
+    title: "Ficou com alguma dúvida?",
+    body: "Fale com a gente pelo WhatsApp antes de confirmar o seu horário.",
+    button: { label: "Falar no WhatsApp", href: "https://wa.me/5531995995428" },
+  },
   vigencia: "Vigente a partir de dezembro de 2026",
   pdf: "https://drive.google.com/file/d/1G587JW09CAYEsyR7_D4H5LekcAC8HOQX/view", // ← PDF da política no Drive
 
   // Prazos de cancelamento (cards coloridos)
   prazos: [
     {
-      cor: "#1D9E75",
+      icon: "check",
       prazo: "48 horas ou mais",
       detalhe: "de antecedência",
       regra: "Devolução integral do sinal ou remarcação, à escolha do paciente.",
     },
     {
-      cor: "#E09A2E",
+      icon: "clock",
       prazo: "Entre 48 e 24 horas",
       detalhe: "de antecedência",
       regra:
         "Não há devolução. O sinal é convertido em crédito para uma (1) remarcação, a ser realizada em até 30 dias.",
     },
     {
-      cor: "#C8513A",
+      icon: "x",
       prazo: "Menos de 24 horas",
       detalhe: "ou não comparecimento sem aviso",
       regra: "O sinal não é devolvido nem convertido em crédito.",
@@ -49,9 +68,8 @@ export const POLITICA = {
     },
     {
       titulo: "Cancelamento e remarcação pelo paciente",
-      intro: "Os prazos abaixo são contados em horas corridas, a partir do horário agendado:",
-      mostrarPrazos: true,
       itens: [
+        "Os prazos são contados em horas corridas, a partir do horário agendado: aviso com 48 horas ou mais dá direito à devolução integral do sinal ou à remarcação; aviso entre 48 e 24 horas converte o sinal em crédito para uma remarcação em até 30 dias; aviso com menos de 24 horas ou não comparecimento não gera devolução nem crédito.",
         "3.1. Nos casos de aviso com menos de 24 horas e de não comparecimento, o valor do sinal é retido exclusivamente como compensação pela reserva do horário, que não pôde ser oferecido a outro paciente. Não se trata de cobrança de honorários por atendimento não realizado. Nenhum valor adicional é cobrado além do sinal já pago.",
         "3.2. Atrasos: há tolerância de 15 minutos. Após esse prazo, a MedFit pode remarcar o atendimento caso o tempo restante não permita realizá-lo com a qualidade e a segurança necessárias, aplicando-se a regra de aviso com menos de 24 horas.",
       ],

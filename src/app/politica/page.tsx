@@ -1,10 +1,13 @@
 import Link from "next/link";
-import { MessageCircle, FileDown, ArrowRight } from "lucide-react";
+import {
+  MessageCircle, ArrowRight, FileDown, CalendarCheck, CalendarClock, CalendarX,
+  type LucideIcon,
+} from "lucide-react";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import FloatingWhatsApp from "@/components/ui/FloatingWhatsApp";
+import SubPageCTA from "@/components/subpage/SubPageCTA";
 import { POLITICA } from "@/config/content-politica";
-import { SITE } from "@/config/content";
 
 import type { Metadata } from "next";
 
@@ -30,17 +33,11 @@ export const metadata: Metadata = {
   },
 };
 
-const ZONAS = ["#9AA8A2", "#3E8EC0", "#1D9E75", "#E09A2E", "#C8513A"];
-
-function LinhaZonas() {
-  return (
-    <div className="flex h-[5px]" aria-hidden="true">
-      {ZONAS.map((c) => (
-        <span key={c} className="flex-1" style={{ background: c }} />
-      ))}
-    </div>
-  );
-}
+const ICONS: Record<string, LucideIcon> = {
+  check: CalendarCheck,
+  clock: CalendarClock,
+  x: CalendarX,
+};
 
 export default function Page() {
   const d = POLITICA;
@@ -49,88 +46,144 @@ export default function Page() {
     <>
       <Header />
       <main>
-        {/* HERO */}
+
+        {/* ── HERO ─────────────────────────────────────────── */}
         <section className="relative bg-bege overflow-hidden">
           <div className="absolute inset-0 dot-grid opacity-20 pointer-events-none" />
-          <div className="wrap relative pt-28 pb-12 lg:pt-36 lg:pb-16">
-            <p className="eyebrow mb-4">{d.eyebrow}</p>
-            <h1 className="font-display text-display-lg text-ink leading-[1.12] tracking-[-0.015em] mb-5 max-w-3xl">
-              {d.title}
-            </h1>
-            <div className="w-10 h-[3px] bg-verde rounded-full mb-6" />
-            <p className="text-ink-muted text-lg leading-relaxed max-w-2xl mb-2">{d.subtitle}</p>
-            <p className="text-ink-faint text-sm mb-8">{d.vigencia}</p>
-            <a href={d.pdf} target="_blank" rel="noopener noreferrer"
-               className="btn-ghost inline-flex items-center gap-2">
-              <FileDown size={16} /> Baixar em PDF
-            </a>
-          </div>
-        </section>
-        <LinhaZonas />
+          <div className="absolute top-0 right-0 w-[400px] h-[400px] rounded-full
+                          bg-verde-light blur-[80px] opacity-40 translate-x-1/3 -translate-y-1/4 pointer-events-none" />
 
-        {/* CONTEÚDO */}
-        <section className="bg-white">
-          <div className="wrap py-14 lg:py-20">
-            <div className="max-w-3xl">
-              {d.secoes.map((s, i) => (
-                <div key={s.titulo} className="py-7 border-b border-ink-border last:border-b-0">
-                  <h2 className="font-display text-display-sm text-verde-dark flex items-center gap-3 mb-4">
-                    <span className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-verde
-                                     text-white text-sm font-semibold font-sans shrink-0">
-                      {i + 1}
-                    </span>
-                    {s.titulo}
-                  </h2>
+          <div className="wrap relative pt-28 pb-14 md:pb-20 lg:pt-36 lg:pb-24">
+            <div className="grid lg:grid-cols-[1fr_400px] gap-12 items-center">
 
-                  {s.intro && <p className="text-ink-muted text-[15px] leading-relaxed mb-4">{s.intro}</p>}
+              {/* Texto */}
+              <div>
+                <p className="eyebrow mb-4">{d.eyebrow}</p>
+                <h1 className="font-display text-display text-ink leading-[1.08] tracking-[-0.02em] mb-5">
+                  {d.title}
+                  <br /><span className="text-verde italic">{d.titleAccent}</span>
+                </h1>
+                <div className="w-10 h-[3px] bg-verde rounded-full mb-6" />
+                <p className="text-ink-muted text-[15px] leading-relaxed max-w-md mb-2">{d.subtitle}</p>
+                <p className="text-ink-faint text-[13px] mb-10">{d.vigencia}</p>
+                <div className="flex flex-wrap items-center gap-3">
+                  <Link href={d.cta.href} target="_blank" rel="noopener noreferrer"
+                        className="btn-verde gap-2.5 group text-[14px] px-7 py-4">
+                    <MessageCircle size={17} />
+                    {d.cta.label}
+                    <ArrowRight size={14} className="transition-transform group-hover:translate-x-0.5" />
+                  </Link>
+                  <a href={d.pdf} target="_blank" rel="noopener noreferrer"
+                     className="btn-ghost gap-2 text-[14px] px-6 py-4">
+                    <FileDown size={16} />
+                    Baixar em PDF
+                  </a>
+                </div>
+              </div>
 
-                  {s.mostrarPrazos && (
-                    <div className="grid gap-3 mb-5">
-                      {d.prazos.map((p) => (
-                        <div key={p.prazo}
-                             className="grid sm:grid-cols-[200px_1fr] gap-2 sm:gap-5 items-center
-                                        bg-bege-light rounded-2xl px-5 py-4 border-l-[6px]"
-                             style={{ borderLeftColor: p.cor }}>
-                          <div>
-                            <p className="font-semibold text-ink">{p.prazo}</p>
-                            <p className="text-ink-faint text-xs">{p.detalhe}</p>
+              {/* DESKTOP: card flutuante com o resumo */}
+              <div className="hidden lg:block">
+                <div className="bg-white rounded-5xl p-3 shadow-float">
+                  <div className="rounded-4xl bg-bege-light p-7">
+                    <p className="eyebrow mb-5">Resumo</p>
+                    <div className="space-y-4">
+                      {d.prazos.map((p) => {
+                        const Icon = ICONS[p.icon];
+                        return (
+                          <div key={p.prazo} className="flex gap-3.5">
+                            <div className="flex-shrink-0 w-9 h-9 rounded-xl bg-white flex items-center justify-center">
+                              <Icon size={17} className="text-verde" />
+                            </div>
+                            <div>
+                              <p className="text-ink text-[14px] font-semibold leading-snug">{p.prazo}</p>
+                              <p className="text-ink-muted text-[13px] leading-snug">{p.regra}</p>
+                            </div>
                           </div>
-                          <p className="text-ink-mid text-[15px] leading-relaxed">{p.regra}</p>
-                        </div>
-                      ))}
+                        );
+                      })}
                     </div>
-                  )}
-
-                  <div className="space-y-3">
-                    {s.itens.map((t) => (
-                      <p key={t.slice(0, 40)} className="text-ink-mid text-[15px] leading-relaxed">{t}</p>
-                    ))}
                   </div>
                 </div>
-              ))}
+              </div>
+
             </div>
           </div>
         </section>
 
-        {/* CTA */}
-        <section className="bg-bege">
-          <LinhaZonas />
-          <div className="wrap py-14 lg:py-16 text-center">
-            <h2 className="font-display text-display-sm text-ink mb-3">Ficou com alguma dúvida?</h2>
-            <p className="text-ink-muted text-[15px] mb-7 max-w-xl mx-auto">
-              Fale com a gente pelo WhatsApp antes de confirmar o seu horário.
-            </p>
-            <div className="flex flex-wrap justify-center gap-3">
-              <a href={SITE.whatsapp} target="_blank" rel="noopener noreferrer"
-                 className="btn-verde inline-flex items-center gap-2">
-                <MessageCircle size={16} /> Falar no WhatsApp
-              </a>
-              <Link href="/" className="btn-ghost inline-flex items-center gap-2">
-                Conheça a MedFit <ArrowRight size={16} />
-              </Link>
+        {/* ── PRAZOS ───────────────────────────────────────── */}
+        <section className="py-10 md:py-14 border-t border-bege-mid" style={{ background: "#F5EFE6" }}>
+          <div className="wrap">
+            <div className="mb-8 pb-6 border-b border-bege-dark/40">
+              <p className="eyebrow mb-3">{d.resumo.eyebrow}</p>
+              <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+                <h2 className="font-display text-display-lg text-ink">{d.resumo.title}</h2>
+                <p className="text-ink-muted text-[14px] leading-relaxed max-w-sm lg:text-right">
+                  {d.resumo.body}
+                </p>
+              </div>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              {d.prazos.map((p) => {
+                const Icon = ICONS[p.icon];
+                return (
+                  <div key={p.prazo}
+                       className="group bg-white rounded-2xl border border-ink-border p-6
+                                  hover:border-verde/25 hover:shadow-card hover:-translate-y-0.5
+                                  transition-all duration-200">
+                    <div className="w-10 h-10 rounded-xl bg-verde-light flex items-center justify-center mb-5
+                                    group-hover:bg-verde transition-colors duration-300">
+                      <Icon size={18} className="text-verde group-hover:text-white transition-colors duration-300" />
+                    </div>
+                    <h3 className="font-display text-[1.2rem] font-medium text-ink leading-snug">{p.prazo}</h3>
+                    <p className="text-ink-faint text-[12px] mb-3">{p.detalhe}</p>
+                    <p className="text-ink-muted text-[14px] leading-relaxed">{p.regra}</p>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </section>
+
+        {/* ── REGRAS COMPLETAS ─────────────────────────────── */}
+        <section className="sec-py border-t border-ink-border bg-white">
+          <div className="wrap">
+            <div className="mb-8 pb-6 border-b border-ink-border">
+              <p className="eyebrow mb-3">{d.regras.eyebrow}</p>
+              <h2 className="font-display text-display-lg text-ink">{d.regras.title}</h2>
+            </div>
+            <div>
+              {d.secoes.map((s, i) => {
+                const n = String(i + 1).padStart(2, "0");
+                return (
+                  <div key={s.titulo}
+                       className="group relative flex gap-6 lg:gap-10 py-7 border-b border-ink-border last:border-0">
+                    <span className="hidden md:block absolute right-0 top-6 font-display font-normal
+                                     leading-none select-none pointer-events-none text-[5rem]"
+                          style={{ color: "rgba(0,0,0,0.04)" }} aria-hidden="true">
+                      {n}
+                    </span>
+                    <div className="flex-shrink-0 w-8 pt-0.5">
+                      <span className="font-display text-sm font-semibold text-verde">{n}</span>
+                    </div>
+                    <div className="flex-1 max-w-2xl">
+                      <h3 className="font-display text-[1.2rem] font-medium text-ink mb-2.5 leading-snug
+                                     group-hover:text-verde transition-colors duration-300">
+                        {s.titulo}
+                      </h3>
+                      <div className="space-y-2.5">
+                        {s.itens.map((t) => (
+                          <p key={t.slice(0, 40)} className="text-ink-muted text-[14px] leading-relaxed">{t}</p>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        <SubPageCTA {...d.final} />
       </main>
       <Footer />
       <FloatingWhatsApp />
