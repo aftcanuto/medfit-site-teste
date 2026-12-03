@@ -63,7 +63,7 @@ export const POLITICA = {
       itens: [
         "2.1. O horário é reservado com exclusividade para o paciente. Por isso, o agendamento só é confirmado após o pagamento antecipado de 50% (cinquenta por cento) do valor do atendimento, a título de sinal (arras), nos termos dos arts. 417 a 420 do Código Civil.",
         "2.2. O valor do sinal é integralmente abatido do total do atendimento. O saldo restante é pago no dia do atendimento.",
-        "2.3. Antes do pagamento, o paciente recebe esta política e confirma sua leitura e concordância por escrito (por exemplo, respondendo “Li e concordo” pelo canal oficial de atendimento). Sem essa confirmação, o horário não é reservado.",
+        "2.3. Antes do pagamento, o paciente recebe esta política. Ao efetuar o pagamento do sinal, o paciente declara ter lido e concordado com todos os seus termos.",
       ],
     },
     {
