@@ -26,7 +26,7 @@ export const POLITICA = {
     button: { label: "Falar no WhatsApp", href: "https://wa.me/5531995995428" },
   },
   vigencia: "Vigente a partir de dezembro de 2026",
-  pdf: "https://drive.google.com/file/d/1G587JW09CAYEsyR7_D4H5LekcAC8HOQX/view", // ← PDF da política no Drive
+  pdf: "/politica-medfit.pdf", // ← PDF em public/politica-medfit.pdf (substitua o arquivo ao atualizar)
 
   // Prazos de cancelamento (cards coloridos)
   prazos: [
