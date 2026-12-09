@@ -22,7 +22,15 @@
    ],
    [
     "O teste pode ser feito fora do consultório?",
-    "Sim. O equipamento é portátil e o teste pode ser feito na sua academia ou em casa. Consulte condições pelo WhatsApp."
+    "Sim. O equipamento é portátil e o teste pode ser feito na sua academia ou em casa. Há taxa de deslocamento, exceto em alguns bairros da Pampulha: consulte pelo WhatsApp."
+   ],
+   [
+    "Atendem convênio?",
+    "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
+   ],
+   [
+    "Quais as formas de pagamento?",
+    "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
    ]
   ]
  },
@@ -42,6 +50,10 @@
    [
     "Preciso fazer a avaliação física também?",
     "Não é obrigatório. Quando faz sentido para o seu objetivo, os dois atendimentos se complementam."
+   ],
+   [
+    "Atendem crianças e adolescentes?",
+    "Sim. Consultas médicas, atestados para a prática esportiva e antropometria a partir de 2 anos. Os demais serviços, a partir de 12 anos."
    ]
   ]
  },
@@ -59,8 +71,12 @@
     "Porque o peso sozinho não mostra se você perdeu massa adiposa ou massa muscular."
    ],
    [
-    "De quanto em quanto tempo há reavaliação?",
-    "A frequência é definida no seu plano, conforme a sua evolução."
+    "Como é o acompanhamento?",
+    "Durante 30 dias após a consulta, você tira dúvidas direto pelo WhatsApp, sem limite. O primeiro retorno é online. Depois, é agendada uma nova consulta de continuidade."
+   ],
+   [
+    "Preciso levar exames?",
+    "Não é obrigatório. Mas, se tiver exames recentes, leve: isso adianta o tratamento."
    ]
   ]
  },
@@ -74,12 +90,16 @@
     "Quanto antes, melhor: assim há tempo para avaliar, treinar e reavaliar antes da data do TAF."
    ],
    [
-    "O ECG é feito na hora?",
-    "Sim. O eletrocardiograma é realizado na própria consulta."
+    "O que levar na consulta do atestado para o TAF?",
+    "Nada. O edital é informado na hora de marcar. A Dra. Denise faz a consulta clínica e o eletrocardiograma (ECG)."
    ],
    [
-    "Atendem outros concursos?",
-    "Sim. Envie o edital pelo WhatsApp e orientamos conforme as exigências."
+    "O ECG e o atestado saem na hora?",
+    "Sim. O ECG é feito na consulta e o atestado sai no mesmo dia."
+   ],
+   [
+    "Para quais concursos vocês emitem o atestado?",
+    "Para todos os concursos de Belo Horizonte e da Região Metropolitana, como PMMG, Polícia Civil, Corpo de Bombeiros, Guarda Municipal e Polícia Penal."
    ]
   ]
  },
@@ -89,12 +109,44 @@
   "description": "Teste de VO₂máx com ventilometria esportiva: limiares 1 e 2, VAM, zonas de treino e cartão de configuração do relógio. Pampulha, BH.",
   "faq": [
    [
+    "O que o teste entrega?",
+    "Os resultados de VO₂máx, limiares 1 e 2, VAM, frequência cardíaca de pico e recuperação da frequência cardíaca, com as suas zonas de treino de Z1 a Z5. Você também recebe um cartão virtual de configuração do relógio e um guia de interpretação do exame."
+   ],
+   [
     "O teste é só para quem compete?",
     "Não. Começa leve e a intensidade sobe aos poucos, no ritmo de cada avaliado."
    ],
    [
+    "Preciso de algum preparo?",
+    "Evite treino pesado no dia anterior e no dia do teste. Não use estimulantes, como cafeína e pré-treino, no dia anterior nem no dia do teste. Não faça refeições pesadas nas 2 horas antes do teste."
+   ],
+   [
+    "O que devo vestir?",
+    "Roupas leves e tênis, de preferência o de corrida."
+   ],
+   [
+    "Quanto tempo dura?",
+    "Cerca de 30 minutos no total. O tempo na esteira varia conforme o condicionamento de cada avaliado."
+   ],
+   [
+    "Preciso de consulta médica ou ECG antes?",
+    "Na maioria dos casos, não. Antes do teste fazemos uma anamnese com o questionário PAR-Q e medimos pressão arterial, frequência cardíaca e oximetria em repouso. Em casos específicos, o teste é agendado junto com a médica da equipe."
+   ],
+   [
+    "Quem não deve fazer o teste?",
+    "O teste não é realizado em caso de pressão arterial descontrolada, dor no peito instável (angina instável), arritmias graves, gestação, doença aguda ou infecção recente, como febre ou infecção respiratória. Precisa de liberação médica antes quem tem fatores de risco ou doenças crônicas, como hipertensão, diabetes, colesterol alto ou histórico familiar precoce de problemas cardíacos, ou histórico cardíaco, como infarto prévio, stent, cirurgia cardíaca, sopro ou arritmia em acompanhamento."
+   ],
+   [
+    "Em quanto tempo recebo o laudo?",
+    "Em até 2 dias úteis, por WhatsApp ou e-mail. Quando há outras avaliações junto, em até 5 dias úteis."
+   ],
+   [
     "De quanto em quanto tempo refazer?",
-    "Em geral a cada ciclo de treino, por volta de 2 a 3 meses."
+    "A cada ciclo de treinamento, por volta de 12 semanas. É o tempo que o corpo leva para as adaptações metabólicas e fisiológicas."
+   ],
+   [
+    "Posso fazer o teste na minha academia ou em casa?",
+    "Sim, o equipamento é portátil. Há taxa de deslocamento, exceto em alguns bairros da Pampulha: consulte pelo WhatsApp. Na academia, você pede autorização antes. A maioria libera sem custo, mas, se a academia cobrar alguma taxa, ela fica por conta do avaliado."
    ]
   ]
  },
@@ -104,16 +156,20 @@
   "description": "Avaliação física completa: composição corporal, força, potência e resistência muscular, flexibilidade, VO₂máx e biomecânica da corrida, na Pampulha, BH.",
   "faq": [
    [
-    "Quanto tempo dura a avaliação?",
-    "Depende das avaliações escolhidas. Informamos a duração no agendamento."
+    "Quanto tempo dura a avaliação física completa?",
+    "Cerca de 2 horas."
    ],
    [
-    "Preciso de preparo?",
-    "Você recebe as orientações de preparo no agendamento."
+    "Que roupa usar?",
+    "O ideal é roupa de banho (sunga ou biquíni). Também pode ser com roupa leve de atividade física: short para homens, short e top para mulheres. No dia, não passe creme nem hidratante no corpo."
    ],
    [
-    "Recebo os resultados por escrito?",
-    "Sim. Cada avaliação gera um relatório próprio."
+    "Como é a análise biomecânica da corrida?",
+    "É feita na esteira. Traga o tênis que você usa nos treinos."
+   ],
+   [
+    "Em quanto tempo recebo os resultados?",
+    "Cada avaliação gera um relatório próprio, enviado em até 5 dias úteis por WhatsApp ou e-mail."
    ]
   ]
  },
@@ -126,7 +182,7 @@
  "contato": {
   "route": "/contato/",
   "title": "Contato e Agendamento em Belo Horizonte",
-  "description": "Agende pelo WhatsApp (31) 99599-5428. Seg a sex 7h–22h e sáb 7h–13h, somente com agendamento. Av. Antônio Abrahão Caram, 620, sala 203, Pampulha.",
+  "description": "Agende pelo WhatsApp (31) 99599-5428. Seg a sex 7h–22h e sáb 7h–13h, somente com agendamento. Av. Antônio Abrahão Caram, 620, sala 203, São José (Pampulha).",
   "faq": [
    [
     "Como funciona o agendamento?",
@@ -135,6 +191,18 @@
    [
     "Atendem online?",
     "Sim, consultas médicas podem ser online, conforme o caso."
+   ],
+   [
+    "Atendem convênio?",
+    "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
+   ],
+   [
+    "Quais as formas de pagamento?",
+    "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
+   ],
+   [
+    "Atendem crianças e adolescentes?",
+    "Sim. Consultas médicas, atestados para a prática esportiva e antropometria a partir de 2 anos. Os demais serviços, a partir de 12 anos."
    ]
   ]
  }
