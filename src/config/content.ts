@@ -23,7 +23,7 @@ export const SITE = {
   },
   hours: [
     { days: "Segunda a Sexta", time: "7h às 22h, mediante agendamento" },
-    { days: "Sábado", time: "7h às 13h, mediante agendamento" },
+    { days: "Sábado, domingo e feriados", time: "7h às 13h, mediante agendamento" },
   ],
 };
 

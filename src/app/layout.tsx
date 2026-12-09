@@ -65,7 +65,7 @@ const jsonLd = {
   areaServed: { "@type": "City", name: "Belo Horizonte" },
   openingHoursSpecification: [
     { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "07:00", closes: "22:00" },
-    { "@type": "OpeningHoursSpecification", dayOfWeek: "Saturday", opens: "07:00", closes: "13:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Saturday", "Sunday", "PublicHolidays"], opens: "07:00", closes: "13:00" },
   ],
   sameAs: [SITE.instagram],
   knowsAbout: [
