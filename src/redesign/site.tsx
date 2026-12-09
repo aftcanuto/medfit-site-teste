@@ -16,7 +16,7 @@ const ORG_ID = `${SITE.url}/#medfit`;
 
 export const HOME_TITLE = "MedFit — Medicina, Avaliação Física e Performance em BH";
 export const HOME_DESCRIPTION =
-  "Medicina e fisiologia do exercício na Pampulha, BH: consulta médica, emagrecimento, atestado para TAF com ECG, teste de VO₂máx e avaliação física. Somente com agendamento.";
+  "Medicina e fisiologia do exercício na Pampulha, BH: saúde metabólica e hormonal, emagrecimento, avaliação médica para a prática esportiva, atestado para TAF com ECG, teste de VO₂máx e avaliação física.";
 
 export function pageMetadata(key: PageKey): Metadata {
   const m = META[key];

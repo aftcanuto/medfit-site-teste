@@ -72,6 +72,8 @@ const jsonLd = {
     "Atestado médico de aptidão física para TAF",
     "Eletrocardiograma",
     "Emagrecimento",
+    "Saúde metabólica e hormonal",
+    "Avaliação médica para a prática esportiva",
   ],
   employee: [{ "@id": `${SITE.url}/#denise` }, { "@id": `${SITE.url}/#andre` }],
 };
