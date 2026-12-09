@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /loja/
 
-Sitemap: https://medfit.med.br/sitemap.xml
+Sitemap: https://www.medfit.med.br/sitemap.xml

@@ -6,7 +6,7 @@
 export const SITE = {
   name: "MedFit",
   fullName: "MedFit Saúde e Bem-estar",
-  url: "https://medfit.med.br",
+  url: "https://www.medfit.med.br",
   description: "Medicina e fisiologia do exercício na Pampulha, em Belo Horizonte: consulta médica com foco em saúde metabólica e hormonal, emagrecimento, avaliação médica para a prática esportiva, atestado para TAF com ECG, teste de VO₂máx e avaliação física completa.",
   whatsapp: "https://wa.me/5531995995428",
   instagram: "https://instagram.com/medfitsaude",

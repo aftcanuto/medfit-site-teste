@@ -5,13 +5,13 @@
 Responsável técnica: Dra. Denise Nunes Lacerda, médica, CRM-MG 109474. Fisiologista: André Canuto.
 
 ## Serviços
-- [Medicina](https://medfit.med.br/medicina/): consulta médica com foco em saúde metabólica e hormonal, emagrecimento, avaliação médica para a prática esportiva e atestado de aptidão física para TAF, com eletrocardiograma (ECG) na consulta.
-- [Emagrecimento](https://medfit.med.br/emagrecimento/): avaliação médica, composição corporal e acompanhamento.
-- [TAF e performance](https://medfit.med.br/performance/): atestado médico de aptidão física para concursos (PMMG, Polícia Civil, Bombeiros, Guarda Municipal, Polícia Penal) e preparação física.
-- [Teste de VO₂máx](https://medfit.med.br/vo2/): ventilometria esportiva em esteira com limiares 1 e 2, VO₂máx, VAM, FC pico e zonas de treino Z1 a Z5. Equipamento portátil: no consultório, na academia ou em casa.
-- [Avaliação física completa](https://medfit.med.br/avaliacao/): composição corporal (massa muscular, adiposa e óssea), força, potência e resistência muscular, flexibilidade, VO₂máx e biomecânica da corrida.
+- [Medicina](https://www.medfit.med.br/medicina/): consulta médica com foco em saúde metabólica e hormonal, emagrecimento, avaliação médica para a prática esportiva e atestado de aptidão física para TAF, com eletrocardiograma (ECG) na consulta.
+- [Emagrecimento](https://www.medfit.med.br/emagrecimento/): avaliação médica, composição corporal e acompanhamento.
+- [TAF e performance](https://www.medfit.med.br/performance/): atestado médico de aptidão física para concursos (PMMG, Polícia Civil, Bombeiros, Guarda Municipal, Polícia Penal) e preparação física.
+- [Teste de VO₂máx](https://www.medfit.med.br/vo2/): ventilometria esportiva em esteira com limiares 1 e 2, VO₂máx, VAM, FC pico e zonas de treino Z1 a Z5. Equipamento portátil: no consultório, na academia ou em casa.
+- [Avaliação física completa](https://www.medfit.med.br/avaliacao/): composição corporal (massa muscular, adiposa e óssea), força, potência e resistência muscular, flexibilidade, VO₂máx e biomecânica da corrida.
 
 ## Mais
-- [Quem somos](https://medfit.med.br/sobre-a-medfit/)
-- [Contato e agendamento](https://medfit.med.br/contato/)
-- [Política de agendamento](https://medfit.med.br/politica/)
+- [Quem somos](https://www.medfit.med.br/sobre-a-medfit/)
+- [Contato e agendamento](https://www.medfit.med.br/contato/)
+- [Política de agendamento](https://www.medfit.med.br/politica/)
