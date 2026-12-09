@@ -22,8 +22,8 @@ export const SITE = {
     mapsEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4451.1937536590885!2d-43.969530724016316!3d-19.861594536183574!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa6905ed747423b%3A0x839b3eccc775b2b0!2sAv.%20Ant%C3%B4nio%20Abrah%C3%A3o%20Caram%2C%20620%20-%20Pampulha%2C%20Belo%20Horizonte%20-%20MG%2C%2031275-000!5e1!3m2!1spt-BR!2sbr!4v1782315678283!5m2!1spt-BR!2sbr",
   },
   hours: [
-    { days: "Segunda a Sexta", time: "Mediante agendamento a partir das 17h" },
-    { days: "Sábado e Domingo", time: "Mediante agendamento de 08h às 12h" },
+    { days: "Segunda a Sexta", time: "7h às 22h, mediante agendamento" },
+    { days: "Sábado", time: "7h às 13h, mediante agendamento" },
   ],
 };
 
