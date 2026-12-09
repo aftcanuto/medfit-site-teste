@@ -37,6 +37,10 @@ def rewrite(html: str) -> str:
     html = html.replace('href="https://www.medfit.med.br/politica/"', 'href="/politica/"')
     html = html.replace('href="https://www.medfit.med.br"', 'href="/"')
     html = re.sub(r'<span class="tag"[^>]*>Prévia · página privada</span>\s*', "", html)
+    # marco <main> (acessibilidade/SEO): do topo da página até o rodapé
+    n = html.find("</nav>"); h = html.find("<header", n); f = html.find("<footer")
+    if n > 0 and h > 0 and f > h:
+        html = html[:h] + "<main>" + html[h:f] + "</main>" + html[f:]
     return html
 
 def fill(html: str, el_id: str, inner: str) -> str:
