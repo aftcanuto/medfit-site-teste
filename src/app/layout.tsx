@@ -9,6 +9,9 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
+  verification: {
+    other: { "msvalidate.01": "ECD793D6225D0CFE628E16AC1778EB22" },
+  },
   title: {
     default: HOME_TITLE,
     template: `%s | ${SITE.name}`,
