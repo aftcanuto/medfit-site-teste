@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
-import "./globals.css";
+import type { Metadata, Viewport } from "next";
 import { SITE } from "@/config/content";
+import { HOME_TITLE, HOME_DESCRIPTION } from "@/redesign/site";
 
-const HOME_TITLE = "MedFit — Medicina, Avaliação Física e Performance em BH";
-const HOME_DESCRIPTION =
-  "Medicina, avaliação física, emagrecimento, performance e teste de VO₂máx em Belo Horizonte. Agende sua avaliação e cuide da sua saúde com dados.";
+export const viewport: Viewport = {
+  themeColor: "#F0EAE0",
+  viewportFit: "cover",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -13,16 +14,6 @@ export const metadata: Metadata = {
     template: `%s | ${SITE.name}`,
   },
   description: HOME_DESCRIPTION,
-  keywords: [
-    "avaliação física belo horizonte",
-    "medicina do exercício",
-    "performance esportiva",
-    "avaliação funcional",
-    "TAF",
-    "atestado médico de aptidão física",
-    "atestado médico de aptidão física PMMG",
-    "medfit",
-  ],
   alternates: {
     canonical: "/",
   },
@@ -33,24 +24,26 @@ export const metadata: Metadata = {
     siteName: SITE.fullName,
     locale: "pt_BR",
     type: "website",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "MedFit Saúde e Bem-estar" }],
+    images: [{ url: "/og/home.jpg", width: 1200, height: 630, alt: "MedFit Saúde e Bem-estar" }],
   },
   twitter: {
     card: "summary_large_image",
     title: HOME_TITLE,
     description: HOME_DESCRIPTION,
-    images: ["/og.png"],
+    images: ["/og/home.jpg"],
   },
 };
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "MedicalBusiness",
+  "@id": `${SITE.url}/#medfit`,
   name: SITE.fullName,
   alternateName: SITE.name,
   description: SITE.description,
-  url: SITE.url,
-  image: `${SITE.url}/og.png`,
+  url: `${SITE.url}/`,
+  logo: `${SITE.url}/midia/img/logo-v.png`,
+  image: `${SITE.url}/og/home.jpg`,
   telephone: SITE.whatsapp.replace("https://wa.me/", "+"),
   email: SITE.email,
   address: {
@@ -66,18 +59,21 @@ const jsonLd = {
     latitude: -19.861594536183574,
     longitude: -43.969530724016316,
   },
-  areaServed: "Belo Horizonte",
+  areaServed: { "@type": "City", name: "Belo Horizonte" },
   sameAs: [SITE.instagram],
-  makesOffer: {
-    "@type": "Offer",
-    itemOffered: {
-      "@type": "Service",
-      name: "Atestado Médico de Aptidão Física para TAF",
-      description:
-        "Atestado médico de aptidão física exigido pelo edital do TAF (Teste de Aptidão Física) para concursos como PMMG, Polícia Civil, Corpo de Bombeiro Militar, Guarda Municipal e Polícia Penal.",
-      url: `${SITE.url}/performance/`,
-    },
-  },
+  knowsAbout: [
+    "Teste de VO₂máx",
+    "Ventilometria esportiva",
+    "Limiares ventilatórios",
+    "Zonas de treino",
+    "Avaliação física",
+    "Composição corporal",
+    "Biomecânica da corrida",
+    "Atestado médico de aptidão física para TAF",
+    "Eletrocardiograma",
+    "Emagrecimento",
+  ],
+  employee: [{ "@id": `${SITE.url}/#denise` }, { "@id": `${SITE.url}/#andre` }],
 };
 
 export default function RootLayout({
@@ -85,6 +81,14 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="pt-BR">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700;1,800&display=swap"
+        />
+      </head>
       <body>
         <script
           type="application/ld+json"

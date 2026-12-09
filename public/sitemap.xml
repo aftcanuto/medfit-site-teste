@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://medfit.med.br/</loc></url>
-  <url><loc>https://medfit.med.br/medicina/</loc></url>
-  <url><loc>https://medfit.med.br/emagrecimento/</loc></url>
-  <url><loc>https://medfit.med.br/performance/</loc></url>
-  <url><loc>https://medfit.med.br/vo2/</loc></url>
-  <url><loc>https://medfit.med.br/avaliacao/</loc></url>
-  <url><loc>https://medfit.med.br/sobre-a-medfit/</loc></url>
-  <url><loc>https://medfit.med.br/contato/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://medfit.med.br/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://medfit.med.br/medicina/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://medfit.med.br/emagrecimento/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://medfit.med.br/performance/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://medfit.med.br/vo2/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://medfit.med.br/avaliacao/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://medfit.med.br/sobre-a-medfit/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://medfit.med.br/contato/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://medfit.med.br/politica/</loc><lastmod>2026-12-09</lastmod></url>
 </urlset>

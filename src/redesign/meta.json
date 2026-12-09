@@ -1,0 +1,141 @@
+{
+ "home": {
+  "route": "/",
+  "title": "MedFit · Nova home (prévia)",
+  "description": "",
+  "faq": [
+   [
+    "Preciso fazer consulta médica e avaliação física?",
+    "Não necessariamente. Você pode começar por qualquer um dos dois. Quando faz sentido para o seu objetivo, os dois atendimentos se complementam."
+   ],
+   [
+    "O teste de VO₂máx é só para quem compete?",
+    "Não. O teste começa leve e a intensidade sobe aos poucos, no ritmo de cada avaliado. Serve para quem quer cuidar da saúde, para quem está começando e para quem se prepara para provas."
+   ],
+   [
+    "O emagrecimento sempre envolve medicação?",
+    "Não. A conduta é definida após avaliação médica individual, considerando a sua saúde, a sua rotina e os seus objetivos."
+   ],
+   [
+    "Vocês emitem atestado para o TAF e para a prática esportiva?",
+    "Sim. A Dra. Denise emite o atestado médico de aptidão física exigido em editais e o atestado para a prática esportiva. O eletrocardiograma (ECG) é realizado na própria consulta."
+   ],
+   [
+    "O teste pode ser feito fora do consultório?",
+    "Sim. O equipamento é portátil e o teste pode ser feito na sua academia ou em casa. Consulte condições pelo WhatsApp."
+   ]
+  ]
+ },
+ "medicina": {
+  "route": "/medicina/",
+  "title": "Medicina em Belo Horizonte",
+  "description": "Consulta médica, emagrecimento, avaliação para a prática esportiva e atestado para TAF com eletrocardiograma, na Pampulha, em Belo Horizonte. Agende na MedFit.",
+  "faq": [
+   [
+    "A consulta pode ser online?",
+    "Sim. A consulta pode ser presencial ou online, conforme o caso. Exames como o ECG são feitos presencialmente."
+   ],
+   [
+    "O atestado para TAF inclui ECG?",
+    "Sim. O eletrocardiograma é realizado na própria consulta."
+   ],
+   [
+    "Preciso fazer a avaliação física também?",
+    "Não é obrigatório. Quando faz sentido para o seu objetivo, os dois atendimentos se complementam."
+   ]
+  ]
+ },
+ "emagrecimento": {
+  "route": "/emagrecimento/",
+  "title": "Emagrecimento com Acompanhamento Médico em BH",
+  "description": "Emagrecimento com avaliação médica, composição corporal e acompanhamento contínuo, preservando massa muscular. Na Pampulha, em Belo Horizonte.",
+  "faq": [
+   [
+    "O emagrecimento sempre envolve medicação?",
+    "Não. A conduta é definida após avaliação médica individual."
+   ],
+   [
+    "Por que medir a composição corporal?",
+    "Porque o peso sozinho não mostra se você perdeu massa adiposa ou massa muscular."
+   ],
+   [
+    "De quanto em quanto tempo há reavaliação?",
+    "A frequência é definida no seu plano, conforme a sua evolução."
+   ]
+  ]
+ },
+ "performance": {
+  "route": "/performance/",
+  "title": "TAF e Performance Esportiva em Belo Horizonte",
+  "description": "Atestado médico de aptidão física para TAF com ECG (PMMG, Polícia Civil, Bombeiros, Guarda Municipal, Polícia Penal) e avaliação de performance em BH.",
+  "faq": [
+   [
+    "Quanto tempo antes da prova devo começar?",
+    "Quanto antes, melhor: assim há tempo para avaliar, treinar e reavaliar antes da data do TAF."
+   ],
+   [
+    "O ECG é feito na hora?",
+    "Sim. O eletrocardiograma é realizado na própria consulta."
+   ],
+   [
+    "Atendem outros concursos?",
+    "Sim. Envie o edital pelo WhatsApp e orientamos conforme as exigências."
+   ]
+  ]
+ },
+ "vo2": {
+  "route": "/vo2/",
+  "title": "Teste de VO₂máx em Belo Horizonte",
+  "description": "Teste de VO₂máx com ventilometria esportiva: limiares 1 e 2, VAM, zonas de treino e cartão de configuração do relógio. Pampulha, BH.",
+  "faq": [
+   [
+    "O teste é só para quem compete?",
+    "Não. Começa leve e a intensidade sobe aos poucos, no ritmo de cada avaliado."
+   ],
+   [
+    "De quanto em quanto tempo refazer?",
+    "Em geral a cada ciclo de treino, por volta de 2 a 3 meses."
+   ]
+  ]
+ },
+ "avaliacao": {
+  "route": "/avaliacao/",
+  "title": "Avaliação Física Completa em Belo Horizonte",
+  "description": "Avaliação física completa: composição corporal, força, potência e resistência muscular, flexibilidade, VO₂máx e biomecânica da corrida, na Pampulha, BH.",
+  "faq": [
+   [
+    "Quanto tempo dura a avaliação?",
+    "Depende das avaliações escolhidas. Informamos a duração no agendamento."
+   ],
+   [
+    "Preciso de preparo?",
+    "Você recebe as orientações de preparo no agendamento."
+   ],
+   [
+    "Recebo os resultados por escrito?",
+    "Sim. Cada avaliação gera um relatório próprio."
+   ]
+  ]
+ },
+ "sobre": {
+  "route": "/sobre-a-medfit/",
+  "title": "Quem Somos: Medicina e Fisiologia do Exercício",
+  "description": "Conheça a MedFit: medicina e fisiologia do exercício juntas, com Dra. Denise Lacerda e André Canuto, na Pampulha, em Belo Horizonte.",
+  "faq": []
+ },
+ "contato": {
+  "route": "/contato/",
+  "title": "Contato e Agendamento em Belo Horizonte",
+  "description": "Agende pelo WhatsApp (31) 99599-5428. Atendimento somente com agendamento, inclusive fins de semana. Av. Antônio Abrahão Caram, 620, sala 203, Pampulha.",
+  "faq": [
+   [
+    "Como funciona o agendamento?",
+    "O horário é confirmado conforme a política de agendamento, com sinal para reservar."
+   ],
+   [
+    "Atendem online?",
+    "Sim, consultas médicas podem ser online, conforme o caso."
+   ]
+  ]
+ }
+}

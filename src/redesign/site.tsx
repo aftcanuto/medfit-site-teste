@@ -1,0 +1,136 @@
+// ============================================================
+// NOVO SITE (identidade com as barras de zonas)
+// O visual de cada página fica em src/redesign/pages/<pagina>.html,
+// gerado por scripts/redesign/convert.py a partir do protótipo.
+// Aqui ficam os metadados (Google, redes sociais) e os dados
+// estruturados (schema.org) que Google, ChatGPT e Claude leem.
+// ============================================================
+import fs from "node:fs";
+import path from "node:path";
+import type { Metadata } from "next";
+import { SITE } from "@/config/content";
+import META from "./meta.json";
+
+export type PageKey = keyof typeof META;
+const ORG_ID = `${SITE.url}/#medfit`;
+
+export const HOME_TITLE = "MedFit — Medicina, Avaliação Física e Performance em BH";
+export const HOME_DESCRIPTION =
+  "Medicina e fisiologia do exercício na Pampulha, BH: consulta médica, emagrecimento, atestado para TAF com ECG, teste de VO₂máx e avaliação física. Somente com agendamento.";
+
+export function pageMetadata(key: PageKey): Metadata {
+  const m = META[key];
+  const isHome = key === "home";
+  const title = isHome ? HOME_TITLE : m.title;
+  const description = isHome ? HOME_DESCRIPTION : m.description;
+  const full = isHome ? HOME_TITLE : `${m.title} | ${SITE.name}`;
+  const image = { url: `/og/${key}.jpg`, width: 1200, height: 630, alt: full };
+  return {
+    title: isHome ? { absolute: HOME_TITLE } : title,
+    description,
+    alternates: { canonical: m.route },
+    openGraph: {
+      title: full,
+      description,
+      url: m.route,
+      siteName: SITE.fullName,
+      locale: "pt_BR",
+      type: "website",
+      images: [image],
+    },
+    twitter: { card: "summary_large_image", title: full, description, images: [image.url] },
+  };
+}
+
+const abs = (route: string) => `${SITE.url}${route}`;
+
+function breadcrumb(key: PageKey) {
+  const m = META[key];
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Início", item: abs("/") },
+      { "@type": "ListItem", position: 2, name: m.title, item: abs(m.route) },
+    ],
+  };
+}
+
+function faqPage(key: PageKey) {
+  const faq = META[key].faq as string[][];
+  if (!faq.length) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map(([q, a]) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
+  };
+}
+
+function service(key: PageKey, name: string, serviceType: string) {
+  const m = META[key];
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name,
+    serviceType,
+    description: m.description,
+    url: abs(m.route),
+    areaServed: { "@type": "City", name: "Belo Horizonte" },
+    provider: { "@id": ORG_ID },
+  };
+}
+
+export const DENISE = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": `${SITE.url}/#denise`,
+  name: "Denise Nunes Lacerda",
+  honorificPrefix: "Dra.",
+  jobTitle: "Médica",
+  identifier: { "@type": "PropertyValue", propertyID: "CRM-MG", value: "109474" },
+  worksFor: { "@id": ORG_ID },
+};
+export const ANDRE = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": `${SITE.url}/#andre`,
+  name: "André Canuto",
+  jobTitle: "Fisiologista",
+  worksFor: { "@id": ORG_ID },
+  sameAs: ["https://instagram.com/canuto.saude"],
+};
+
+const SERVICES: Partial<Record<PageKey, [string, string]>> = {
+  medicina: ["Consulta médica e atestados", "Consulta médica"],
+  emagrecimento: ["Emagrecimento com acompanhamento médico", "Acompanhamento médico para emagrecimento"],
+  performance: ["Atestado médico de aptidão física para TAF e preparação física", "Atestado médico de aptidão física"],
+  vo2: ["Teste de VO₂máx com ventilometria esportiva", "Teste de esforço com ventilometria"],
+  avaliacao: ["Avaliação física completa", "Avaliação física"],
+};
+
+export function schemas(key: PageKey): object[] {
+  const out: object[] = [];
+  if (key !== "home") out.push(breadcrumb(key));
+  const s = SERVICES[key];
+  if (s) out.push(service(key, s[0], s[1]));
+  if (key === "sobre") out.push(DENISE, ANDRE);
+  const f = faqPage(key);
+  if (f) out.push(f);
+  return out;
+}
+
+export function RedesignPage({ name }: { name: PageKey }) {
+  const html = fs.readFileSync(path.join(process.cwd(), "src/redesign/pages", `${name}.html`), "utf8");
+  return (
+    <>
+      {schemas(name).map((s, i) => (
+        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }} />
+      ))}
+      <div id="medfit" dangerouslySetInnerHTML={{ __html: html }} />
+    </>
+  );
+}
