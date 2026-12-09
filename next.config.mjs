@@ -20,6 +20,12 @@ const nextConfig = {
   async headers() {
     return [
       {
+        // Fotos, vídeos e imagens de compartilhamento: 1 dia no navegador.
+        // Ao trocar uma foto com o mesmo nome, quem já visitou vê a nova em até 1 dia.
+        source: "/:dir(midia|og)/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
+      },
+      {
         // QR codes e painel nunca aparecem no Google
         source: "/qrcode/:path*",
         headers: [

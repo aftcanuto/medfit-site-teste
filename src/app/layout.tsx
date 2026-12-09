@@ -51,7 +51,7 @@ const jsonLd = {
   email: SITE.email,
   address: {
     "@type": "PostalAddress",
-    streetAddress: `${SITE.address.street}, ${SITE.address.complement}`,
+    streetAddress: `${SITE.address.street}, ${SITE.address.complement}, São José (Pampulha)`,
     addressLocality: SITE.address.city,
     addressRegion: SITE.address.state,
     postalCode: SITE.address.cep,
