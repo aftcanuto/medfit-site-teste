@@ -98,8 +98,10 @@ export const ANDRE = {
   "@context": "https://schema.org",
   "@type": "Person",
   "@id": `${SITE.url}/#andre`,
-  name: "André Canuto",
+  name: "André Felipe Teixeira Canuto",
+  alternateName: "André Canuto",
   jobTitle: "Fisiologista",
+  identifier: { "@type": "PropertyValue", propertyID: "CREF-MG", value: "063968-G/MG" },
   worksFor: { "@id": ORG_ID },
   sameAs: ["https://instagram.com/canuto.saude"],
 };

@@ -284,7 +284,7 @@ export const FOOTER = {
     ],
   },
   legal: "MedFit Saúde e Bem-estar · Belo Horizonte, MG",
-  responsavelTecnico: "Responsável técnica: Dra. Denise Nunes Lacerda — CRM-MG 109474",  // ← editar responsável técnico
+  responsavelTecnico: "Responsável técnica: Dra. Denise Nunes Lacerda — CRM-MG 109474 · Fisiologista: André Felipe Teixeira Canuto — CREF 063968-G/MG",  // ← editar responsável técnico
 };
 
 
@@ -315,7 +315,7 @@ Por isso, transformamos informações clínicas e físicas em orientações clar
     title:   "Como surgiu a MedFit",
     body:    `A MedFit foi idealizada pelo casal Denise e André a partir de uma inquietação em comum: muitas pessoas recebem diagnósticos, prescrições e planos de treinamento sem compreender verdadeiramente o que está acontecendo com sua saúde ou por que determinada conduta foi indicada.
 
-Denise é médica, com formação continuada em Endocrinologia e Medicina do Esporte. André é educador físico, com formação continuada em Fisiologia do Exercício. A união desses conhecimentos permite observar cada pessoa de maneira mais ampla, conectando saúde clínica, capacidade física, rotina, objetivos e movimento.`,
+Denise é médica, com formação continuada em Endocrinologia e Medicina do Esporte. André é profissional de Educação Física (CREF 063968-G/MG), com formação continuada em Fisiologia do Exercício. A união desses conhecimentos permite observar cada pessoa de maneira mais ampla, conectando saúde clínica, capacidade física, rotina, objetivos e movimento.`,
     photo1:  { src: "/fotos/casalmed1.jpg", alt: "Equipe MedFit", imagePosition: "center 20%" },  // ← imagePosition ajusta enquadramento
   },
 
