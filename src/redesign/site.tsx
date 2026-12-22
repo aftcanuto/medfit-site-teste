@@ -44,20 +44,40 @@ export function pageMetadata(key: PageKey): Metadata {
 
 const abs = (route: string) => `${SITE.url}${route}`;
 
+type MetaEntry = { route: string; title: string; description: string; faq: string[][]; article?: boolean; parent?: string };
+const entry = (key: PageKey) => META[key] as MetaEntry;
+
 function breadcrumb(key: PageKey) {
-  const m = META[key];
+  const m = entry(key);
+  const items = [{ name: "Início", route: "/" }];
+  if (m.parent) items.push({ name: "Artigos", route: entry(m.parent as PageKey).route });
+  items.push({ name: m.title, route: m.route });
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Início", item: abs("/") },
-      { "@type": "ListItem", position: 2, name: m.title, item: abs(m.route) },
-    ],
+    itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it.name, item: abs(it.route) })),
+  };
+}
+
+function articleSchema(key: PageKey) {
+  const m = entry(key);
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: m.title,
+    description: m.description,
+    url: abs(m.route),
+    mainEntityOfPage: abs(m.route),
+    inLanguage: "pt-BR",
+    image: abs(`/og/${key}.jpg`),
+    datePublished: "2026-12-22",
+    author: { "@id": `${SITE.url}/#andre` },
+    publisher: { "@id": ORG_ID },
   };
 }
 
 function faqPage(key: PageKey) {
-  const faq = META[key].faq as string[][];
+  const faq = entry(key).faq;
   if (!faq.length) return null;
   return {
     "@context": "https://schema.org",
@@ -135,6 +155,7 @@ export function schemas(key: PageKey): object[] {
   if (key !== "home") out.push(breadcrumb(key));
   const s = SERVICES[key];
   if (s) out.push(service(key, s[0], s[1]));
+  if (entry(key).article) out.push(articleSchema(key), ANDRE);
   if (key === "sobre") out.push(DENISE, ANDRE);
   else if (PROVIDERS[key]) PROVIDERS[key]!.forEach((p) => out.push(p === "denise" ? DENISE : ANDRE));
   const f = faqPage(key);

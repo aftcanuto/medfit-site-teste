@@ -14,6 +14,12 @@ Responsável técnica: Dra. Denise Nunes Lacerda, médica, CRM-MG 109474. Profis
 - [Teste de VO₂máx](https://www.medfit.med.br/vo2/): ventilometria esportiva em esteira com limiares 1 e 2, VO₂máx, VAM, FC pico e zonas de treino Z1 a Z5. Equipamento portátil: no consultório, na academia ou em casa.
 - [Avaliação física completa](https://www.medfit.med.br/avaliacao/): composição corporal (massa muscular, adiposa e óssea), força, potência e resistência muscular, flexibilidade, VO₂máx e biomecânica da corrida.
 
+## Artigos
+- [Treinar a partir da avaliação](https://www.medfit.med.br/artigos/treino-a-partir-da-avaliacao/): como a avaliação física define ponto de partida, intensidade e prioridades do treino, com referências.
+- [O que é VO₂máx e para que serve](https://www.medfit.med.br/artigos/o-que-e-vo2max/): definição, como é medido na MedFit e o que o laudo entrega.
+- [Zonas de treino na prática](https://www.medfit.med.br/artigos/zonas-de-treino/): zonas Z1 a Z5 a partir dos limiares e uso no relógio.
+- [O que a bioimpedância mostra](https://www.medfit.med.br/artigos/bioimpedancia/): o que o exame informa, preparo e uso junto com a antropometria ISAK.
+
 ## Mais
 - [Quem somos](https://www.medfit.med.br/sobre-a-medfit/)
 - [Contato e agendamento](https://www.medfit.med.br/contato/)

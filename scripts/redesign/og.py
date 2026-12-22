@@ -17,6 +17,11 @@ P = {
  "avaliacao": ("adipometro.jpg", "Avaliação física", "completa.", "Composição corporal, força, VO₂máx e biomecânica"),
  "sobre": ("equipe.jpg", "Medicina e fisiologia", "do exercício juntas.", "Dra. Denise Lacerda e André Canuto"),
  "contato": ("sala2.jpg", "Fale com", "a MedFit.", "Todos os dias, somente com agendamento"),
+ "artigos": ("andre-avaliacao.jpg", "Artigos", "MedFit.", "Avaliação física, fisiologia e treino"),
+ "artigo-vo2max": ("vo2.jpg", "O que é VO₂máx", "e para que serve.", "Artigo · MedFit"),
+ "artigo-treino": ("adipometro.jpg", "Treinar a partir", "da avaliação.", "Artigo · MedFit"),
+ "artigo-zonas": ("vo2.jpg", "Zonas de treino", "na prática.", "Artigo · MedFit"),
+ "artigo-bioimpedancia": ("composicao.jpg", "O que a bioimpedância", "mostra.", "Artigo · MedFit"),
 }
 logo = Image.open(IMG / "logo-h.png").convert("RGBA")
 for key, (img, l1, l2, sub) in P.items():

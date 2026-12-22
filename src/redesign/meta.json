@@ -1,337 +1,375 @@
 {
- "home": {
-  "route": "/",
-  "title": "MedFit · Nova home (prévia)",
-  "description": "",
-  "faq": [
-   [
-    "Preciso fazer consulta médica e avaliação física?",
-    "Não necessariamente. Você pode começar por qualquer um dos dois. Quando faz sentido para o seu objetivo, os dois atendimentos se complementam."
-   ],
-   [
-    "O teste de VO₂máx é só para quem compete?",
-    "Não. O teste começa leve e a intensidade sobe aos poucos, no ritmo de cada avaliado. Serve para quem quer cuidar da saúde, para quem está começando e para quem se prepara para provas."
-   ],
-   [
-    "O emagrecimento sempre envolve medicação?",
-    "Não. A conduta é definida após avaliação médica individual, considerando a sua saúde, a sua rotina e os seus objetivos."
-   ],
-   [
-    "Vocês emitem atestado para o TAF e para a prática esportiva?",
-    "Sim. A Dra. Denise emite o atestado médico de aptidão física exigido em editais e o atestado para a prática esportiva. O eletrocardiograma (ECG) é realizado na própria consulta."
-   ],
-   [
-    "O teste pode ser feito fora do consultório?",
-    "Sim. O equipamento é portátil e o teste pode ser feito na sua academia ou em casa. Há taxa de deslocamento, exceto em alguns bairros da Pampulha: consulte pelo WhatsApp."
-   ],
-   [
-    "Atendem convênio?",
-    "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
-   ],
-   [
-    "Quais as formas de pagamento?",
-    "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
-   ]
-  ]
- },
- "medicina": {
-  "route": "/medicina/",
-  "title": "Medicina em Belo Horizonte",
-  "description": "Consulta médica com foco em saúde metabólica e hormonal, emagrecimento, avaliação médica para a prática esportiva e atestado para TAF com ECG. Pampulha, BH.",
-  "faq": [
-   [
-    "A consulta pode ser online?",
-    "Sim. A consulta pode ser presencial ou online, conforme o caso. Exames como o ECG são feitos presencialmente."
-   ],
-   [
-    "O atestado para TAF inclui ECG?",
-    "Sim. O eletrocardiograma é realizado na própria consulta."
-   ],
-   [
-    "Preciso fazer a avaliação física também?",
-    "Não é obrigatório. Quando faz sentido para o seu objetivo, os dois atendimentos se complementam."
-   ],
-   [
-    "Atendem crianças e adolescentes?",
-    "Sim. Atendemos crianças e adolescentes em consultas médicas, atestados para a prática esportiva e antropometria. Para os demais serviços, consulte pelo WhatsApp."
-   ],
-   [
-    "O que é a avaliação médica para a prática esportiva?",
-    "Uma consulta para quem treina ou vai começar: história clínica, exame físico, revisão de exames e ECG, antes dos testes de esforço e do treino."
-   ],
-   [
-    "Vocês solicitam e revisam exames?",
-    "Sim. Quando indicado, a Dra. Denise solicita exames laboratoriais e explica o que cada resultado significa para a sua saúde e para o seu treino."
-   ],
-   [
-    "Atendem convênio?",
-    "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
-   ],
-   [
-    "Quais as formas de pagamento?",
-    "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
-   ]
-  ]
- },
- "emagrecimento": {
-  "route": "/emagrecimento/",
-  "title": "Emagrecimento com Acompanhamento Médico em BH",
-  "description": "Emagrecimento com avaliação médica, composição corporal e acompanhamento contínuo, preservando massa muscular. Na Pampulha, em Belo Horizonte.",
-  "faq": [
-   [
-    "O emagrecimento sempre envolve medicação?",
-    "Não. A conduta é definida após avaliação médica individual."
-   ],
-   [
-    "Por que medir a composição corporal?",
-    "Porque o peso sozinho não mostra se você perdeu massa adiposa ou massa muscular."
-   ],
-   [
-    "Como é o acompanhamento?",
-    "Durante 30 dias após a consulta, você tira dúvidas direto pelo WhatsApp, sem limite. O primeiro retorno é online. Depois, é agendada uma nova consulta de continuidade."
-   ],
-   [
-    "Preciso levar exames?",
-    "Não é obrigatório. Mas, se tiver exames recentes, leve: isso adianta o tratamento."
-   ],
-   [
-    "Vou perder massa muscular?",
-    "O plano é montado para preservar a massa muscular. A composição corporal é medida nas reavaliações para confirmar que a perda vem da massa adiposa."
-   ],
-   [
-    "A avaliação física faz parte do emagrecimento?",
-    "A composição corporal, por bioimpedância e antropometria ISAK, faz parte. Testes de força e o teste de VO₂máx podem ser somados quando o objetivo inclui treino."
-   ],
-   [
-    "Atendem convênio?",
-    "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
-   ],
-   [
-    "Quais as formas de pagamento?",
-    "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
-   ]
-  ]
- },
- "performance": {
-  "route": "/performance/",
-  "title": "Avaliação de Performance Esportiva em Belo Horizonte",
-  "description": "Avaliação de performance esportiva: VO₂máx, força, potência na plataforma de salto, assimetrias e biomecânica da corrida. Pampulha, BH.",
-  "faq": [
-   [
-    "Preciso competir para fazer a avaliação?",
-    "Não. A avaliação serve para quem treina com objetivo de desempenho, em qualquer nível."
-   ],
-   [
-    "Em quanto tempo recebo o relatório?",
-    "Em até 3 dias úteis, por WhatsApp ou e-mail."
-   ],
-   [
-    "De quanto em quanto tempo reavaliar?",
-    "A cada ciclo de treinamento, por volta de 12 semanas."
-   ],
-   [
-    "Vou prestar concurso. Esta é a página certa?",
-    "Para concursos, veja a página de atestado e treinamento para TAF: www.medfit.med.br/taf/"
-   ],
-   [
-    "Atendem convênio?",
-    "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
-   ],
-   [
-    "Quais as formas de pagamento?",
-    "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
-   ],
-   [
-    "Quais testes de salto vocês fazem?",
-    "Salto com contramovimento, salto agachado e drop jump na plataforma de duas placas, que também mostra a diferença entre as pernas."
-   ],
-   [
-    "A avaliação inclui consulta médica?",
-    "Pode incluir. A avaliação médica para a prática esportiva, com ECG, é feita pela Dra. Denise e complementa os testes."
-   ]
-  ]
- },
- "taf": {
-  "route": "/taf/",
-  "title": "Atestado e Treinamento para TAF em Belo Horizonte",
-  "description": "Atestado médico para TAF com ECG, no mesmo dia, e treinamento para TAF, TCF e TACF: preparação física para concursos a partir de avaliação com dados. Pampulha, BH.",
-  "faq": [
-   [
-    "O que levar na consulta do atestado?",
-    "Nada. O edital é informado na hora de marcar. A Dra. Denise faz a consulta clínica e o eletrocardiograma (ECG)."
-   ],
-   [
-    "O ECG e o atestado saem na hora?",
-    "Sim. O ECG é feito na consulta e o atestado sai no mesmo dia."
-   ],
-   [
-    "Para quais concursos vocês emitem o atestado?",
-    "Para todos os concursos de Belo Horizonte e da Região Metropolitana, como PMMG, Polícia Civil, Corpo de Bombeiros, Guarda Municipal e Polícia Penal."
-   ],
-   [
-    "Quando devo tirar o atestado?",
-    "Siga o prazo do seu edital: muitos exigem atestado emitido poucos dias antes do TAF. Na dúvida, envie o edital pelo WhatsApp."
-   ],
-   [
-    "Preciso fazer o treinamento para tirar o atestado?",
-    "Não. O atestado e o treinamento para TAF são independentes. Você pode fazer só um ou os dois."
-   ],
-   [
-    "O treinamento serve para TCF, TACF e outros testes físicos?",
-    "Sim. O treinamento é montado a partir do edital do seu concurso, seja TAF, TCF, TACF ou outro teste físico."
-   ],
-   [
-    "Quanto tempo antes da prova devo começar o treinamento?",
-    "Quanto antes, melhor: assim há tempo para avaliar, treinar e reavaliar antes da data do TAF."
-   ],
-   [
-    "Atendem convênio?",
-    "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
-   ],
-   [
-    "Quais as formas de pagamento?",
-    "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
-   ]
-  ]
- },
- "vo2": {
-  "route": "/vo2/",
-  "title": "Teste de VO₂máx em Belo Horizonte",
-  "description": "Teste de VO₂máx com ventilometria esportiva: limiares 1 e 2, VAM, zonas de treino e cartão de configuração do relógio. Pampulha, BH.",
-  "faq": [
-   [
-    "O que o teste entrega?",
-    "Os resultados de VO₂máx, limiares 1 e 2, VAM, frequência cardíaca de pico e recuperação da frequência cardíaca, com as suas zonas de treino de Z1 a Z5. Você também recebe um cartão virtual de configuração do relógio e um guia de interpretação do exame."
-   ],
-   [
-    "O teste é só para quem compete?",
-    "Não. Começa leve e a intensidade sobe aos poucos, no ritmo de cada avaliado."
-   ],
-   [
-    "Preciso de algum preparo?",
-    "Evite treino pesado no dia anterior e no dia do teste. Não use estimulantes, como cafeína e pré-treino, no dia anterior nem no dia do teste. Não faça refeições pesadas nas 2 horas antes do teste."
-   ],
-   [
-    "O que devo vestir?",
-    "Roupas leves e tênis, de preferência o de corrida."
-   ],
-   [
-    "Quanto tempo dura?",
-    "Cerca de 30 minutos no total. O tempo na esteira varia conforme o condicionamento de cada avaliado."
-   ],
-   [
-    "Preciso de consulta médica ou ECG antes?",
-    "Na maioria dos casos, não. Antes do teste fazemos uma anamnese com o questionário PAR-Q e medimos pressão arterial, frequência cardíaca e oximetria em repouso. Em casos específicos, o teste é agendado junto com a médica da equipe."
-   ],
-   [
-    "Quem não deve fazer o teste?",
-    "O teste não é realizado em caso de pressão arterial descontrolada, dor no peito instável (angina instável), arritmias graves, gestação, doença aguda ou infecção recente, como febre ou infecção respiratória. Precisa de liberação médica antes quem tem fatores de risco ou doenças crônicas, como hipertensão, diabetes, colesterol alto ou histórico familiar precoce de problemas cardíacos, ou histórico cardíaco, como infarto prévio, stent, cirurgia cardíaca, sopro ou arritmia em acompanhamento."
-   ],
-   [
-    "Em quanto tempo recebo o laudo?",
-    "Em até 3 dias úteis, por WhatsApp ou e-mail."
-   ],
-   [
-    "De quanto em quanto tempo refazer?",
-    "A cada ciclo de treinamento, por volta de 12 semanas. É o tempo que o corpo leva para as adaptações metabólicas e fisiológicas."
-   ],
-   [
-    "Posso fazer o teste na minha academia ou em casa?",
-    "Sim, o equipamento é portátil. Há taxa de deslocamento, exceto em alguns bairros da Pampulha: consulte pelo WhatsApp. Na academia, você pede autorização antes. A maioria libera sem custo, mas, se a academia cobrar alguma taxa, ela fica por conta do avaliado."
-   ]
-  ]
- },
- "avaliacao": {
-  "route": "/avaliacao/",
-  "title": "Avaliação Física Completa em Belo Horizonte",
-  "description": "Avaliação física completa: composição corporal, força, potência e resistência muscular, flexibilidade, VO₂máx e biomecânica da corrida, na Pampulha, BH.",
-  "faq": [
-   [
-    "Quanto tempo dura a avaliação física completa?",
-    "Cerca de 2 horas."
-   ],
-   [
-    "Que roupa usar?",
-    "O ideal é roupa de banho (sunga ou biquíni). Também pode ser com roupa leve de atividade física: short para homens, short e top para mulheres. No dia, não passe creme nem hidratante no corpo."
-   ],
-   [
-    "Como é a análise biomecânica da corrida?",
-    "É feita na esteira. Traga o tênis que você usa nos treinos."
-   ],
-   [
-    "Em quanto tempo recebo os resultados?",
-    "Cada avaliação gera um relatório próprio, enviado em até 3 dias úteis por WhatsApp ou e-mail."
-   ],
-   [
-    "Qual a diferença entre bioimpedância e dobras cutâneas?",
-    "São métodos complementares. A bioimpedância estima os componentes do corpo; a antropometria ISAK mede dobras, perímetros e diâmetros. Na evolução, cada método é comparado com ele mesmo."
-   ],
-   [
-    "Preciso de preparo para a bioimpedância?",
-    "Sim. Venha sem ter feito exercício intenso antes, com hidratação habitual e a bexiga vazia. As orientações completas vão no agendamento."
-   ],
-   [
-    "De quanto em quanto tempo reavaliar?",
-    "A cada 8 a 12 semanas, ou depois de uma mudança importante no treino."
-   ],
-   [
-    "Atendem convênio?",
-    "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
-   ],
-   [
-    "Quais as formas de pagamento?",
-    "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
-   ]
-  ]
- },
- "sobre": {
-  "route": "/sobre-a-medfit/",
-  "title": "Quem Somos: Medicina e Fisiologia do Exercício",
-  "description": "Conheça a MedFit: medicina e fisiologia do exercício juntas, com Dra. Denise Lacerda e André Canuto, na Pampulha, em Belo Horizonte.",
-  "faq": [
-   [
-    "Quem atende na MedFit?",
-    "A Dra. Denise Nunes Lacerda, médica (CRM-MG 109474), e André Canuto, profissional de Educação Física (CREF 063968-G/MG)."
-   ],
-   [
-    "A MedFit atende online?",
-    "Sim. A consulta médica pode ser online. Avaliações físicas, testes e o ECG são presenciais."
-   ],
-   [
-    "Posso fazer só um dos serviços?",
-    "Sim. Você pode fazer só a consulta médica, só a avaliação física ou os dois, de forma integrada."
-   ],
-   [
-    "Onde fica a MedFit?",
-    "Na Av. Antônio Abrahão Caram, 620, sala 203, São José (Pampulha), Belo Horizonte. Atendimento todos os dias, das 7h às 22h, e nos feriados, das 7h às 13h, sempre com agendamento."
-   ]
-  ]
- },
- "contato": {
-  "route": "/contato/",
-  "title": "Contato e Agendamento em Belo Horizonte",
-  "description": "Agende pelo WhatsApp (31) 99599-5428. Todos os dias 7h–22h; feriados 7h–13h, com agendamento. Av. Antônio Abrahão Caram, 620, sala 203, São José (Pampulha).",
-  "faq": [
-   [
-    "Como funciona o agendamento?",
-    "O horário é confirmado conforme a política de agendamento, com sinal para reservar."
-   ],
-   [
-    "Atendem online?",
-    "Sim, consultas médicas podem ser online, conforme o caso."
-   ],
-   [
-    "Atendem convênio?",
-    "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
-   ],
-   [
-    "Quais as formas de pagamento?",
-    "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
-   ],
-   [
-    "Atendem crianças e adolescentes?",
-    "Sim. Atendemos crianças e adolescentes em consultas médicas, atestados para a prática esportiva e antropometria. Para os demais serviços, consulte pelo WhatsApp."
-   ]
-  ]
- }
+  "home": {
+    "route": "/",
+    "title": "MedFit · Nova home (prévia)",
+    "description": "",
+    "faq": [
+      [
+        "Preciso fazer consulta médica e avaliação física?",
+        "Não necessariamente. Você pode começar por qualquer um dos dois. Quando faz sentido para o seu objetivo, os dois atendimentos se complementam."
+      ],
+      [
+        "O teste de VO₂máx é só para quem compete?",
+        "Não. O teste começa leve e a intensidade sobe aos poucos, no ritmo de cada avaliado. Serve para quem quer cuidar da saúde, para quem está começando e para quem se prepara para provas."
+      ],
+      [
+        "O emagrecimento sempre envolve medicação?",
+        "Não. A conduta é definida após avaliação médica individual, considerando a sua saúde, a sua rotina e os seus objetivos."
+      ],
+      [
+        "Vocês emitem atestado para o TAF e para a prática esportiva?",
+        "Sim. A Dra. Denise emite o atestado médico de aptidão física exigido em editais e o atestado para a prática esportiva. O eletrocardiograma (ECG) é realizado na própria consulta."
+      ],
+      [
+        "O teste pode ser feito fora do consultório?",
+        "Sim. O equipamento é portátil e o teste pode ser feito na sua academia ou em casa. Há taxa de deslocamento, exceto em alguns bairros da Pampulha: consulte pelo WhatsApp."
+      ],
+      [
+        "Atendem convênio?",
+        "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
+      ],
+      [
+        "Quais as formas de pagamento?",
+        "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
+      ]
+    ]
+  },
+  "medicina": {
+    "route": "/medicina/",
+    "title": "Medicina em Belo Horizonte",
+    "description": "Consulta médica com foco em saúde metabólica e hormonal, emagrecimento, avaliação médica para a prática esportiva e atestado para TAF com ECG. Pampulha, BH.",
+    "faq": [
+      [
+        "A consulta pode ser online?",
+        "Sim. A consulta pode ser presencial ou online, conforme o caso. Exames como o ECG são feitos presencialmente."
+      ],
+      [
+        "O atestado para TAF inclui ECG?",
+        "Sim. O eletrocardiograma é realizado na própria consulta."
+      ],
+      [
+        "Preciso fazer a avaliação física também?",
+        "Não é obrigatório. Quando faz sentido para o seu objetivo, os dois atendimentos se complementam."
+      ],
+      [
+        "Atendem crianças e adolescentes?",
+        "Sim. Atendemos crianças e adolescentes em consultas médicas, atestados para a prática esportiva e antropometria. Para os demais serviços, consulte pelo WhatsApp."
+      ],
+      [
+        "O que é a avaliação médica para a prática esportiva?",
+        "Uma consulta para quem treina ou vai começar: história clínica, exame físico, revisão de exames e ECG, antes dos testes de esforço e do treino."
+      ],
+      [
+        "Vocês solicitam e revisam exames?",
+        "Sim. Quando indicado, a Dra. Denise solicita exames laboratoriais e explica o que cada resultado significa para a sua saúde e para o seu treino."
+      ],
+      [
+        "Atendem convênio?",
+        "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
+      ],
+      [
+        "Quais as formas de pagamento?",
+        "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
+      ]
+    ]
+  },
+  "emagrecimento": {
+    "route": "/emagrecimento/",
+    "title": "Emagrecimento com Acompanhamento Médico em BH",
+    "description": "Emagrecimento com avaliação médica, composição corporal e acompanhamento contínuo, preservando massa muscular. Na Pampulha, em Belo Horizonte.",
+    "faq": [
+      [
+        "O emagrecimento sempre envolve medicação?",
+        "Não. A conduta é definida após avaliação médica individual."
+      ],
+      [
+        "Por que medir a composição corporal?",
+        "Porque o peso sozinho não mostra se você perdeu massa adiposa ou massa muscular."
+      ],
+      [
+        "Como é o acompanhamento?",
+        "Durante 30 dias após a consulta, você tira dúvidas direto pelo WhatsApp, sem limite. O primeiro retorno é online. Depois, é agendada uma nova consulta de continuidade."
+      ],
+      [
+        "Preciso levar exames?",
+        "Não é obrigatório. Mas, se tiver exames recentes, leve: isso adianta o tratamento."
+      ],
+      [
+        "Vou perder massa muscular?",
+        "O plano é montado para preservar a massa muscular. A composição corporal é medida nas reavaliações para confirmar que a perda vem da massa adiposa."
+      ],
+      [
+        "A avaliação física faz parte do emagrecimento?",
+        "A composição corporal, por bioimpedância e antropometria ISAK, faz parte. Testes de força e o teste de VO₂máx podem ser somados quando o objetivo inclui treino."
+      ],
+      [
+        "Atendem convênio?",
+        "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
+      ],
+      [
+        "Quais as formas de pagamento?",
+        "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
+      ]
+    ]
+  },
+  "performance": {
+    "route": "/performance/",
+    "title": "Avaliação de Performance Esportiva em Belo Horizonte",
+    "description": "Avaliação de performance esportiva: VO₂máx, força, potência na plataforma de salto, assimetrias e biomecânica da corrida. Pampulha, BH.",
+    "faq": [
+      [
+        "Preciso competir para fazer a avaliação?",
+        "Não. A avaliação serve para quem treina com objetivo de desempenho, em qualquer nível."
+      ],
+      [
+        "Em quanto tempo recebo o relatório?",
+        "Em até 3 dias úteis, por WhatsApp ou e-mail."
+      ],
+      [
+        "De quanto em quanto tempo reavaliar?",
+        "A cada ciclo de treinamento, por volta de 12 semanas."
+      ],
+      [
+        "Vou prestar concurso. Esta é a página certa?",
+        "Para concursos, veja a página de atestado e treinamento para TAF: www.medfit.med.br/taf/"
+      ],
+      [
+        "Atendem convênio?",
+        "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
+      ],
+      [
+        "Quais as formas de pagamento?",
+        "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
+      ],
+      [
+        "Quais testes de salto vocês fazem?",
+        "Salto com contramovimento, salto agachado e drop jump na plataforma de duas placas, que também mostra a diferença entre as pernas."
+      ],
+      [
+        "A avaliação inclui consulta médica?",
+        "Pode incluir. A avaliação médica para a prática esportiva, com ECG, é feita pela Dra. Denise e complementa os testes."
+      ]
+    ]
+  },
+  "taf": {
+    "route": "/taf/",
+    "title": "Atestado e Treinamento para TAF em Belo Horizonte",
+    "description": "Atestado médico para TAF com ECG, no mesmo dia, e treinamento para TAF, TCF e TACF: preparação física para concursos a partir de avaliação com dados. Pampulha, BH.",
+    "faq": [
+      [
+        "O que levar na consulta do atestado?",
+        "Nada. O edital é informado na hora de marcar. A Dra. Denise faz a consulta clínica e o eletrocardiograma (ECG)."
+      ],
+      [
+        "O ECG e o atestado saem na hora?",
+        "Sim. O ECG é feito na consulta e o atestado sai no mesmo dia."
+      ],
+      [
+        "Para quais concursos vocês emitem o atestado?",
+        "Para todos os concursos de Belo Horizonte e da Região Metropolitana, como PMMG, Polícia Civil, Corpo de Bombeiros, Guarda Municipal e Polícia Penal."
+      ],
+      [
+        "Quando devo tirar o atestado?",
+        "Siga o prazo do seu edital: muitos exigem atestado emitido poucos dias antes do TAF. Na dúvida, envie o edital pelo WhatsApp."
+      ],
+      [
+        "Preciso fazer o treinamento para tirar o atestado?",
+        "Não. O atestado e o treinamento para TAF são independentes. Você pode fazer só um ou os dois."
+      ],
+      [
+        "O treinamento serve para TCF, TACF e outros testes físicos?",
+        "Sim. O treinamento é montado a partir do edital do seu concurso, seja TAF, TCF, TACF ou outro teste físico."
+      ],
+      [
+        "Quanto tempo antes da prova devo começar o treinamento?",
+        "Quanto antes, melhor: assim há tempo para avaliar, treinar e reavaliar antes da data do TAF."
+      ],
+      [
+        "Atendem convênio?",
+        "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
+      ],
+      [
+        "Quais as formas de pagamento?",
+        "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
+      ]
+    ]
+  },
+  "vo2": {
+    "route": "/vo2/",
+    "title": "Teste de VO₂máx em Belo Horizonte",
+    "description": "Teste de VO₂máx com ventilometria esportiva: limiares 1 e 2, VAM, zonas de treino e cartão de configuração do relógio. Pampulha, BH.",
+    "faq": [
+      [
+        "O que o teste entrega?",
+        "Os resultados de VO₂máx, limiares 1 e 2, VAM, frequência cardíaca de pico e recuperação da frequência cardíaca, com as suas zonas de treino de Z1 a Z5. Você também recebe um cartão virtual de configuração do relógio e um guia de interpretação do exame."
+      ],
+      [
+        "O teste é só para quem compete?",
+        "Não. Começa leve e a intensidade sobe aos poucos, no ritmo de cada avaliado."
+      ],
+      [
+        "Preciso de algum preparo?",
+        "Evite treino pesado no dia anterior e no dia do teste. Não use estimulantes, como cafeína e pré-treino, no dia anterior nem no dia do teste. Não faça refeições pesadas nas 2 horas antes do teste."
+      ],
+      [
+        "O que devo vestir?",
+        "Roupas leves e tênis, de preferência o de corrida."
+      ],
+      [
+        "Quanto tempo dura?",
+        "Cerca de 30 minutos no total. O tempo na esteira varia conforme o condicionamento de cada avaliado."
+      ],
+      [
+        "Preciso de consulta médica ou ECG antes?",
+        "Na maioria dos casos, não. Antes do teste fazemos uma anamnese com o questionário PAR-Q e medimos pressão arterial, frequência cardíaca e oximetria em repouso. Em casos específicos, o teste é agendado junto com a médica da equipe."
+      ],
+      [
+        "Quem não deve fazer o teste?",
+        "O teste não é realizado em caso de pressão arterial descontrolada, dor no peito instável (angina instável), arritmias graves, gestação, doença aguda ou infecção recente, como febre ou infecção respiratória. Precisa de liberação médica antes quem tem fatores de risco ou doenças crônicas, como hipertensão, diabetes, colesterol alto ou histórico familiar precoce de problemas cardíacos, ou histórico cardíaco, como infarto prévio, stent, cirurgia cardíaca, sopro ou arritmia em acompanhamento."
+      ],
+      [
+        "Em quanto tempo recebo o laudo?",
+        "Em até 3 dias úteis, por WhatsApp ou e-mail."
+      ],
+      [
+        "De quanto em quanto tempo refazer?",
+        "A cada ciclo de treinamento, por volta de 12 semanas. É o tempo que o corpo leva para as adaptações metabólicas e fisiológicas."
+      ],
+      [
+        "Posso fazer o teste na minha academia ou em casa?",
+        "Sim, o equipamento é portátil. Há taxa de deslocamento, exceto em alguns bairros da Pampulha: consulte pelo WhatsApp. Na academia, você pede autorização antes. A maioria libera sem custo, mas, se a academia cobrar alguma taxa, ela fica por conta do avaliado."
+      ]
+    ]
+  },
+  "avaliacao": {
+    "route": "/avaliacao/",
+    "title": "Avaliação Física Completa em Belo Horizonte",
+    "description": "Avaliação física completa: composição corporal, força, potência e resistência muscular, flexibilidade, VO₂máx e biomecânica da corrida, na Pampulha, BH.",
+    "faq": [
+      [
+        "Quanto tempo dura a avaliação física completa?",
+        "Cerca de 2 horas."
+      ],
+      [
+        "Que roupa usar?",
+        "O ideal é roupa de banho (sunga ou biquíni). Também pode ser com roupa leve de atividade física: short para homens, short e top para mulheres. No dia, não passe creme nem hidratante no corpo."
+      ],
+      [
+        "Como é a análise biomecânica da corrida?",
+        "É feita na esteira. Traga o tênis que você usa nos treinos."
+      ],
+      [
+        "Em quanto tempo recebo os resultados?",
+        "Cada avaliação gera um relatório próprio, enviado em até 3 dias úteis por WhatsApp ou e-mail."
+      ],
+      [
+        "Qual a diferença entre bioimpedância e dobras cutâneas?",
+        "São métodos complementares. A bioimpedância estima os componentes do corpo; a antropometria ISAK mede dobras, perímetros e diâmetros. Na evolução, cada método é comparado com ele mesmo."
+      ],
+      [
+        "Preciso de preparo para a bioimpedância?",
+        "Sim. Venha sem ter feito exercício intenso antes, com hidratação habitual e a bexiga vazia. As orientações completas vão no agendamento."
+      ],
+      [
+        "De quanto em quanto tempo reavaliar?",
+        "A cada 8 a 12 semanas, ou depois de uma mudança importante no treino."
+      ],
+      [
+        "Atendem convênio?",
+        "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
+      ],
+      [
+        "Quais as formas de pagamento?",
+        "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
+      ]
+    ]
+  },
+  "sobre": {
+    "route": "/sobre-a-medfit/",
+    "title": "Quem Somos: Medicina e Fisiologia do Exercício",
+    "description": "Conheça a MedFit: medicina e fisiologia do exercício juntas, com Dra. Denise Lacerda e André Canuto, na Pampulha, em Belo Horizonte.",
+    "faq": [
+      [
+        "Quem atende na MedFit?",
+        "A Dra. Denise Nunes Lacerda, médica (CRM-MG 109474), e André Canuto, profissional de Educação Física (CREF 063968-G/MG)."
+      ],
+      [
+        "A MedFit atende online?",
+        "Sim. A consulta médica pode ser online. Avaliações físicas, testes e o ECG são presenciais."
+      ],
+      [
+        "Posso fazer só um dos serviços?",
+        "Sim. Você pode fazer só a consulta médica, só a avaliação física ou os dois, de forma integrada."
+      ],
+      [
+        "Onde fica a MedFit?",
+        "Na Av. Antônio Abrahão Caram, 620, sala 203, São José (Pampulha), Belo Horizonte. Atendimento todos os dias, das 7h às 22h, e nos feriados, das 7h às 13h, sempre com agendamento."
+      ]
+    ]
+  },
+  "contato": {
+    "route": "/contato/",
+    "title": "Contato e Agendamento em Belo Horizonte",
+    "description": "Agende pelo WhatsApp (31) 99599-5428. Todos os dias 7h–22h; feriados 7h–13h, com agendamento. Av. Antônio Abrahão Caram, 620, sala 203, São José (Pampulha).",
+    "faq": [
+      [
+        "Como funciona o agendamento?",
+        "O horário é confirmado conforme a política de agendamento, com sinal para reservar."
+      ],
+      [
+        "Atendem online?",
+        "Sim, consultas médicas podem ser online, conforme o caso."
+      ],
+      [
+        "Atendem convênio?",
+        "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
+      ],
+      [
+        "Quais as formas de pagamento?",
+        "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
+      ],
+      [
+        "Atendem crianças e adolescentes?",
+        "Sim. Atendemos crianças e adolescentes em consultas médicas, atestados para a prática esportiva e antropometria. Para os demais serviços, consulte pelo WhatsApp."
+      ]
+    ]
+  },
+  "artigos": {
+    "route": "/artigos/",
+    "title": "Artigos sobre avaliação física e treino",
+    "description": "Artigos da MedFit sobre avaliação física, VO₂máx, zonas de treino, composição corporal e treino a partir de dados. Pampulha, BH.",
+    "faq": []
+  },
+  "artigo-vo2max": {
+    "route": "/artigos/o-que-e-vo2max/",
+    "title": "O que é VO₂máx e para que serve",
+    "description": "VO₂máx é a maior quantidade de oxigênio que o corpo consegue usar durante o exercício. Veja como ele é medido e como os resultados orientam o treino.",
+    "faq": [],
+    "article": true,
+    "parent": "artigos"
+  },
+  "artigo-treino": {
+    "route": "/artigos/treino-a-partir-da-avaliacao/",
+    "title": "Treinar a partir da avaliação",
+    "description": "Como uma avaliação física completa define o ponto de partida, a intensidade e as prioridades do treino, e como as reavaliações mostram a sua evolução.",
+    "faq": [],
+    "article": true,
+    "parent": "artigos"
+  },
+  "artigo-zonas": {
+    "route": "/artigos/zonas-de-treino/",
+    "title": "Zonas de treino na prática",
+    "description": "O que são as zonas de treino Z1 a Z5, por que elas devem vir de um teste e como usá-las no relógio para treinar na intensidade certa.",
+    "faq": [],
+    "article": true,
+    "parent": "artigos"
+  },
+  "artigo-bioimpedancia": {
+    "route": "/artigos/bioimpedancia/",
+    "title": "O que a bioimpedância mostra",
+    "description": "O que a bioimpedância mede, qual o preparo para o exame e por que ela é usada junto com a antropometria ISAK na avaliação da composição corporal.",
+    "faq": [],
+    "article": true,
+    "parent": "artigos"
+  }
 }
