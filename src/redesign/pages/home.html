@@ -197,7 +197,7 @@ body.menu .sheet{opacity:1;pointer-events:auto}
 <style>
 .pil{display:grid;gap:18px;margin-top:30px}
 .pc{border-radius:28px;overflow:hidden;background:var(--paper);box-shadow:0 26px 50px -36px rgba(12,20,17,.55)}
-.pc .pim{position:relative;aspect-ratio:16/9;overflow:hidden}
+.pc .pim{position:relative;aspect-ratio:1/1;overflow:hidden}@media(min-width:900px){.pc .pim{aspect-ratio:4/3}}
 .pc .pim img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
 .pc .pim::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(12,20,17,.7))}
 .pc .ptag{position:absolute;left:18px;bottom:16px;z-index:2;color:#fff}
@@ -455,7 +455,7 @@ body.menu .sheet{opacity:1;pointer-events:auto}
 .sk{position:sticky;top:calc(84px + var(--i)*12px);height:min(540px,calc(100svh - 120px));margin-bottom:18vh;border-radius:26px;overflow:hidden;background:#fff;display:grid;grid-template-rows:1fr auto;box-shadow:0 -14px 40px -24px rgba(12,20,17,.55);transform-origin:top center}
 .sk .ci{position:relative;overflow:hidden;background:#e9e7e3;min-height:0}
 .sk .ci img,.sk .ci video{width:100%;height:100%;object-fit:cover;display:block}
-.sk .ci video{object-fit:contain}
+.sk .ci video{object-fit:cover}
 .sk .zt{position:absolute;left:14px;top:14px;background:var(--c);color:#fff;font:800 13px "Barlow Condensed";letter-spacing:.6px;padding:5px 11px;border-radius:999px}
 .sk .n{position:absolute;right:14px;top:10px;font:800 40px/1 "Barlow Condensed";color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.35)}
 .sk .cbar{height:6px;background:var(--c)}
@@ -463,7 +463,7 @@ body.menu .sheet{opacity:1;pointer-events:auto}
 .sk b{font-family:"Playfair Display";font-size:22px;color:var(--ink);display:block;line-height:1.15}
 .sk p{font-size:14.5px;color:var(--muted);margin-top:6px;line-height:1.45}
 .sk:last-child{margin-bottom:0}
-@media (min-width:900px){.sk{grid-template-rows:none;grid-template-columns:1.15fr 1fr;height:420px}.sk .cbar{display:none}.sk .cb{height:auto;padding:36px;display:flex;flex-direction:column;justify-content:center;border-left:8px solid var(--c)}.sk b{font-size:32px}.sk p{font-size:16.5px}}
+@media (min-width:900px){.sk{grid-template-rows:none;grid-template-columns:minmax(0,380px) 1fr;height:480px}.sk .cbar{display:none}.sk .cb{height:auto;padding:36px;display:flex;flex-direction:column;justify-content:center;border-left:8px solid var(--c)}.sk b{font-size:32px}.sk p{font-size:16.5px}}
 </style>
 <section class="sec" id="avaliacao">
   <div class="wrap">
