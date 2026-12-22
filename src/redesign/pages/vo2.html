@@ -212,7 +212,34 @@ body.menu .sheet{opacity:1;pointer-events:auto}
   </div>
   <div class="sband"></div>
 </header>
-<section class="bk"><div class="wrap"><div class="rv"><span class="chip"><i></i>O que o teste entrega</span><h2 class="big">Muito mais do que <em>um número.</em></h2></div><div class="cg stk2"><div class="cc" style="--cc:var(--z2);--k:0"><span class="n">01</span><b>VO₂máx</b><p>A sua capacidade aeróbia máxima, com classificação para idade e sexo.</p></div><div class="cc" style="--cc:var(--z3);--k:1"><span class="n">02</span><b>Limiares 1 e 2</b><p>Onde o esforço deixa de ser leve e o que você sustenta no limite.</p></div><div class="cc" style="--cc:var(--z4);--k:2"><span class="n">03</span><b>VAM</b><p>Velocidade aeróbia máxima, base dos treinos intervalados.</p></div><div class="cc" style="--cc:var(--z5);--k:3"><span class="n">04</span><b>Zonas Z1 a Z5</b><p>Por frequência cardíaca e por ritmo.</p></div><div class="cc" style="--cc:var(--z1);--k:4"><span class="n">05</span><b>FC pico e recuperação</b><p>A sua frequência máxima real e a queda após o esforço.</p></div><div class="cc" style="--cc:var(--z2);--k:5"><span class="n">06</span><b>Cartão de configuração do relógio e guia</b><p>Zonas prontas para configurar no relógio e explicação clara de cada resultado.</p></div></div></div></section>
+<section class="bk"><div class="wrap"><div class="rv"><span class="chip"><i></i>O que o teste entrega</span><h2 class="big">Muito mais do que <em>um número.</em></h2></div><div class="cg stk2"><div class="cc" style="--cc:var(--z2);--k:0"><span class="n">01</span><b>VO₂máx</b><p>A sua capacidade aeróbia máxima, com classificação para idade e sexo.</p></div><div class="cc" style="--cc:var(--z3);--k:1"><span class="n">02</span><b>Limiares 1 e 2</b><p>Onde o esforço deixa de ser leve e o que você sustenta no limite.</p></div><div class="cc" style="--cc:var(--z4);--k:2"><span class="n">03</span><b>VAM</b><p>Velocidade aeróbia máxima, base dos treinos intervalados.</p></div><div class="cc" style="--cc:var(--z5);--k:3"><span class="n">04</span><b>Zonas Z1 a Z5</b><p>Por frequência cardíaca e por ritmo.</p></div><div class="cc" style="--cc:var(--z1);--k:4"><span class="n">05</span><b>FC pico e recuperação</b><p>A sua frequência máxima real e a queda após o esforço.</p></div><div class="cc" style="--cc:var(--z2);--k:5"><span class="n">06</span><b>Cartão de configuração do relógio e guia</b><p>Zonas prontas para configurar no relógio e explicação clara de cada resultado.</p></div></div></div></section><style>.lpw{display:grid;gap:22px;align-items:start}.lpw .lp{max-width:440px;width:100%;justify-self:center}.lp{margin-top:8px}
+.lpg{position:relative;margin-top:12px;aspect-ratio:1000/1416;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 24px 50px -30px rgba(12,20,17,.55)}
+.lpg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:translateY(10px) scale(.985);transition:opacity .45s,transform .45s cubic-bezier(.2,.8,.2,1)}
+.lpg img.on{opacity:1;transform:none}
+.ltab{display:flex;gap:6px;background:#fff;border-radius:999px;padding:5px;box-shadow:0 10px 24px -20px rgba(12,20,17,.6)}
+.ltab button{flex:1;padding:10px 6px;border-radius:999px;font-weight:700;font-size:14px;color:var(--muted);position:relative;transition:background .3s,color .3s;border:0;background:none;cursor:pointer;font-family:inherit}
+.ltab button::after{content:"";position:absolute;left:50%;bottom:5px;width:0;height:3px;border-radius:2px;background:var(--c);transform:translateX(-50%);transition:width .3s}
+.ltab button.on{background:var(--ink);color:#fff}.ltab button.on::after{width:22px}
+.lcap{font-size:12.5px;color:var(--muted);margin-top:10px}
+.dl{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.dl span{display:flex;gap:8px;align-items:center;background:#fff;border-left:4px solid var(--c);border-radius:12px;padding:8px 12px;font-size:13px;font-weight:600;color:var(--ink)}
+@media(min-width:900px){.lpw{grid-template-columns:1fr 440px;gap:64px}.lpw>div:first-child{position:sticky;top:110px}}</style>
+<section class="bk" id="laudo"><div class="wrap"><div class="lpw"><div class="rv"><span class="chip"><i style="--c:var(--z4)"></i>O que você recebe</span>
+  <h2 class="big">Uma prévia do <em>seu laudo</em>.</h2><p class="sub">O laudo traz os seus resultados, as zonas de treino e o que fazer com eles. Veja três das nove páginas.</p><div class="dl">
+   <span style="--c:var(--z2)">Laudo completo</span><span style="--c:var(--z3)">Zonas Z1 a Z5</span><span style="--c:var(--z1)">Limiares L1 e L2</span><span style="--c:var(--z4)">Cartão de configuração do relógio</span><span style="--c:var(--z5)">Guia de interpretação</span>
+  </div></div><div class="lp rv" id="lau">
+   <div class="ltab" role="tablist">
+    <button role="tab" class="on" data-i="0" style="--c:var(--z5)">Máximos</button>
+    <button role="tab" data-i="1" style="--c:var(--z2)">Curvas</button>
+    <button role="tab" data-i="2" style="--c:var(--z3)">Zonas</button>
+   </div>
+   <div class="lpg">
+    <img class="on" src="/midia/img/laudo-1.jpg" alt="Página de máximos e recuperação do laudo de ventilometria da MedFit" width="1000" height="1416" loading="lazy">
+    <img src="/midia/img/laudo-2.jpg" alt="Página das curvas do teste, com frequência cardíaca, ventilação e limiares" width="1000" height="1416" loading="lazy">
+    <img src="/midia/img/laudo-3.jpg" alt="Página das zonas de treino calculadas a partir do teste" width="1000" height="1416" loading="lazy">
+   </div>
+   <p class="lcap">Laudo real de um teste na MedFit · nome do avaliado oculto · 9 páginas no total</p>
+  </div></div></div></section>
 <style>.band{margin:0;display:grid;gap:18px;align-items:center}.band .bi{border-radius:24px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px -40px rgba(12,20,17,.6)}.band .bi.h{aspect-ratio:9/8}.band img{width:100%;height:100%;object-fit:cover;display:block}.band figcaption{font-family:"Playfair Display";font-size:clamp(19px,2.4vw,28px);line-height:1.25;color:var(--ink)}.band figcaption:before{content:"";display:block;width:56px;height:6px;border-radius:6px;margin-bottom:14px;background:linear-gradient(90deg,var(--z1),var(--z2),var(--z3),var(--z4),var(--z5))}@media(min-width:760px){.band{grid-template-columns:minmax(0,420px) 1fr;gap:44px}}</style><section class="bk" style="padding-top:8px;padding-bottom:8px"><div class="wrap"><figure class="band rv"><div class="bi"><img src="/midia/img/laudo-3.jpg" alt="Página do laudo com as zonas de treino calculadas a partir do teste de VO₂máx" loading="lazy" style="object-position:50% 40%"></div><figcaption>Página do laudo com as suas zonas de treino em frequência cardíaca e ritmo, prontas para o relógio.</figcaption></figure></div></section>
 
 <section class="bk dk"><div class="wrap tx"><div class="rv"><span class="chip"><i></i>Como é o teste</span><h2 class="big">Do primeiro estágio <em>às zonas no pulso.</em></h2></div><div class="st"><span class="fill"></span><div class="rv" style="--sc:var(--z1)"><small>Etapa 01</small><b>Antes do esforço</b><p>Objetivos, sinais vitais e triagem pré-participação.</p></div><div class="rv" style="--sc:var(--z3)"><small>Etapa 02</small><b>O teste</b><p>Intensidade progressiva até o seu limite, com recuperação ativa monitorada.</p></div><div class="rv" style="--sc:var(--z5)"><small>Etapa 03</small><b>Resultados</b><p>Laudo, zonas de treino, cartão de configuração do relógio e guia de interpretação.</p></div></div></div></section>
@@ -284,6 +311,8 @@ const sts=$$('.st');function rail(){sts.forEach(st=>{const r=st.getBoundingClien
 addEventListener('scroll',rail,{passive:true});rail();
 /* vídeos dos cards: só tocam visíveis */
 $$('video.lv').forEach(v=>new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)v.play().catch(()=>{});else v.pause()}),{threshold:.3}).observe(v));
+/* prévia do laudo: abas */
+(()=>{const l=$('#lau');if(!l)return;const bs=l.querySelectorAll('.ltab button'),is=l.querySelectorAll('.lpg img');bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(z=>z.classList.toggle('on',z===b));is.forEach((im,k)=>im.classList.toggle('on',k==b.dataset.i))}))})();
 /* VO2 ao vivo: painel sincronizado com o vídeo */
 const lv=$('#lvid');if(lv){const zc=['var(--z1)','var(--z2)','var(--z3)','var(--z4)','var(--z5)'];lv.play().catch(()=>{});
  new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)lv.play().catch(()=>{});else lv.pause()}),{threshold:.2}).observe(lv);

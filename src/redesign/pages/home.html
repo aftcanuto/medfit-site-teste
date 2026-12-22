@@ -249,7 +249,7 @@ body.menu .sheet{opacity:1;pointer-events:auto}
             <a href="/vo2/" style="--c:var(--z4)"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><span><b>Teste de VO₂máx</b><small>Limiares 1 e 2, VO₂máx, VAM, FC pico e zonas Z1 a Z5</small></span><span class="ar">→</span></a>
             <a href="/avaliacao/" style="--c:var(--z3)"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg></span><span><b>Avaliação física completa</b><small>Massa muscular, adiposa e óssea, força, potência e resistência muscular, flexibilidade</small></span><span class="ar">→</span></a>
             <a href="/avaliacao/" style="--c:var(--z2)"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="13" cy="4.5" r="2"/><path d="M8 21l3-6 3 2v5M6 12l3-4h5l3 3 3-1"/></svg></span><span><b>Biomecânica da corrida</b><small>Vídeo nos planos sagital e frontal, com ângulos das articulações e ajustes de técnica</small></span><span class="ar">→</span></a>
-            <a href="/taf/" style="--c:var(--z1)"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg></span><span><b>Preparação para o TAF e consultoria</b><small>Treino prescrito a partir dos seus resultados, com reavaliações</small></span><span class="ar">→</span></a>
+            <a href="/taf/" style="--c:var(--z1)"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg></span><span><b>Preparação para o TAF e consultoria</b><small>Treinamento prescrito a partir dos seus resultados, com reavaliações</small></span><span class="ar">→</span></a>
           </div>
           <a class="btn" href="/avaliacao/" style="align-self:flex-start;margin:4px 0 14px;background:var(--z2)">Ver avaliações <span style="color:var(--z2)">→</span></a>
           <div class="who2"><span><b>André Felipe Teixeira Canuto</b> · CREF 063968-G/MG · Antropometrista ISAK nível 1</span></div>
@@ -261,7 +261,7 @@ body.menu .sheet{opacity:1;pointer-events:auto}
 
 <!-- ============ VO2 SCROLL ============ -->
 <style>
-#vo2{position:relative;height:380vh;background:var(--ink)}
+
 .stg{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--ink)}
 .stg canvas{position:absolute;inset:0;width:100%;height:100%}
 .stg .pst{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
@@ -305,30 +305,44 @@ body.menu .sheet{opacity:1;pointer-events:auto}
  .bt{left:7vw;right:auto;top:26vh;width:calc(100vw - 13vw - var(--pw) - 56px);max-width:520px}.bt h2{color:#fff;font-size:clamp(30px,3.7vw,56px)}.bt .big2{font-size:clamp(80px,9vw,150px)}.bt p{color:#b9c6c0}.bt .big2 u{-webkit-text-fill-color:#fff}
  .hud{left:auto;right:calc(6vw + 18px);bottom:calc(var(--pt) + 18px);width:calc(var(--pw) - 36px)}}
 </style>
-<section id="vo2" aria-label="Teste de VO2máx na prática">
-  <div class="stg" id="stg">
-    <img class="pst" id="pst" src="/midia/frames/f_001.jpg" alt="Avaliada correndo na esteira com a máscara de ventilometria">
-    <canvas id="cv"></canvas>
-    <div class="shd"></div><div class="flash" id="flash"></div>
-    <div class="bt" data-a="0" data-b=".13" style="opacity:1;transform:none">
-      <span class="chip"><i></i>Veja na prática</span>
-      <h2>Teste de VO₂máx: <em>conheça seus números.</em></h2>
-      <p>Role a tela e acompanhe um teste real na MedFit.</p>
-      <button class="vplay" id="vplay" type="button"><i>▶</i>Ver demonstração</button>
-    </div>
-    <div class="bt" data-a=".16" data-b=".44" style="--c:var(--z2)"><span class="chip"><i style="--c:var(--z1)"></i>Estágio 1</span><h2>Começa leve. <em>Sobe aos poucos.</em></h2><p>A intensidade aumenta a cada estágio, no ritmo de cada avaliado.</p></div>
-    <div class="bt" data-a=".5" data-b=".68" style="--c:var(--z2)"><span class="bdg"><i>L1</i><span><small>Limiar 1</small><b>11 km/h</b></span></span><h2>Aqui o esforço <em>deixa de ser leve.</em></h2></div>
-    <div class="bt" data-a=".75" data-b=".88" style="--c:var(--z4)"><span class="bdg"><i>L2</i><span><small>Limiar 2</small><b>14 km/h</b></span></span><h2>O ritmo que você <em>sustenta no limite.</em></h2></div>
-    <div class="bt" data-a=".91" data-b="1.2"><span class="chip"><i style="--c:var(--z5)"></i>Seu VO₂máx</span><div class="big2"><span id="bigv">52</span><u>ml/kg/min</u></div><a class="btn" href="/vo2/" style="margin-top:14px">Conhecer o teste <span>→</span></a></div>
-    <div class="hud">
-      <div class="ht"><span id="stgl">Estágio 1 · aquecimento</span><span class="lv"><i></i>Ao vivo</span></div>
-      <div class="vl"><div><small>Velocidade</small><b class="num" id="vS">5,0</b><u>km/h</u></div><div><small>Freq. card.</small><b class="num" id="vH">92</b><u>bpm</u></div><div><small>VO₂</small><b class="num" id="vV">14</b><u>ml/kg/min</u></div></div>
-      <div class="zb"><span class="tk" id="t1" style="left:50%"></span><span class="tk" id="t2" style="left:75%"></span><span class="cv" id="zcv"></span><span class="kn" id="zkn"></span></div>
-      <div class="zlb"><span>Z1</span><span>Z2</span><span>Z3</span><span>Z4</span><span>Z5</span></div>
-      <div class="ill">Valores ilustrativos</div>
-    </div>
-  </div>
-</section>
+<style>
+#vo2 .live{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:3/4;background:#0C1411;box-shadow:0 30px 60px -32px rgba(12,20,17,.6)}
+#vo2 .live video{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+#vo2 .live::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(12,20,17,.85));pointer-events:none}
+#vo2 .lhud{position:absolute;left:10px;right:10px;bottom:10px;z-index:2;background:rgba(12,20,17,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:10px;color:#fff}
+#vo2 .lhud .ht{display:flex;justify-content:space-between;font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#9fb0a8}
+#vo2 .lhud .ht i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--z5);margin-right:6px;animation:blk 1s infinite}
+#vo2 .lhud .vl{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:7px 0 9px}
+#vo2 .lhud .vl div{background:rgba(255,255,255,.06);border-radius:10px;padding:6px 8px}
+#vo2 .lhud .vl small{display:block;font-size:9px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:#8a9a93}
+#vo2 .lhud .vl b{display:block;font:800 24px/1.05 "Barlow Condensed";font-variant-numeric:tabular-nums}
+#vo2 .lhud .vl u{text-decoration:none;font-size:10px;color:#8a9a93}
+#vo2 .lhud .zb{position:relative;height:8px;border-radius:4px;background:var(--zones)}
+#vo2 .lhud .zb .cv{position:absolute;top:0;right:0;bottom:0;background:rgba(12,20,17,.75);border-radius:0 4px 4px 0}
+#vo2 .lhud .zb .kn{position:absolute;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:#fff;border:3px solid var(--lz,var(--z1));box-shadow:0 0 12px var(--lz,var(--z1))}
+#vo2 .lhud .zr{display:flex;justify-content:space-between;align-items:center;margin-top:7px;font-size:11px;color:#cfd9d4}
+#vo2 .lhud .zr b{font:800 14px "Barlow Condensed";padding:2px 10px;border-radius:999px;background:var(--lz,var(--z1))}
+#vo2 .lhud .ill{font-size:9px;color:#7f8f88}
+#vo2 .lmk{position:absolute;left:12px;top:12px;z-index:2;display:flex;flex-direction:column;gap:6px}
+#vo2 .lmk span{font:800 13px "Barlow Condensed";color:#fff;padding:4px 10px;border-radius:8px;opacity:0;transform:translateX(-8px);transition:all .4s}
+#vo2 .lmk span.on{opacity:1;transform:none}
+@keyframes blk{50%{opacity:.25}}
+#vo2 .vlw{display:grid;gap:26px;align-items:center}
+#vo2 .live{max-width:440px;width:100%;justify-self:center}
+@media(min-width:900px){#vo2 .vlw{grid-template-columns:1fr 440px;gap:64px}}
+</style>
+<section class="sec" id="vo2" aria-label="Teste de VO2máx na prática"><div class="wrap"><div class="vlw">
+ <div class="rv"><span class="chip"><i style="--c:var(--z4)"></i>Veja na prática</span><h2 class="big">Teste de VO₂máx: <em>conheça seus números.</em></h2>
+ <p class="sub">Um teste real na MedFit. A velocidade sobe a cada estágio e o painel mostra a frequência cardíaca, o VO₂ e a zona de treino em tempo real.</p>
+ <a class="btn" href="/vo2/" style="margin-top:18px">Conheça o teste <span>→</span></a></div>
+ <div class="live rv"><video id="lvid" src="/midia/video/vo2-teste.mp4" poster="/midia/img/vo2-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Teste de VO2máx em andamento na esteira"></video>
+<div class="lmk"><span id="m1" style="background:var(--z2)">L1 · 11 km/h</span><span id="m2" style="background:var(--z4)">L2 · 14 km/h</span></div>
+<div class="lhud"><div class="ht"><span><i></i>Ao vivo</span><span id="lst">Estágio 1</span></div>
+<div class="vl"><div><small>Velocidade</small><b id="lv1">5,0</b><u>km/h</u></div><div><small>Freq. card.</small><b id="lv2">92</b><u>bpm</u></div><div><small>VO₂</small><b id="lv3">14</b><u>ml/kg/min</u></div></div>
+<div class="zb"><span class="cv" id="lcv"></span><span class="kn" id="lkn"></span></div>
+<div class="zr"><span>Zona atual <b id="lzn">Z1</b></span><span class="ill">Valores ilustrativos</span></div></div></div>
+  
+</div></div></section>
 
 <!-- ============ ZONAS: ANTES E DEPOIS + PRÉVIA DO LAUDO ============ -->
 <style>
@@ -409,6 +423,9 @@ body.menu .sheet{opacity:1;pointer-events:auto}
   <span class="chip"><i style="--c:var(--z3)"></i>Zonas de treino</span>
   <h2 class="big">As zonas <em>do seu corpo</em>, não da média.</h2>
   <p class="sub">Neste teste, a FC máxima medida ficou quase igual à estimada pela idade, e mesmo assim as zonas mudaram. Quem define as faixas são os seus limiares.</p>
+  <a class="btn" href="/vo2/#laudo" style="margin-top:18px">Veja a prévia do laudo <span>→</span></a>
+ </div>
+ <div>
   <div class="cmp rv" id="cmp" style="--x:50%">
    <div class="cp est">
     <h4><span>Estimativa pela idade</span><span>49 anos</span></h4>
@@ -427,27 +444,7 @@ body.menu .sheet{opacity:1;pointer-events:auto}
   <p class="tip">Arraste para comparar · dados do mesmo teste do laudo</p>
  </div>
 
- <div class="lh">
-  <span class="chip"><i style="--c:var(--z4)"></i>O que você recebe</span>
-  <h2 class="big">Uma prévia do <em>seu laudo</em>.</h2>
-  
-  <div class="lp rv" id="lau">
-   <div class="ltab" role="tablist">
-    <button role="tab" class="on" data-i="0" style="--c:var(--z5)">Máximos</button>
-    <button role="tab" data-i="1" style="--c:var(--z2)">Curvas</button>
-    <button role="tab" data-i="2" style="--c:var(--z3)">Zonas</button>
-   </div>
-   <div class="lpg">
-    <img class="on" src="/midia/img/laudo-1.jpg" alt="Página de máximos e recuperação do laudo de ventilometria da MedFit" width="1000" height="1416" loading="lazy">
-    <img src="/midia/img/laudo-2.jpg" alt="Página das curvas do teste, com frequência cardíaca, ventilação e limiares" width="1000" height="1416" loading="lazy">
-    <img src="/midia/img/laudo-3.jpg" alt="Página das zonas de treino calculadas a partir do teste" width="1000" height="1416" loading="lazy">
-   </div>
-   <p class="lcap">Laudo real de um teste na MedFit · nome do avaliado oculto · 9 páginas no total</p>
-  </div>
-  <div class="dl">
-   <span style="--c:var(--z2)">Laudo completo</span><span style="--c:var(--z3)">Zonas Z1 a Z5</span><span style="--c:var(--z1)">Limiares L1 e L2</span><span style="--c:var(--z4)">Cartão de configuração do relógio</span><span style="--c:var(--z5)">Guia de interpretação</span>
-  </div>
- </div>
+ 
 </div></div></section>
 
 <!-- ============ AVALIAÇÃO (cards empilhados) ============ -->
@@ -658,7 +655,7 @@ const OB=[
 ];
 $('#og').innerHTML=OB.map((o,i)=>`<button class="ob" type="button" style="--c:${o.c}" data-i="${i}"><span class="zn">0${i+1}</span><span><b>${o.t}</b><br><small>${o.s}</small></span></button>`).join('');
 function showOb(i){const o=OB[i];$$('.ob').forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-pressed',k===i)});const a=$('#oa');a.style.setProperty('--oc',o.c);
- a.innerHTML=`<div class="fade"><small style="font:800 12px Inter;letter-spacing:1.3px;color:${o.c}">${o.z}</small><h3>${o.h}</h3><p>${o.p}</p></div><div class="fade" style="display:grid;gap:14px"><ul>${o.l.map(x=>`<li>${x}</li>`).join('')}</ul><div class="who"><img src="/midia/img/${o.who}" alt="">${o.wn}</div><a class="btn" href="https://wa.me/5531995995428?text=${encodeURIComponent('Olá! Vim pelo site. Meu objetivo: '+o.t+'.')}" target="_blank" rel="noopener">Começar por aqui <span>→</span></a></div>`}
+ a.innerHTML=`<div class="fade"><small style="font:800 12px Inter;letter-spacing:1.3px;color:${o.c}">${o.z}</small><h3>${o.h}</h3><p>${o.p}</p></div><div class="fade" style="display:grid;gap:14px"><ul>${o.l.map(x=>`<li>${x}</li>`).join('')}</ul><div class="who"><img src="/midia/img/${o.who}" alt="${o.wn.replace('Com a ','').replace('o André','André Canuto')}">${o.wn}</div><a class="btn" href="https://wa.me/5531995995428?text=${encodeURIComponent('Olá! Vim pelo site. Meu objetivo: '+o.t+'.')}" target="_blank" rel="noopener">Começar por aqui <span>→</span></a></div>`}
 $$('.ob').forEach(b=>b.addEventListener('click',()=>showOb(+b.dataset.i)));showOb(0);
 
 
@@ -682,43 +679,15 @@ $$('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.parentEleme
 const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
 $$('.rv').forEach(el=>ro.observe(el));
 
-/* ===== vídeo no scroll ===== */
-const N=156,frames=new Array(N),cv=$('#cv'),ctx=cv.getContext('2d'),sec=$('#vo2');
-let started=false,cur=0,target=0,last=-1,wall='#d8d6d2',manual=null,playing=false,crossed=[0,0];
-const src=i=>'/midia/frames/f_'+String(i+1).padStart(3,'0')+'.jpg';
-function load(i){return new Promise(r=>{const im=new Image();im.onload=()=>{frames[i]=im;r()};im.onerror=r;im.src=src(i)})}
-function startLoad(){if(started)return;started=true;
- load(0).then(()=>{sample(frames[0]);size();draw(0,true);$('#pst').style.opacity=0;
-  const order=[];for(const s of [8,4,2,1])for(let i=0;i<N;i+=s)if(!order.includes(i))order.push(i);
-  let p=Promise.resolve();for(let k=0;k<order.length;k+=12){const g=order.slice(k,k+12);p=p.then(()=>Promise.all(g.map(load)))}})}
-new IntersectionObserver(es=>{if(es[0].isIntersecting)startLoad()},{rootMargin:'120% 0px'}).observe(sec);
-function sample(im){try{const c=document.createElement('canvas');c.width=20;c.height=2;const g=c.getContext('2d');g.drawImage(im,0,0,im.width,im.height*.04,0,0,20,2);const d=g.getImageData(0,0,20,2).data;let r=0,gg=0,b=0;for(let k=0;k<d.length;k+=4){r+=d[k];gg+=d[k+1];b+=d[k+2]}const n=d.length/4;wall=`rgb(${r/n|0},${gg/n|0},${b/n|0})`}catch(e){}}
-function size(){const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);last=-1}
-addEventListener('resize',()=>{if(started){size();draw(Math.round(cur),true)}});
-function near(i){if(frames[i])return frames[i];for(let d=1;d<N;d++){if(frames[i-d])return frames[i-d];if(frames[i+d])return frames[i+d]}return null}
-function draw(i,force){if(i===last&&!force)return;const im=near(i);if(!im)return;last=i;
- const r=cv.getBoundingClientRect(),d=cv.width/(r.width||1),cw=cv.width,ch=cv.height,iw=im.width,ih=im.height;let w,h,x,y;
- if(cw/ch<.8){const hud=$('.hud').getBoundingClientRect().height*d,bottom=ch-hud+48*d,text=(innerWidth>=700?120:350)*d;
-  h=Math.max(cw*ih/iw*1.02,Math.min(bottom,(bottom-text)/.78));w=h*iw/ih;x=(cw-w)/2;y=bottom-h;ctx.fillStyle=wall;ctx.fillRect(0,0,cw,ch)}
- else{const s=Math.max(cw/iw,ch/ih);w=iw*s;h=ih*s;x=(cw-w)/2;y=Math.min(0,Math.max(ch-h,ch*.5-h*.42))}
- ctx.drawImage(im,x,y,w,h);
- if(y>0){const g=ctx.createLinearGradient(0,y,0,y+60*d);g.addColorStop(0,wall);g.addColorStop(1,'rgba(0,0,0,0)');ctx.fillStyle=g;ctx.fillRect(0,y-1,cw,60*d)}
- if(y+h<ch){ctx.fillStyle='#0C1411';ctx.fillRect(0,y+h,cw,ch-y-h)}}
-const beats=$$('.bt');
-function prog(){const r=sec.getBoundingClientRect(),t=sec.offsetHeight-innerHeight;return Math.min(1,Math.max(0,-r.top/t))}
-function ui(p){const st=Math.min(11,Math.floor(p*12));$('#vS').textContent=(5+st).toFixed(1).replace('.',',');$('#vH').textContent=Math.round(92+p*96);$('#vV').textContent=Math.round(14+Math.pow(p,1.15)*38);
- $('#stgl').textContent='Estágio '+(st+1)+(st===0?' · aquecimento':st===11?' · esforço máximo':'');
- const z=p<.3?0:p<.5?1:p<.75?2:p<.91?3:4;document.documentElement.style.setProperty('--zc',zc[z]);
- const pos=Math.min(98,Math.max(2,p*100));$('#zkn').style.left=pos+'%';$('#zcv').style.left=pos+'%';
- $('#t1').classList.toggle('on',p>=.5);$('#t2').classList.toggle('on',p>=.75);$$('.zlb span').forEach((s,k)=>s.classList.toggle('on',k===z));
- [[.5,'var(--z2)'],[.75,'var(--z4)']].forEach(([t,c],k)=>{const now=p>=t;if(now&&!crossed[k]){const f=$('#flash');f.style.setProperty('--fc',c);f.classList.remove('go');void f.offsetWidth;f.classList.add('go')}crossed[k]=now});
- beats.forEach(b=>{const a=+b.dataset.a,o=+b.dataset.b,fd=.035;let v=p<a?0:p<a+fd?(p-a)/fd:p<o-fd?1:p<o?(o-p)/fd:0;if(a===0&&p<fd)v=1;b.style.opacity=v;b.style.transform=`translateY(${(1-v)*16}px)`;b.classList.toggle('on',v>.5)});
- if(p>.9)$('#bigv').textContent=Math.round(30+22*Math.min(1,(p-.9)/.04))}
-function tick(){const sp=prog();if(manual!==null&&!playing&&sp>.01)manual=null;target=(manual!==null?manual:sp)*(N-1);
- cur+=(target-cur)*.18;if(Math.abs(target-cur)<.01)cur=target;if(started)draw(Math.round(cur));ui(cur/(N-1));requestAnimationFrame(tick)}
-requestAnimationFrame(tick);
-$('#vplay').addEventListener('click',()=>{startLoad();playing=true;manual=0;const t0=performance.now();(function f(n){if(!playing)return;manual=Math.min(1,(n-t0)/11000);if(manual<1)requestAnimationFrame(f);else playing=false})(t0)});
-
+/* VO2 ao vivo: painel sincronizado com o vídeo */
+const lv=$('#lvid');if(lv){const zc=['var(--z1)','var(--z2)','var(--z3)','var(--z4)','var(--z5)'];lv.play().catch(()=>{});
+ new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)lv.play().catch(()=>{});else lv.pause()}),{threshold:.2}).observe(lv);
+ let t0=performance.now();
+ (function tick(now){const D=lv.duration&&isFinite(lv.duration)?lv.duration:12;const vt=lv.readyState>1&&!lv.paused?lv.currentTime:((now-t0)/1000)%D;const p=Math.min(1,vt/D);
+  const st=Math.min(11,Math.floor(p*12));$('#lv1').textContent=(5+st).toFixed(1).replace('.',',');$('#lv2').textContent=Math.round(92+p*96);$('#lv3').textContent=Math.round(14+Math.pow(p,1.15)*38);
+  $('#lst').textContent='Estágio '+(st+1);const z=p<.3?0:p<.5?1:p<.75?2:p<.91?3:4;const box=lv.parentElement;box.style.setProperty('--lz',zc[z]);$('#lzn').textContent='Z'+(z+1);
+  const pos=Math.min(98,Math.max(2,p*100));$('#lkn').style.left=pos+'%';$('#lcv').style.left=pos+'%';$('#m1').classList.toggle('on',p>=.5);$('#m2').classList.toggle('on',p>=.75);
+  requestAnimationFrame(tick)})(t0)}
 /* método: trilho preenche com o scroll */
 const mt=$('#mt'),ms=$$('.ms');
 function rail(){const r=mt.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.7-r.top)/r.height));$('#rail').style.height=(p*100)+'%';ms.forEach(m=>{const mr=m.getBoundingClientRect();m.classList.toggle('lit',mr.top<innerHeight*.7)})}
@@ -733,7 +702,7 @@ bk.addEventListener('click',()=>{if(backY!==null)scrollTo({top:backY,behavior:'s
 
 /* scroll geral */
 const mb=$('#mb'),cta=$('#agendar');
-function onS(){const h=document.documentElement;const pr=h.scrollTop/(h.scrollHeight-h.clientHeight);$('#nz2').style.clipPath=`inset(0 ${(100-pr*100).toFixed(2)}% 0 0)`;const r=cta.getBoundingClientRect();const v=$('#vo2').getBoundingClientRect(),inV=v.top<innerHeight*.5&&v.bottom>innerHeight*.5;mb.classList.toggle('show',h.scrollTop>500&&!inV&&r.top>innerHeight);rail()}
+function onS(){const h=document.documentElement;const pr=h.scrollTop/(h.scrollHeight-h.clientHeight);$('#nz2').style.clipPath=`inset(0 ${(100-pr*100).toFixed(2)}% 0 0)`;const r=cta.getBoundingClientRect();const inV=false;mb.classList.toggle('show',h.scrollTop>500&&!inV&&r.top>innerHeight);rail()}
 addEventListener('scroll',onS,{passive:true});onS();
 
 /* comparador de zonas */

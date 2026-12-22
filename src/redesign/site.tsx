@@ -16,7 +16,7 @@ const ORG_ID = `${SITE.url}/#medfit`;
 
 export const HOME_TITLE = "MedFit — Medicina, Avaliação Física e Performance em BH";
 export const HOME_DESCRIPTION =
-  "Medicina e fisiologia do exercício na Pampulha, BH: saúde metabólica e hormonal, emagrecimento, avaliação médica para a prática esportiva, atestado para TAF com ECG, teste de VO₂máx e avaliação física.";
+  "Medicina e fisiologia do exercício na Pampulha, BH: consulta médica, emagrecimento, atestado para TAF com ECG, teste de VO₂máx e avaliação física completa.";
 
 export function pageMetadata(key: PageKey): Metadata {
   const m = META[key];
@@ -150,8 +150,31 @@ const SERVICES: Partial<Record<PageKey, [string, string]>> = {
   avaliacao: ["Avaliação física completa", "Avaliação física"],
 };
 
+function articleList() {
+  const keys = (Object.keys(META) as PageKey[]).filter((k) => entry(k).parent === "artigos");
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: entry("artigos" as PageKey).title,
+    description: entry("artigos" as PageKey).description,
+    url: abs(entry("artigos" as PageKey).route),
+    inLanguage: "pt-BR",
+    publisher: { "@id": ORG_ID },
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: keys.map((k, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        url: abs(entry(k).route),
+        name: entry(k).title,
+      })),
+    },
+  };
+}
+
 export function schemas(key: PageKey): object[] {
   const out: object[] = [];
+  if (key === ("artigos" as PageKey)) out.push(articleList());
   if (key !== "home") out.push(breadcrumb(key));
   const s = SERVICES[key];
   if (s) out.push(service(key, s[0], s[1]));
