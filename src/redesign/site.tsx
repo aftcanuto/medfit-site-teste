@@ -100,7 +100,7 @@ export const ANDRE = {
   "@id": `${SITE.url}/#andre`,
   name: "André Felipe Teixeira Canuto",
   alternateName: "André Canuto",
-  jobTitle: "Fisiologista",
+  jobTitle: "Profissional de Educação Física",
   identifier: { "@type": "PropertyValue", propertyID: "CREF-MG", value: "063968-G/MG" },
   worksFor: { "@id": ORG_ID },
   sameAs: ["https://instagram.com/canuto.saude"],

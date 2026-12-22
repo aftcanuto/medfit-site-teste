@@ -284,7 +284,7 @@ export const FOOTER = {
     ],
   },
   legal: "MedFit Saúde e Bem-estar · Belo Horizonte, MG",
-  responsavelTecnico: "Responsável técnica: Dra. Denise Nunes Lacerda — CRM-MG 109474 · Fisiologista: André Felipe Teixeira Canuto — CREF 063968-G/MG",  // ← editar responsável técnico
+  responsavelTecnico: "Responsável técnica: Dra. Denise Nunes Lacerda — CRM-MG 109474 · Profissional de Educação Física: André Felipe Teixeira Canuto — CREF 063968-G/MG",  // ← editar responsável técnico
 };
 
 
