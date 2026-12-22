@@ -102,6 +102,7 @@ export const DENISE = {
   jobTitle: "Médica",
   identifier: { "@type": "PropertyValue", propertyID: "CRM-MG", value: "109474" },
   worksFor: { "@id": ORG_ID },
+  sameAs: ["https://www.doctoralia.com.br/perfil/denise-nunes-lacerda"],
 };
 export const ANDRE = {
   "@context": "https://schema.org",
