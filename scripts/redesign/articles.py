@@ -124,6 +124,116 @@ ARTS = [
 <h2>Com que frequência repetir</h2>
 <p>A cada 8 a 12 semanas, ou conforme o acompanhamento médico ou o plano de treino.</p>
 """),
+ dict(key="artigo-atestado-taf", slug="atestado-medico-para-taf", color="var(--z5)",
+  title="Atestado médico para TAF: quando tirar e o que a consulta inclui",
+  desc="Quando tirar o atestado médico para o TAF, o que a consulta avalia e por que o ECG costuma fazer parte. Atendimento na Pampulha, BH.",
+  lead="O que o edital costuma pedir, o que acontece na consulta e o que levar.",
+  cta=("/taf/", "Atestado e treinamento para TAF"), rel=["artigo-treino", "artigo-vo2max"],
+  body="""
+<p>A maioria dos concursos com teste físico pede um atestado médico de aptidão antes da prova. Ele confirma que o candidato pode fazer os testes com segurança. Cada edital define o modelo do documento, o prazo de validade e os exames exigidos.</p>
+<h2>Quando tirar</h2>
+<p>O prazo vem no edital. Em vários concursos, o atestado precisa ter sido emitido poucos dias ou semanas antes do teste físico. Por isso, vale ler o edital assim que sair a convocação e marcar a consulta dentro da janela pedida.</p>
+<h2>O que a consulta inclui</h2>
+<ul>
+<li>História clínica: doenças, cirurgias, medicamentos e sintomas ao esforço.</li>
+<li>Exame físico, com pressão arterial e frequência cardíaca.</li>
+<li>Eletrocardiograma (ECG), quando o edital pede ou quando a avaliação indica.</li>
+<li>Emissão do atestado no modelo do edital.</li>
+</ul>
+<p>Na MedFit, a consulta é feita pela Dra. Denise, com o ECG no próprio consultório, e o atestado sai no mesmo dia.</p>
+<h2>O que levar</h2>
+<p>O edital, ou o modelo de atestado que ele traz, e os exames recentes que você tiver. Se usa algum medicamento contínuo, leve o nome e a dose.</p>
+<h2>Depois do atestado</h2>
+<p>Com a aptidão confirmada, o próximo passo é o treinamento para os testes do edital, a partir de uma avaliação física com os mesmos testes da banca.</p>
+"""),
+ dict(key="artigo-ergometrico", slug="teste-ergometrico-ou-vo2max", color="var(--z4)",
+  title="Teste ergométrico ou teste de VO₂máx: qual a diferença",
+  desc="O teste ergométrico é um exame médico do coração; o teste de VO₂máx com ventilometria mede a aptidão e gera zonas de treino. Veja quando cada um é indicado.",
+  lead="Os dois são feitos na esteira, mas respondem a perguntas diferentes.",
+  cta=("/vo2/", "Teste de VO₂máx"), rel=["artigo-vo2max", "artigo-zonas"],
+  body="""
+<p>Os dois testes são feitos em esteira, com esforço progressivo, mas respondem a perguntas diferentes.</p>
+<h2>Teste ergométrico</h2>
+<p>É um exame médico complementar. Avalia como o coração responde ao esforço, com eletrocardiograma, pressão arterial e sintomas durante o teste<sup><a href="#f1">1</a></sup>. É usado para investigar doenças cardiovasculares, avaliar risco e acompanhar tratamentos, e é solicitado e conduzido por médico. Quando o exame inclui a análise dos gases respirados, passa a se chamar teste cardiopulmonar de exercício.</p>
+<h2>Teste de VO₂máx com ventilometria</h2>
+<p>É um teste de aptidão física voltado ao treino. Mede a ventilação durante o esforço e entrega o VO₂máx, os limiares 1 e 2, a velocidade aeróbia máxima e as zonas de treino. Não é um exame diagnóstico e não substitui o teste ergométrico quando ele é indicado.</p>
+<h2>Qual fazer</h2>
+<div class="tbw"><table>
+<thead><tr><th>Pergunta</th><th>Teste indicado</th></tr></thead>
+<tbody>
+<tr><td>Investigar sintomas, risco cardiovascular ou liberar para exercício com doença conhecida</td><td>Teste ergométrico, com médico</td></tr>
+<tr><td>Saber a sua aptidão e treinar na intensidade certa</td><td>Teste de VO₂máx com ventilometria</td></tr>
+</tbody></table></div>
+<p>Na MedFit, a triagem antes do teste identifica quem precisa de avaliação médica antes do esforço máximo, e a Dra. Denise faz essa avaliação quando necessário.</p>
+<div class="refs"><b>Referências</b><ol>
+<li id="f1">Carvalho T. et al. Diretriz Brasileira de Ergometria em População Adulta – 2024. <i>Arq Bras Cardiol</i>, 2024. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11656589/" target="_blank" rel="noopener">Artigo completo</a></li>
+</ol></div>
+"""),
+ dict(key="artigo-assimetria", slug="assimetria-de-forca", color="var(--z3)",
+  title="Assimetria de força entre as pernas: o que significa",
+  desc="O que é a assimetria de força entre os lados, como ela é medida com dinamometria e plataforma de salto e como o resultado orienta o treino.",
+  lead="Como a diferença entre os lados é medida e como ela entra no plano de treino.",
+  cta=("/performance/", "Avaliação de performance esportiva"), rel=["artigo-retorno", "artigo-treino"],
+  body="""
+<p>Assimetria é a diferença de desempenho entre o lado direito e o esquerdo: na força de um grupo muscular, na altura de um salto ou na força aplicada no chão.</p>
+<h2>Como é medida</h2>
+<ul>
+<li><b>Dinamometria:</b> força máxima de cada lado, músculo a músculo (por exemplo, quadríceps e posteriores da coxa).</li>
+<li><b>Plataforma de salto:</b> altura, força e tempo de cada perna em saltos com as duas pernas e com uma perna só.</li>
+</ul>
+<p>O resultado costuma ser expresso como índice de simetria: o lado mais fraco dividido pelo mais forte, em percentual.</p>
+<h2>Como interpretar</h2>
+<p>Na prática, diferenças acima de 10% a 15% costumam ser marcadas como ponto de atenção. A ciência ainda discute quanto a assimetria, sozinha, aumenta o risco de lesão. Mesmo pessoas sem lesão raramente são simétricas em todos os testes<sup><a href="#f1">1</a></sup>, e esportes de um lado só, como o tênis e o beach tennis, criam diferenças esperadas.</p>
+<p>Por isso, a assimetria é lida junto com o esporte, o histórico de lesões e os outros resultados da avaliação, e não como um número isolado.</p>
+<h2>O que muda no treino</h2>
+<p>Quando a diferença é relevante, o treino passa a dar mais atenção ao lado mais fraco, com exercícios unilaterais, e a reavaliação mostra se a diferença diminuiu.</p>
+<div class="refs"><b>Referências</b><ol>
+<li id="f1">Markström J. L. et al. A minority of athletes pass symmetry criteria in a series of hop and strength tests irrespective of having an ACL reconstructed knee or being noninjured. <i>Sports Health</i>, 2022. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9808831/" target="_blank" rel="noopener">Artigo completo</a></li>
+</ol></div>
+"""),
+ dict(key="artigo-composicao", slug="composicao-corporal-no-emagrecimento", color="var(--z2)",
+  title="Composição corporal no emagrecimento: por que olhar além do peso",
+  desc="No emagrecimento, o objetivo é reduzir massa adiposa e preservar massa muscular. Veja por que acompanhar a composição corporal mostra o que a balança não mostra.",
+  lead="O que a balança não mostra e como acompanhar o que realmente mudou.",
+  cta=("/emagrecimento/", "Emagrecimento com acompanhamento médico"), rel=["artigo-bioimpedancia", "artigo-treino"],
+  body="""
+<p>A balança mostra o peso total. Ela não diz se o que saiu foi massa adiposa, massa muscular ou água.</p>
+<h2>O que importa perder</h2>
+<p>No emagrecimento, o objetivo é reduzir a massa adiposa e preservar a massa muscular. A massa muscular ajuda na força, na autonomia e no gasto de energia do dia a dia. Perder peso à custa dela pode deixar a pessoa mais leve, mas menos forte.</p>
+<h2>Como acompanhar</h2>
+<ul>
+<li><b>Bioimpedância:</b> estima massa muscular, massa adiposa e água corporal.</li>
+<li><b>Antropometria ISAK:</b> dobras cutâneas, perímetros e diâmetros medidos com protocolo padronizado.</li>
+<li><b>Circunferência da cintura:</b> um indicador simples da gordura na região do abdômen.</li>
+</ul>
+<p>Cada método é comparado com ele mesmo, avaliação após avaliação, sempre com o mesmo preparo.</p>
+<h2>Quando o peso não muda</h2>
+<p>É comum o peso ficar parado enquanto a massa adiposa cai e a massa muscular sobe, principalmente quando o treino de força entra na rotina. Sem a composição corporal, esse progresso passa despercebido.</p>
+<h2>Na MedFit</h2>
+<p>O emagrecimento é conduzido pela Dra. Denise, com avaliação médica, e a composição corporal é medida no início e nas reavaliações, para ajustar o plano pelos resultados.</p>
+"""),
+ dict(key="artigo-retorno", slug="retorno-ao-esporte-apos-lesao", color="var(--z1)",
+  title="Retorno ao esporte depois de lesão: quais testes ajudam",
+  desc="Testes de força, saltos e simetria ajudam a medir a recuperação antes de voltar ao esporte. Veja o que eles mostram e quem decide a liberação.",
+  lead="O que os testes mostram e como eles apoiam a decisão da equipe que acompanha a recuperação.",
+  cta=("/performance/", "Avaliação de performance esportiva"), rel=["artigo-assimetria", "artigo-treino"],
+  body="""
+<p>Voltar ao esporte depois de uma lesão é uma decisão da equipe que acompanha a recuperação: médico, fisioterapeuta e profissional de educação física. Os testes físicos dão a essa decisão números para comparar com o lado sem lesão e com a própria evolução.</p>
+<h2>O que costuma ser medido</h2>
+<ul>
+<li>Força dos músculos envolvidos, de cada lado, com dinamometria.</li>
+<li>Saltos com uma perna e com as duas, em plataforma de salto.</li>
+<li>Simetria entre os lados nesses testes.</li>
+<li>Capacidade aeróbia, quando o esporte exige.</li>
+</ul>
+<h2>O critério dos 90%</h2>
+<p>Em lesões de joelho, como a do ligamento cruzado anterior, um critério comum é chegar a pelo menos 90% de simetria entre os lados na força e nos saltos. Não há consenso sobre um único critério, e a simetria pode superestimar a recuperação quando o lado sem lesão também perdeu força<sup><a href="#f1">1</a></sup>. Por isso, a comparação com testes feitos antes da lesão, quando existem, e a evolução ao longo do tempo também contam.</p>
+<h2>Onde a avaliação ajuda</h2>
+<p>A avaliação mostra o que ainda falta recuperar, orienta a fase final do treino e registra a evolução até a liberação.</p>
+<div class="refs"><b>Referências</b><ol>
+<li id="f1">Wellsandt E., Failla M. J., Snyder-Mackler L. Limb symmetry indexes can overestimate knee function after anterior cruciate ligament injury. <i>J Orthop Sports Phys Ther</i>, 2017. <a href="https://pubmed.ncbi.nlm.nih.gov/28355978/" target="_blank" rel="noopener">PubMed</a></li>
+</ol></div>
+"""),
 ]
 BY = {a["key"]: a for a in ARTS}
 
@@ -214,7 +324,7 @@ def index():
   </div>
   <div class="sband"></div>
 </header>
-<section class="bk"><div class="wrap"><div class="arl rv">{''.join(card(a) for a in [BY['artigo-treino'], BY['artigo-vo2max'], BY['artigo-zonas'], BY['artigo-bioimpedancia']])}</div></div></section>
+<section class="bk"><div class="wrap"><div class="arl rv">{''.join(card(a) for a in [BY[k] for k in ['artigo-retorno','artigo-composicao','artigo-assimetria','artigo-ergometrico','artigo-atestado-taf','artigo-treino','artigo-vo2max','artigo-zonas','artigo-bioimpedancia']])}</div></div></section>
 """ + dark([("/avaliacao/", "Avaliações", "#1D9E75"), ("/vo2/", "Teste de VO₂máx", "#E09A2E"), ("/sobre-a-medfit/", "Quem somos", "#14724F")]) + TAIL
     return h
 

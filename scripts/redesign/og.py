@@ -22,6 +22,11 @@ P = {
  "artigo-treino": ("adipometro.jpg", "Treinar a partir", "da avaliação.", "Artigo · MedFit"),
  "artigo-zonas": ("vo2.jpg", "Zonas de treino", "na prática.", "Artigo · MedFit"),
  "artigo-bioimpedancia": ("composicao.jpg", "O que a bioimpedância", "mostra.", "Artigo · MedFit"),
+ "artigo-atestado-taf": ("denise.jpg", "Atestado médico", "para TAF.", "Artigo · MedFit"),
+ "artigo-ergometrico": ("vo2.jpg", "Teste ergométrico", "ou VO₂máx?", "Artigo · MedFit"),
+ "artigo-assimetria": ("andre-avaliacao.jpg", "Assimetria de força", "entre as pernas.", "Artigo · MedFit"),
+ "artigo-composicao": ("adipometro.jpg", "Composição corporal", "no emagrecimento.", "Artigo · MedFit"),
+ "artigo-retorno": ("andre-avaliacao.jpg", "Retorno ao esporte", "depois de lesão.", "Artigo · MedFit"),
 }
 logo = Image.open(IMG / "logo-h.png").convert("RGBA")
 for key, (img, l1, l2, sub) in P.items():
