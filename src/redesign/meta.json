@@ -82,15 +82,42 @@
  },
  "performance": {
   "route": "/performance/",
-  "title": "TAF e Performance Esportiva em Belo Horizonte",
-  "description": "Atestado médico de aptidão física para TAF com ECG (PMMG, Polícia Civil, Bombeiros, Guarda Municipal, Polícia Penal) e avaliação de performance em BH.",
+  "title": "Avaliação de Performance Esportiva em Belo Horizonte",
+  "description": "Avaliação de performance para quem treina e compete: VO₂máx com ventilometria esportiva, força, potência na plataforma de salto, assimetrias e biomecânica da corrida. Pampulha, BH.",
   "faq": [
    [
-    "Quanto tempo antes da prova devo começar?",
-    "Quanto antes, melhor: assim há tempo para avaliar, treinar e reavaliar antes da data do TAF."
+    "Preciso competir para fazer a avaliação?",
+    "Não. A avaliação serve para quem treina com objetivo de desempenho, em qualquer nível."
    ],
    [
-    "O que levar na consulta do atestado para o TAF?",
+    "Em quanto tempo recebo o relatório?",
+    "Em até 3 dias úteis, por WhatsApp ou e-mail."
+   ],
+   [
+    "De quanto em quanto tempo reavaliar?",
+    "A cada ciclo de treinamento, por volta de 12 semanas."
+   ],
+   [
+    "Vou prestar concurso. Esta é a página certa?",
+    "Para concursos, veja a página de atestado e treinamento para TAF."
+   ],
+   [
+    "Atendem convênio?",
+    "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
+   ],
+   [
+    "Quais as formas de pagamento?",
+    "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
+   ]
+  ]
+ },
+ "taf": {
+  "route": "/taf/",
+  "title": "Atestado e Treinamento para TAF em Belo Horizonte",
+  "description": "Atestado médico para TAF com ECG, no mesmo dia, e treinamento para TAF, TCF e TACF: preparação física para concursos a partir de avaliação com dados. Pampulha, BH.",
+  "faq": [
+   [
+    "O que levar na consulta do atestado?",
     "Nada. O edital é informado na hora de marcar. A Dra. Denise faz a consulta clínica e o eletrocardiograma (ECG)."
    ],
    [
@@ -100,6 +127,30 @@
    [
     "Para quais concursos vocês emitem o atestado?",
     "Para todos os concursos de Belo Horizonte e da Região Metropolitana, como PMMG, Polícia Civil, Corpo de Bombeiros, Guarda Municipal e Polícia Penal."
+   ],
+   [
+    "Quando devo tirar o atestado?",
+    "Siga o prazo do seu edital: muitos exigem atestado emitido poucos dias antes do TAF. Na dúvida, envie o edital pelo WhatsApp."
+   ],
+   [
+    "Preciso fazer o treinamento para tirar o atestado?",
+    "Não. O atestado e o treinamento para TAF são independentes. Você pode fazer só um ou os dois."
+   ],
+   [
+    "O treinamento serve para TCF, TACF e outros testes físicos?",
+    "Sim. O treinamento é montado a partir do edital do seu concurso, seja TAF, TCF, TACF ou outro teste físico."
+   ],
+   [
+    "Quanto tempo antes da prova devo começar o treinamento?",
+    "Quanto antes, melhor: assim há tempo para avaliar, treinar e reavaliar antes da data do TAF."
+   ],
+   [
+    "Atendem convênio?",
+    "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
+   ],
+   [
+    "Quais as formas de pagamento?",
+    "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
    ]
   ]
  },

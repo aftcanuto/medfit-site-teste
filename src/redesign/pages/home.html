@@ -67,8 +67,8 @@ body.menu .sheet{opacity:1;pointer-events:auto}
 @media (min-width:1024px){.nl{display:flex}.burger{display:none}.ncta{margin-left:8px}.nb{padding-left:20px}}
 </style>
 <nav><div class="nb">
-  <a href="#topo" aria-label="MedFit, início"><img src="/midia/img/logo-h.png" alt="MedFit Saúde e Bem-estar" width="83" height="32"></a>
-  <div class="nl"><a href="/medicina/">Medicina</a><a href="/emagrecimento/">Emagrecimento</a><a href="/performance/">TAF e performance</a><a href="/vo2/">VO₂máx</a><a href="/avaliacao/">Avaliações</a><a href="/contato/">Contato</a></div>
+  <a href="/" aria-label="MedFit, início"><img src="/midia/img/logo-h.png" alt="MedFit Saúde e Bem-estar" width="83" height="32"></a>
+  <div class="nl"><a href="/medicina/">Medicina</a><a href="/emagrecimento/">Emagrecimento</a><a href="/taf/">TAF</a><a href="/performance/">Performance</a><a href="/vo2/">VO₂máx</a><a href="/avaliacao/">Avaliações</a><a href="/contato/">Contato</a></div>
   <a class="btn ncta" href="#agendar">Agendar <span>→</span></a>
   <button class="burger" id="burger" aria-label="Abrir menu"><i></i></button>
   <span class="nz" aria-hidden="true"></span><span class="nz2" id="nz2" aria-hidden="true"></span>
@@ -77,10 +77,12 @@ body.menu .sheet{opacity:1;pointer-events:auto}
   <small>Atendimento</small>
   <a class="sl" href="/medicina/" style="--c:#14724F"><i></i>Medicina</a>
   <a class="sl" href="/emagrecimento/" style="--c:var(--z2)"><i></i>Emagrecimento</a>
-  <a class="sl" href="/performance/" style="--c:var(--z5)"><i></i>TAF e performance</a>
+  <a class="sl" href="/taf/" style="--c:var(--z5)"><i></i>Atestado e treinamento para TAF</a>
+  <a class="sl" href="/performance/" style="--c:var(--z1)"><i></i>Performance esportiva</a>
   <a class="sl" href="/vo2/" style="--c:var(--z4)"><i></i>Teste de VO₂máx</a>
   <a class="sl" href="/avaliacao/" style="--c:var(--z3)"><i></i>Avaliações</a>
   <small>MedFit</small>
+  <a class="sl" href="/" style="--c:var(--z1)"><i></i>Início</a>
   <a class="sl" href="/sobre-a-medfit/" style="--c:var(--z1)"><i></i>Quem somos</a>
   <a class="sl" href="/contato/" style="--c:var(--z1)"><i></i>Contato</a>
   <a class="btn" href="#agendar">Agendar pelo WhatsApp <span>→</span></a>
@@ -231,7 +233,7 @@ body.menu .sheet{opacity:1;pointer-events:auto}
             <a href="/medicina/" style="--c:var(--accent)"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 12h4l2-5 4 10 2-5h4"/></svg></span><span><b>Consulta clínica</b><small>Investigação, prevenção e acompanhamento da saúde</small></span><span class="ar">→</span></a>
             <a href="/emagrecimento/" style="--c:var(--z2)"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 8h10M5 14h14"/></svg></span><span><b>Emagrecimento e saúde metabólica</b><small>Fatores clínicos, hormonais e de estilo de vida</small></span><span class="ar">→</span></a>
             <a href="/medicina/" style="--c:var(--z4)"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="13" cy="4.5" r="2"/><path d="M8 21l3-6 3 2v5M6 12l3-4h5l3 3 3-1"/></svg></span><span><b>Avaliação médica para a prática esportiva</b><small>Para quem treina ou vai começar: saúde, exames e ECG antes dos testes e do treino</small></span><span class="ar">→</span></a>
-            <a href="/performance/" style="--c:var(--z5)"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6zM9 12l2 2 4-4"/></svg></span><span><b>Atestado para prática esportiva e TAF</b><small>Consulta com eletrocardiograma (ECG) incluído · editais e esportes</small></span><span class="ar">→</span></a>
+            <a href="/taf/" style="--c:var(--z5)"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6zM9 12l2 2 4-4"/></svg></span><span><b>Atestado para prática esportiva e TAF</b><small>Consulta com eletrocardiograma (ECG) incluído · editais e esportes</small></span><span class="ar">→</span></a>
           </div>
           <a class="btn" href="/medicina/" style="align-self:flex-start;margin:4px 0 14px">Ver página de Medicina <span>→</span></a>
           <div class="who2"><span>Responsável técnica: <b>Dra. Denise Nunes Lacerda</b> · CRM-MG 109474</span></div>
@@ -246,7 +248,7 @@ body.menu .sheet{opacity:1;pointer-events:auto}
             <a href="/vo2/" style="--c:var(--z4)"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><span><b>Teste de VO₂máx</b><small>Limiares 1 e 2, VO₂máx, VAM, FC pico e zonas Z1 a Z5</small></span><span class="ar">→</span></a>
             <a href="/avaliacao/" style="--c:var(--z3)"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg></span><span><b>Avaliação física completa</b><small>Massa muscular, adiposa e óssea, força, potência e resistência muscular, flexibilidade</small></span><span class="ar">→</span></a>
             <a href="/avaliacao/" style="--c:var(--z2)"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="13" cy="4.5" r="2"/><path d="M8 21l3-6 3 2v5M6 12l3-4h5l3 3 3-1"/></svg></span><span><b>Biomecânica da corrida</b><small>Vídeo nos planos sagital e frontal, com ângulos das articulações e ajustes de técnica</small></span><span class="ar">→</span></a>
-            <a href="/performance/" style="--c:var(--z1)"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg></span><span><b>Preparação para o TAF e consultoria</b><small>Treino prescrito a partir dos seus resultados, com reavaliações</small></span><span class="ar">→</span></a>
+            <a href="/taf/" style="--c:var(--z1)"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg></span><span><b>Preparação para o TAF e consultoria</b><small>Treino prescrito a partir dos seus resultados, com reavaliações</small></span><span class="ar">→</span></a>
           </div>
           <a class="btn" href="/avaliacao/" style="align-self:flex-start;margin:4px 0 14px;background:var(--z2)">Ver avaliações <span style="color:var(--z2)">→</span></a>
           <div class="who2"><span><b>André Felipe Teixeira Canuto</b> · CREF 063968-G/MG · Antropometrista ISAK nível 1</span></div>

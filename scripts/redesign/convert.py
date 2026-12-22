@@ -22,6 +22,7 @@ PAGES = {  # arquivo do protótipo -> (chave, rota)
     "medicina.html": ("medicina", "/medicina/"),
     "emagrecimento.html": ("emagrecimento", "/emagrecimento/"),
     "performance.html": ("performance", "/performance/"),
+    "taf.html": ("taf", "/taf/"),
     "vo2.html": ("vo2", "/vo2/"),
     "avaliacao.html": ("avaliacao", "/avaliacao/"),
     "sobre.html": ("sobre", "/sobre-a-medfit/"),
@@ -68,6 +69,8 @@ def main():
             head = src.split("<body", 1)[0]
             styles = "\n".join(re.findall(r"<style>.*?</style>", head, re.S))
             body = src.split("<body", 1)[1]
+            bst = re.match(r'[^>]*style="([^"]*)"', body)
+            if bst: styles = f"<style>#medfit{{{bst.group(1)}}}</style>\n" + styles
             body = body[body.index(">") + 1 : body.rindex("</body>")]
             for el, inner in baked.items():
                 body = fill(body, el, inner)

@@ -11,11 +11,12 @@ P = {
  "home": ("equipe.jpg", "Sua meta,", "nossa ciência.", "Medicina e fisiologia do exercício · Pampulha, BH"),
  "medicina": ("denise.jpg", "Cuidado médico", "individualizado.", "Consulta, emagrecimento, prática esportiva e TAF"),
  "emagrecimento": ("emagrecimento.jpg", "Emagrecer com", "acompanhamento.", "Avaliação médica e composição corporal"),
- "performance": ("andre-avaliacao.jpg", "Do atestado", "à aprovação.", "Atestado para TAF com ECG e preparação física"),
- "vo2": ("vo2.jpg", "Teste de VO₂máx:", "conheça o seu motor.", "Limiares 1 e 2, VAM e zonas Z1 a Z5"),
+ "performance": ("andre-avaliacao.jpg", "Performance medida,", "treino direcionado.", "Força, potência, VO₂máx e biomecânica"),
+ "taf": ("denise.jpg", "Atestado e treinamento", "para TAF.", "ECG na consulta · preparação para concursos"),
+ "vo2": ("vo2.jpg", "Teste de VO₂máx:", "conheça seus números.", "Limiares 1 e 2, VAM e zonas Z1 a Z5"),
  "avaliacao": ("adipometro.jpg", "Avaliação física", "completa.", "Composição corporal, força, VO₂máx e biomecânica"),
  "sobre": ("equipe.jpg", "Medicina e fisiologia", "do exercício juntas.", "Dra. Denise Lacerda e André Canuto"),
- "contato": ("sala2.jpg", "Fale com", "a MedFit.", "Somente com agendamento, inclusive fins de semana"),
+ "contato": ("sala2.jpg", "Fale com", "a MedFit.", "Todos os dias, somente com agendamento"),
 }
 logo = Image.open(IMG / "logo-h.png").convert("RGBA")
 for key, (img, l1, l2, sub) in P.items():

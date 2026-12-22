@@ -109,7 +109,8 @@ export const ANDRE = {
 const SERVICES: Partial<Record<PageKey, [string, string]>> = {
   medicina: ["Consulta médica e atestados", "Consulta médica"],
   emagrecimento: ["Emagrecimento com acompanhamento médico", "Acompanhamento médico para emagrecimento"],
-  performance: ["Atestado médico de aptidão física para TAF e preparação física", "Atestado médico de aptidão física"],
+  performance: ["Avaliação de performance esportiva", "Avaliação física esportiva"],
+  taf: ["Atestado médico para TAF e treinamento para TAF", "Atestado médico de aptidão física e preparação física para concursos"],
   vo2: ["Teste de VO₂máx com ventilometria esportiva", "Teste de esforço com ventilometria"],
   avaliacao: ["Avaliação física completa", "Avaliação física"],
 };
