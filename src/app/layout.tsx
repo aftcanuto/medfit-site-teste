@@ -71,7 +71,8 @@ const jsonLd = {
     { "@type": "OpeningHoursSpecification", validFrom: "2026-12-25", validThrough: "2026-12-25", opens: "00:00", closes: "00:00" },
     { "@type": "OpeningHoursSpecification", validFrom: "2027-01-01", validThrough: "2027-01-01", opens: "00:00", closes: "00:00" },
   ],
-  sameAs: [SITE.instagram],
+  sameAs: [SITE.instagram, "https://www.google.com/maps?cid=2934478219342070329"],
+  hasMap: "https://www.google.com/maps?cid=2934478219342070329",
   knowsAbout: [
     "Teste de VO₂máx",
     "Ventilometria esportiva",

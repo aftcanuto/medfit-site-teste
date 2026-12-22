@@ -70,6 +70,15 @@ function faqPage(key: PageKey) {
   };
 }
 
+const PROVIDERS: Partial<Record<PageKey, string[]>> = {
+  medicina: ["denise"],
+  emagrecimento: ["denise"],
+  taf: ["denise", "andre"],
+  performance: ["andre", "denise"],
+  vo2: ["andre"],
+  avaliacao: ["andre"],
+};
+
 function service(key: PageKey, name: string, serviceType: string) {
   const m = META[key];
   return {
@@ -80,7 +89,7 @@ function service(key: PageKey, name: string, serviceType: string) {
     description: m.description,
     url: abs(m.route),
     areaServed: { "@type": "City", name: "Belo Horizonte" },
-    provider: { "@id": ORG_ID },
+    provider: [{ "@id": ORG_ID }, ...(PROVIDERS[key] ?? []).map((p) => ({ "@id": `${SITE.url}/#${p}` }))],
   };
 }
 
@@ -104,6 +113,11 @@ export const ANDRE = {
   identifier: { "@type": "PropertyValue", propertyID: "CREF-MG", value: "063968-G/MG" },
   worksFor: { "@id": ORG_ID },
   sameAs: ["https://instagram.com/canuto.saude"],
+  hasCredential: [
+    { "@type": "EducationalOccupationalCredential", name: "Antropometrista ISAK nível 1", credentialCategory: "certificate" },
+    { "@type": "EducationalOccupationalCredential", name: "Bacharel em Educação Física", credentialCategory: "degree" },
+  ],
+  knowsAbout: ["Fisiologia do exercício", "Avaliação física", "Teste de VO₂máx", "Biomecânica da corrida", "Antropometria ISAK", "Preparação física para TAF"],
 };
 
 const SERVICES: Partial<Record<PageKey, [string, string]>> = {
@@ -121,6 +135,7 @@ export function schemas(key: PageKey): object[] {
   const s = SERVICES[key];
   if (s) out.push(service(key, s[0], s[1]));
   if (key === "sobre") out.push(DENISE, ANDRE);
+  else if (PROVIDERS[key]) PROVIDERS[key]!.forEach((p) => out.push(p === "denise" ? DENISE : ANDRE));
   const f = faqPage(key);
   if (f) out.push(f);
   return out;

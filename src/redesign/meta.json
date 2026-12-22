@@ -54,6 +54,22 @@
    [
     "Atendem crianças e adolescentes?",
     "Sim. Atendemos crianças e adolescentes em consultas médicas, atestados para a prática esportiva e antropometria. Para os demais serviços, consulte pelo WhatsApp."
+   ],
+   [
+    "O que é a avaliação médica para a prática esportiva?",
+    "Uma consulta para quem treina ou vai começar: história clínica, exame físico, revisão de exames e ECG, antes dos testes de esforço e do treino."
+   ],
+   [
+    "Vocês solicitam e revisam exames?",
+    "Sim. Quando indicado, a Dra. Denise solicita exames laboratoriais e explica o que cada resultado significa para a sua saúde e para o seu treino."
+   ],
+   [
+    "Atendem convênio?",
+    "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
+   ],
+   [
+    "Quais as formas de pagamento?",
+    "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
    ]
   ]
  },
@@ -77,13 +93,29 @@
    [
     "Preciso levar exames?",
     "Não é obrigatório. Mas, se tiver exames recentes, leve: isso adianta o tratamento."
+   ],
+   [
+    "Vou perder massa muscular?",
+    "O plano é montado para preservar a massa muscular. A composição corporal é medida nas reavaliações para confirmar que a perda vem da massa adiposa."
+   ],
+   [
+    "A avaliação física faz parte do emagrecimento?",
+    "A composição corporal, por bioimpedância e antropometria ISAK, faz parte. Testes de força e o teste de VO₂máx podem ser somados quando o objetivo inclui treino."
+   ],
+   [
+    "Atendem convênio?",
+    "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
+   ],
+   [
+    "Quais as formas de pagamento?",
+    "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
    ]
   ]
  },
  "performance": {
   "route": "/performance/",
   "title": "Avaliação de Performance Esportiva em Belo Horizonte",
-  "description": "Avaliação de performance para quem treina e compete: VO₂máx com ventilometria esportiva, força, potência na plataforma de salto, assimetrias e biomecânica da corrida. Pampulha, BH.",
+  "description": "Avaliação de performance esportiva: VO₂máx, força, potência na plataforma de salto, assimetrias e biomecânica da corrida. Pampulha, BH.",
   "faq": [
    [
     "Preciso competir para fazer a avaliação?",
@@ -99,7 +131,7 @@
    ],
    [
     "Vou prestar concurso. Esta é a página certa?",
-    "Para concursos, veja a página de atestado e treinamento para TAF."
+    "Para concursos, veja a página de atestado e treinamento para TAF: www.medfit.med.br/taf/"
    ],
    [
     "Atendem convênio?",
@@ -108,6 +140,14 @@
    [
     "Quais as formas de pagamento?",
     "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
+   ],
+   [
+    "Quais testes de salto vocês fazem?",
+    "Salto com contramovimento, salto agachado e drop jump na plataforma de duas placas, que também mostra a diferença entre as pernas."
+   ],
+   [
+    "A avaliação inclui consulta médica?",
+    "Pode incluir. A avaliação médica para a prática esportiva, com ECG, é feita pela Dra. Denise e complementa os testes."
    ]
   ]
  },
@@ -221,6 +261,26 @@
    [
     "Em quanto tempo recebo os resultados?",
     "Cada avaliação gera um relatório próprio, enviado em até 3 dias úteis por WhatsApp ou e-mail."
+   ],
+   [
+    "Qual a diferença entre bioimpedância e dobras cutâneas?",
+    "São métodos complementares. A bioimpedância estima os componentes do corpo; a antropometria ISAK mede dobras, perímetros e diâmetros. Na evolução, cada método é comparado com ele mesmo."
+   ],
+   [
+    "Preciso de preparo para a bioimpedância?",
+    "Sim. Venha sem ter feito exercício intenso antes, com hidratação habitual e a bexiga vazia. As orientações completas vão no agendamento."
+   ],
+   [
+    "De quanto em quanto tempo reavaliar?",
+    "A cada 8 a 12 semanas, ou depois de uma mudança importante no treino."
+   ],
+   [
+    "Atendem convênio?",
+    "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
+   ],
+   [
+    "Quais as formas de pagamento?",
+    "Pix, dinheiro e cartão de crédito ou débito, por aproximação, QR code ou link de pagamento."
    ]
   ]
  },
@@ -228,7 +288,24 @@
   "route": "/sobre-a-medfit/",
   "title": "Quem Somos: Medicina e Fisiologia do Exercício",
   "description": "Conheça a MedFit: medicina e fisiologia do exercício juntas, com Dra. Denise Lacerda e André Canuto, na Pampulha, em Belo Horizonte.",
-  "faq": []
+  "faq": [
+   [
+    "Quem atende na MedFit?",
+    "A Dra. Denise Nunes Lacerda, médica (CRM-MG 109474), e André Canuto, profissional de Educação Física (CREF 063968-G/MG)."
+   ],
+   [
+    "A MedFit atende online?",
+    "Sim. A consulta médica pode ser online. Avaliações físicas, testes e o ECG são presenciais."
+   ],
+   [
+    "Posso fazer só um dos serviços?",
+    "Sim. Você pode fazer só a consulta médica, só a avaliação física ou os dois, de forma integrada."
+   ],
+   [
+    "Onde fica a MedFit?",
+    "Na Av. Antônio Abrahão Caram, 620, sala 203, São José (Pampulha), Belo Horizonte. Atendimento todos os dias, das 7h às 22h, e nos feriados, das 7h às 13h, sempre com agendamento."
+   ]
+  ]
  },
  "contato": {
   "route": "/contato/",
