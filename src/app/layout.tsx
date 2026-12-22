@@ -64,8 +64,12 @@ const jsonLd = {
   },
   areaServed: { "@type": "City", name: "Belo Horizonte" },
   openingHoursSpecification: [
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "07:00", closes: "22:00" },
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Saturday", "Sunday", "PublicHolidays"], opens: "07:00", closes: "13:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "07:00", closes: "22:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["PublicHolidays"], opens: "07:00", closes: "13:00" },
+  ],
+  specialOpeningHoursSpecification: [
+    { "@type": "OpeningHoursSpecification", validFrom: "2026-12-25", validThrough: "2026-12-25", opens: "00:00", closes: "00:00" },
+    { "@type": "OpeningHoursSpecification", validFrom: "2027-01-01", validThrough: "2027-01-01", opens: "00:00", closes: "00:00" },
   ],
   sameAs: [SITE.instagram],
   knowsAbout: [
