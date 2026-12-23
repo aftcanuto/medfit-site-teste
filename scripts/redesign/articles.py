@@ -242,7 +242,7 @@ CSS = """<style>
 .ah .shg{display:block}.ah .shg>div{max-width:860px}
 .ah{padding-bottom:34px}
 .by{display:flex;gap:12px;align-items:center;margin-top:18px;font-size:13.5px;color:var(--muted);line-height:1.4}
-.by img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:76% 22%;flex:none}
+.by img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:50% 30%;flex:none}
 .by b{display:block;color:var(--ink);font-size:15px}
 .art{max-width:760px;font-size:17.5px;line-height:1.72;color:#26312c}
 .art p{margin:0 0 18px}
@@ -299,7 +299,7 @@ def article(a):
       <nav class="crumb" aria-label="Você está em" style="position:static;padding:0"><a href="/">Início</a><span>›</span><a href="/artigos/">Artigos</a><span>›</span><span>{a['title']}</span></nav>
       <h1 class="hx">{a['title']}</h1>
       <p class="lead">{a['lead']}</p>
-      <div class="by"><img src="/midia/img/andre-avaliacao.jpg" alt="André Canuto"><span><b>Por {AUTHOR[0]}</b>{AUTHOR[1]}</span></div>
+      <div class="by"><img src="/midia/img/andre-retrato.jpg" alt="André Canuto"><span><b>Por {AUTHOR[0]}</b>{AUTHOR[1]}</span></div>
     </div>
   </div>
   <div class="sband"></div>
