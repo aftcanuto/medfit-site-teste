@@ -142,7 +142,7 @@ ARTS = [
 </ul>
 <p>Na MedFit, a consulta é feita pela Dra. Denise, com o ECG no próprio consultório, e o atestado sai no mesmo dia.</p>
 <h2>O que levar</h2>
-<p>O edital, ou o modelo de atestado que ele traz, e os exames recentes que você tiver. Se usa algum medicamento contínuo, leve o nome e a dose.</p>
+<p>Se tiver, leve exames recentes. Caso não tenha, as orientações serão informadas pelo WhatsApp no agendamento.</p>
 <h2>Depois do atestado</h2>
 <p>Com a aptidão confirmada, o próximo passo é o treinamento para os testes do edital, a partir de uma avaliação física com os mesmos testes da banca.</p>
 """),
