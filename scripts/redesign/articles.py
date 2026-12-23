@@ -193,7 +193,7 @@ ARTS = [
 """),
  dict(key="artigo-composicao", slug="composicao-corporal-no-emagrecimento", color="var(--z2)",
   title="Composição corporal no emagrecimento: por que olhar além do peso",
-  desc="No emagrecimento, o objetivo é reduzir massa adiposa e preservar massa muscular. Veja por que acompanhar a composição corporal mostra o que a balança não mostra.",
+  desc="No emagrecimento, o objetivo é reduzir massa adiposa e preservar massa muscular. Veja o que a composição corporal mostra e a balança não.",
   lead="O que a balança não mostra e como acompanhar o que realmente mudou.",
   cta=("/emagrecimento/", "Emagrecimento com acompanhamento médico"), rel=["artigo-bioimpedancia", "artigo-treino"],
   body="""
@@ -236,6 +236,7 @@ ARTS = [
 """),
 ]
 BY = {a["key"]: a for a in ARTS}
+SEO = {"artigo-atestado-taf": "Atestado Médico para TAF: Quando Tirar", "artigo-composicao": "Composição Corporal no Emagrecimento", "artigo-retorno": "Retorno ao Esporte Após Lesão: Testes", "artigo-ergometrico": "Teste Ergométrico ou Teste de VO₂máx?", "artigo-assimetria": "Assimetria de Força entre as Pernas"}
 
 CSS = """<style>
 .ah .hx{font-size:clamp(34px,8.6vw,60px)}
@@ -338,7 +339,7 @@ meta = json.loads(mf.read_text())
 meta["artigos"] = {"route": "/artigos/", "title": "Artigos sobre avaliação física e treino",
                    "description": "Artigos da MedFit sobre avaliação física, VO₂máx, zonas de treino, composição corporal e treino a partir de dados. Pampulha, BH.", "faq": []}
 for a in ARTS:
-    meta[a["key"]] = {"route": f"/artigos/{a['slug']}/", "title": a["title"], "description": a["desc"], "faq": [],
+    meta[a["key"]] = {"route": f"/artigos/{a['slug']}/", "title": SEO.get(a["key"], a["title"]), "description": a["desc"], "faq": [],
                       "article": True, "parent": "artigos"}
 mf.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n")
 

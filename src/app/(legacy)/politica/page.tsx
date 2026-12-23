@@ -33,6 +33,15 @@ export const metadata: Metadata = {
   },
 };
 
+const BREADCRUMB = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Início", item: "https://www.medfit.med.br/" },
+    { "@type": "ListItem", position: 2, name: TITLE, item: "https://www.medfit.med.br/politica/" },
+  ],
+};
+
 const ICONS: Record<string, LucideIcon> = {
   check: CalendarCheck,
   clock: CalendarClock,
@@ -46,6 +55,7 @@ export default function Page() {
     <>
       <Header />
       <main>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB) }} />
 
         {/* ── HERO ─────────────────────────────────────────── */}
         <section className="relative bg-bege overflow-hidden">

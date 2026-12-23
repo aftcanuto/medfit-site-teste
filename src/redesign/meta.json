@@ -114,7 +114,7 @@
   },
   "performance": {
     "route": "/performance/",
-    "title": "Avaliação de Performance Esportiva em Belo Horizonte",
+    "title": "Avaliação de Performance Esportiva em BH",
     "description": "Avaliação de performance esportiva: VO₂máx, força, potência na plataforma de salto, assimetrias e biomecânica da corrida. Pampulha, BH.",
     "faq": [
       [
@@ -154,7 +154,7 @@
   "taf": {
     "route": "/taf/",
     "title": "Atestado e Treinamento para TAF em Belo Horizonte",
-    "description": "Atestado médico para TAF com ECG, no mesmo dia, e treinamento para TAF, TCF e TACF: preparação física para concursos a partir de avaliação com dados. Pampulha, BH.",
+    "description": "Atestado médico para TAF com ECG no mesmo dia e treinamento para TAF, TCF e TACF a partir de avaliação com dados. Pampulha, BH.",
     "faq": [
       [
         "O que levar na consulta do atestado?",
@@ -374,7 +374,7 @@
   },
   "artigo-atestado-taf": {
     "route": "/artigos/atestado-medico-para-taf/",
-    "title": "Atestado médico para TAF: quando tirar e o que a consulta inclui",
+    "title": "Atestado Médico para TAF: Quando Tirar",
     "description": "Quando tirar o atestado médico para o TAF, o que a consulta avalia e por que o ECG costuma fazer parte. Atendimento na Pampulha, BH.",
     "faq": [],
     "article": true,
@@ -382,7 +382,7 @@
   },
   "artigo-ergometrico": {
     "route": "/artigos/teste-ergometrico-ou-vo2max/",
-    "title": "Teste ergométrico ou teste de VO₂máx: qual a diferença",
+    "title": "Teste Ergométrico ou Teste de VO₂máx?",
     "description": "O teste ergométrico é um exame médico do coração; o teste de VO₂máx com ventilometria mede a aptidão e gera zonas de treino. Veja quando cada um é indicado.",
     "faq": [],
     "article": true,
@@ -390,7 +390,7 @@
   },
   "artigo-assimetria": {
     "route": "/artigos/assimetria-de-forca/",
-    "title": "Assimetria de força entre as pernas: o que significa",
+    "title": "Assimetria de Força entre as Pernas",
     "description": "O que é a assimetria de força entre os lados, como ela é medida com dinamometria e plataforma de salto e como o resultado orienta o treino.",
     "faq": [],
     "article": true,
@@ -398,15 +398,15 @@
   },
   "artigo-composicao": {
     "route": "/artigos/composicao-corporal-no-emagrecimento/",
-    "title": "Composição corporal no emagrecimento: por que olhar além do peso",
-    "description": "No emagrecimento, o objetivo é reduzir massa adiposa e preservar massa muscular. Veja por que acompanhar a composição corporal mostra o que a balança não mostra.",
+    "title": "Composição Corporal no Emagrecimento",
+    "description": "No emagrecimento, o objetivo é reduzir massa adiposa e preservar massa muscular. Veja o que a composição corporal mostra e a balança não.",
     "faq": [],
     "article": true,
     "parent": "artigos"
   },
   "artigo-retorno": {
     "route": "/artigos/retorno-ao-esporte-apos-lesao/",
-    "title": "Retorno ao esporte depois de lesão: quais testes ajudam",
+    "title": "Retorno ao Esporte Após Lesão: Testes",
     "description": "Testes de força, saltos e simetria ajudam a medir a recuperação antes de voltar ao esporte. Veja o que eles mostram e quem decide a liberação.",
     "faq": [],
     "article": true,
