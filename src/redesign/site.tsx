@@ -94,6 +94,7 @@ const PROVIDERS: Partial<Record<PageKey, string[]>> = {
   medicina: ["denise"],
   emagrecimento: ["denise"],
   taf: ["denise", "andre"],
+  atestado: ["denise"],
   performance: ["andre", "denise"],
   vo2: ["andre"],
   avaliacao: ["andre"],
@@ -145,8 +146,9 @@ const SERVICES: Partial<Record<PageKey, [string, string]>> = {
   medicina: ["Consulta médica e atestados", "Consulta médica"],
   emagrecimento: ["Emagrecimento com acompanhamento médico", "Acompanhamento médico para emagrecimento"],
   performance: ["Avaliação de performance esportiva", "Avaliação física esportiva"],
+  atestado: ["Atestado de aptidão física com ECG", "Atestado médico de aptidão física"],
   taf: ["Atestado médico para TAF e treinamento para TAF", "Atestado médico de aptidão física e preparação física para concursos"],
-  vo2: ["Teste de VO₂máx com ventilometria esportiva", "Teste de esforço com ventilometria"],
+  vo2: ["Teste de VO₂máx com ventilometria esportiva", "Teste de VO₂máx"],
   avaliacao: ["Avaliação física completa", "Avaliação física"],
 };
 

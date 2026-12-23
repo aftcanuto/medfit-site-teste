@@ -411,5 +411,44 @@
     "faq": [],
     "article": true,
     "parent": "artigos"
+  },
+  "atestado": {
+    "route": "/atestado-medico/",
+    "title": "Atestado de Aptidão Física com ECG em BH",
+    "description": "Atestado médico de aptidão física com ECG, no mesmo dia: prática esportiva, academia, clubes, escolinhas, teste físico e TAF. Pampulha, BH.",
+    "faq": [
+      [
+        "Para que serve o atestado de aptidão física?",
+        "Para confirmar que a pessoa pode praticar exercício ou fazer um teste físico com segurança. Ele é pedido por academias, clubes, escolinhas esportivas, provas e concursos com teste físico."
+      ],
+      [
+        "O atestado sai no mesmo dia?",
+        "Sim. A consulta inclui o eletrocardiograma (ECG), e o atestado é emitido no mesmo dia, quando a avaliação confirma a aptidão."
+      ],
+      [
+        "Vocês emitem atestado para crianças e adolescentes?",
+        "Sim. Atendemos crianças e adolescentes para atestado de escolinha esportiva, clube e outras atividades. Um responsável deve acompanhar a consulta."
+      ],
+      [
+        "Serve para academia, clube e escolinha?",
+        "Sim. O atestado é emitido de acordo com a atividade e, quando a instituição tem um modelo próprio, ele pode ser preenchido na consulta."
+      ],
+      [
+        "E para TAF e concursos?",
+        "Também. Para concursos, o atestado segue o modelo e o prazo do edital. Veja mais na página de atestado e treinamento para TAF."
+      ],
+      [
+        "O que levar na consulta?",
+        "Um documento com foto, o modelo de atestado da instituição ou o edital, se houver, e exames recentes que você tiver. Se usa medicamento contínuo, leve o nome e a dose."
+      ],
+      [
+        "O ECG está incluído?",
+        "Sim. O eletrocardiograma é feito no consultório, durante a consulta."
+      ],
+      [
+        "Atendem convênio?",
+        "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
+      ]
+    ]
   }
 }
