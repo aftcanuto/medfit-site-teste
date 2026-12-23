@@ -222,14 +222,14 @@ body.menu .sheet{opacity:1;pointer-events:auto}
 .acta .btn{background:var(--ac)}
 .acta .btn span{color:var(--ac)}
 .alink{font-weight:700;color:var(--green)}
-.arl{display:grid;gap:14px;margin-top:22px}
-.ac{display:block;background:#fff;border-radius:22px;padding:22px 22px 20px;border-left:6px solid var(--c);box-shadow:0 12px 34px -26px rgba(0,0,0,.5);transition:transform .2s}
-.ac:hover{transform:translateY(-3px)}
+.arl{display:block;margin-top:22px;max-width:860px}
+.ac{display:block;position:sticky;top:calc(104px + var(--i,0)*14px);margin-bottom:48px;background:#fff;border-radius:22px;padding:22px 22px 20px;border-left:6px solid var(--c);box-shadow:0 -14px 40px -24px rgba(12,20,17,.55)}.ac:last-child{margin-bottom:0}
+
 .ac small{font:800 12px "Barlow Condensed";letter-spacing:1px;text-transform:uppercase;color:var(--c)}
 .ac b{display:block;font-family:"Playfair Display",serif;font-size:23px;line-height:1.2;color:var(--ink);margin:6px 0 8px}
 .ac p{font-size:15px;line-height:1.5;color:var(--muted);margin:0}
 .ac i{display:inline-block;margin-top:12px;font-style:normal;font-weight:700;color:var(--green);font-size:14.5px}
-@media(min-width:900px){.arl{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.ac{padding:28px}}
+@media(min-width:900px){.ac{padding:28px 32px;top:calc(110px + var(--i,0)*16px);margin-bottom:64px}}
 </style>
 <main style="--ac:var(--z2)"><header class="sh ah">
   <div class="wrap shg">
@@ -260,7 +260,7 @@ body.menu .sheet{opacity:1;pointer-events:auto}
 
 <div class="acta"><a class="btn" href="/emagrecimento/">Emagrecimento com acompanhamento médico <span>→</span></a></div>
 </article></div></section>
-<section class="bk" style="padding-top:0"><div class="wrap"><div class="rv"><span class="chip"><i></i>Leia também</span></div><div class="arl rv"><a class="ac" href="/artigos/bioimpedancia/" style="--c:var(--z2)"><small>Artigo</small><b>O que a bioimpedância mostra</b><p>O que a bioimpedância mede, qual o preparo para o exame e por que ela é usada junto com a antropometria ISAK na avaliação da composição corporal.</p><i>Ler artigo →</i></a><a class="ac" href="/artigos/treino-a-partir-da-avaliacao/" style="--c:var(--z3)"><small>Artigo</small><b>Treinar a partir da avaliação</b><p>Como uma avaliação física completa define o ponto de partida, a intensidade e as prioridades do treino, e como as reavaliações mostram a sua evolução.</p><i>Ler artigo →</i></a></div></div></section>
+<section class="bk" style="padding-top:0"><div class="wrap"><div class="rv"><span class="chip"><i></i>Leia também</span></div><div class="arl"><a class="ac" href="/artigos/bioimpedancia/" style="--c:var(--z2);--i:0"><small>Artigo</small><b>O que a bioimpedância mostra</b><p>O que a bioimpedância mede, qual o preparo para o exame e por que ela é usada junto com a antropometria ISAK na avaliação da composição corporal.</p><i>Ler artigo →</i></a><a class="ac" href="/artigos/treino-a-partir-da-avaliacao/" style="--c:var(--z3);--i:1"><small>Artigo</small><b>Treinar a partir da avaliação</b><p>Como uma avaliação física completa define o ponto de partida, a intensidade e as prioridades do treino, e como as reavaliações mostram a sua evolução.</p><i>Ler artigo →</i></a></div></div></section>
 <section class="dark" style="padding:56px 0 0"><div class="wrap"><span class="chip"><i></i>Veja também</span><div class="rel"><a href="/artigos/" style="--rc:#1D9E75">Todos os artigos<span>→</span></a><a href="/avaliacao/" style="--rc:#1D9E75">Avaliações<span>→</span></a><a href="/vo2/" style="--rc:#E09A2E">Teste de VO₂máx<span>→</span></a></div></div>
 <div class="scta wrap" id="agendar"><h2>Sua <em>meta</em>, nossa <em>ciência.</em></h2><p>Fale com a nossa equipe e agende pelo WhatsApp.</p><a class="btn" href="https://wa.me/5531995995428?text=Ol%C3%A1%21%20Vim%20pelos%20artigos%20do%20site%20e%20quero%20agendar." target="_blank" rel="noopener">Agendar pelo WhatsApp <span>→</span></a></div><div class="zl2" style="position:relative"></div></section>
 <!-- ============ RODAPÉ PADRÃO ============ -->

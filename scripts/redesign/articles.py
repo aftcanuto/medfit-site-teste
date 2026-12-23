@@ -265,18 +265,18 @@ CSS = """<style>
 .acta .btn{background:var(--ac)}
 .acta .btn span{color:var(--ac)}
 .alink{font-weight:700;color:var(--green)}
-.arl{display:grid;gap:14px;margin-top:22px}
-.ac{display:block;background:#fff;border-radius:22px;padding:22px 22px 20px;border-left:6px solid var(--c);box-shadow:0 12px 34px -26px rgba(0,0,0,.5);transition:transform .2s}
-.ac:hover{transform:translateY(-3px)}
+.arl{display:block;margin-top:22px;max-width:860px}
+.ac{display:block;position:sticky;top:calc(104px + var(--i,0)*14px);margin-bottom:48px;background:#fff;border-radius:22px;padding:22px 22px 20px;border-left:6px solid var(--c);box-shadow:0 -14px 40px -24px rgba(12,20,17,.55)}.ac:last-child{margin-bottom:0}
+
 .ac small{font:800 12px "Barlow Condensed";letter-spacing:1px;text-transform:uppercase;color:var(--c)}
 .ac b{display:block;font-family:"Playfair Display",serif;font-size:23px;line-height:1.2;color:var(--ink);margin:6px 0 8px}
 .ac p{font-size:15px;line-height:1.5;color:var(--muted);margin:0}
 .ac i{display:inline-block;margin-top:12px;font-style:normal;font-weight:700;color:var(--green);font-size:14.5px}
-@media(min-width:900px){.arl{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.ac{padding:28px}}
+@media(min-width:900px){.ac{padding:28px 32px;top:calc(110px + var(--i,0)*16px);margin-bottom:64px}}
 </style>"""
 
-def card(a, label="Artigo"):
-    return (f'<a class="ac" href="/artigos/{a["slug"]}/" style="--c:{a["color"]}"><small>{label}</small>'
+def card(a, label="Artigo", i=0):
+    return (f'<a class="ac" href="/artigos/{a["slug"]}/" style="--c:{a["color"]};--i:{i}"><small>{label}</small>'
             f'<b>{a["title"]}</b><p>{a["desc"]}</p><i>Ler artigo →</i></a>')
 
 def tail(rel_links):
@@ -307,7 +307,7 @@ def article(a):
 <section class="bk"><div class="wrap"><article class="art rv">{a['body']}
 <div class="acta"><a class="btn" href="{a['cta'][0]}">{a['cta'][1]} <span>→</span></a>{extra}</div>
 </article></div></section>
-<section class="bk" style="padding-top:0"><div class="wrap"><div class="rv"><span class="chip"><i></i>Leia também</span></div><div class="arl rv">{''.join(card(r) for r in rel)}</div></div></section>
+<section class="bk" style="padding-top:0"><div class="wrap"><div class="rv"><span class="chip"><i></i>Leia também</span></div><div class="arl">{''.join(card(r,i=k) for k,r in enumerate(rel))}</div></div></section>
 """ + dark([("/artigos/", "Todos os artigos", "#1D9E75"), ("/avaliacao/", "Avaliações", "#1D9E75"), ("/vo2/", "Teste de VO₂máx", "#E09A2E")]) + TAIL
     return h
 
@@ -324,7 +324,7 @@ def index():
   </div>
   <div class="sband"></div>
 </header>
-<section class="bk"><div class="wrap"><div class="arl rv">{''.join(card(a) for a in [BY[k] for k in ['artigo-retorno','artigo-composicao','artigo-assimetria','artigo-ergometrico','artigo-atestado-taf','artigo-treino','artigo-vo2max','artigo-zonas','artigo-bioimpedancia']])}</div></div></section>
+<section class="bk"><div class="wrap"><div class="arl">{''.join(card(a,i=n) for n,a in enumerate([BY[k] for k in ['artigo-retorno','artigo-composicao','artigo-assimetria','artigo-ergometrico','artigo-atestado-taf','artigo-treino','artigo-vo2max','artigo-zonas','artigo-bioimpedancia']]))}</div></div></section>
 """ + dark([("/avaliacao/", "Avaliações", "#1D9E75"), ("/vo2/", "Teste de VO₂máx", "#E09A2E"), ("/sobre-a-medfit/", "Quem somos", "#14724F")]) + TAIL
     return h
 
