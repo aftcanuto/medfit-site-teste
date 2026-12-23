@@ -163,7 +163,7 @@ export default function Footer() {
             <p className="text-white/40 text-[11px]">{FOOTER.responsavelTecnico}</p>
             <p className="text-white/25 text-[11px]">{FOOTER.legal}</p>
           </div>
-          <p className="text-white/25 text-[11px]">© {year} MedFit. {UI.footer.copyright}</p>
+          <p className="text-white/25 text-[11px]">© {year} MedFit Saúde e Bem-estar. {UI.footer.copyright} | Desenvolvido por <a href="https://instagram.com/canuto.saude" target="_blank" rel="noopener" className="underline hover:text-white/60">André Canuto</a></p>
         </div>
 
       </div>
