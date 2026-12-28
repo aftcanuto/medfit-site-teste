@@ -29,14 +29,14 @@ export const SITE = {
 
 export const NAV = {
   links: [
-    { label: "Medicina",              href: "/medicina"     },
-    { label: "Emagrecimento",  href: "/emagrecimento"     },
-    { label: "Performance & TAF",       href: "/performance"},
-    { label: "Teste de VO₂máx",  href: "/vo2"    },
-    { label: "Avaliações",       href: "/avaliacao"},  // ← editar nome e URL
+    { label: "Medicina",              href: "/medicina/"     },
+    { label: "Emagrecimento",  href: "/emagrecimento/"     },
+    { label: "Performance & TAF",       href: "/performance/"},
+    { label: "Teste de VO₂máx",  href: "/vo2/"    },
+    { label: "Avaliações",       href: "/avaliacao/"},  // ← editar nome e URL
   ],
   store: { href: "https://avaliacao.medfit.med.br/catalogo", label: "Serviços MedFit", enabled: false },  // ← "enabled: false" remove temporariamente o ícone/link da loja do menu e rodapé; volte para "true" quando quiser reativar
-  cta: { label: "Agendar consulta", href: "/contato" },
+  cta: { label: "Agendar consulta", href: "/contato/" },
 };
 
 export const HERO = {
@@ -76,43 +76,43 @@ export const SERVICES = {
     {
       title:       "Medicina",
       description: "Consulta, avaliação clínica e acompanhamento médico individualizado.",
-      href:        "/medicina",
+      href:        "/medicina/",
       featured:    true,
     },
     {
       title:       "Emagrecimento",
       description: "Avaliação e tratamento médico do sobrepeso e da obesidade, considerando os fatores clínicos, metabólicos, hormonais, comportamentais e relacionados ao estilo de vida que podem influenciar o peso e a resposta ao tratamento.",
-      href:        "/emagrecimento",
+      href:        "/emagrecimento/",
       featured:    false,
     },
     {
       title:       "Performance Esportiva",
       description: "Consultoria e assessoria com avaliações e testes específicos para obter dados individualizados e direcionar o treinamento afim de otimizar o desempenho esportivo.",
-      href:        "/performance",
+      href:        "/performance/",
       featured:    false,
     },
     {
       title:       "TAF",
       description: "Emitimos o atestado médico de aptidão física exigido pelo edital para concursos como PMMG, Polícia Civil, Bombeiro Militar, Guarda Municipal e Polícia Penal, além de preparação física direcionada até a prova.",
-      href:        "/performance",
+      href:        "/performance/",
       featured:    false,
     },
     {
       title:       "Teste de VO₂máx",
       description: "Teste de esforço máximo com ventilometria esportiva: obtenha seu VO₂máx, limiar anaeróbio, VAM, recuperação da FC e zonas de treinamento individualizadas.",
-      href:        "/vo2",
+      href:        "/vo2/",
       featured:    false,
     },
     {
       title:       "Avaliações Físicas e Clínicas",
       description: "Uma avaliação integrada para compreender sua saúde, capacidade física, composição corporal, força, mobilidade e condicionamento. ",
-      href:        "/avaliacao",
+      href:        "/avaliacao/",
       featured:    false,
     },
     {
       title:       "Avaliação biomecânica da corrida",
       description: "Análise cinemática da corrida para observar o ciclo da passada, assimetrias e o padrão de movimento. Os dados podem orientar ajustes técnicos, o planejamento do treinamento e condutas relacionadas às necessidades de cada corredor.",
-      href:        "/avaliacao",
+      href:        "/avaliacao/",
       featured:    false,
     },
   ],
@@ -269,17 +269,17 @@ export const FOOTER = {
   description: "Medicina, avaliação física e acompanhamento real. Cuidado individualizado em Belo Horizonte.",
   links: {
     servicos: [
-      { label: "Medicina", href: "/medicina"     },
-      { label: "Emagrecimento",      href: "/emagrecimento"},
-      { label: "Performance & TAF",  href: "/performance"  },
-      { label: "Teste de VO₂máx",   href: "/vo2"          },
-      { label: "Avaliações",         href: "/avaliacao"    },
+      { label: "Medicina", href: "/medicina/"     },
+      { label: "Emagrecimento",      href: "/emagrecimento/"},
+      { label: "Performance & TAF",  href: "/performance/"  },
+      { label: "Teste de VO₂máx",   href: "/vo2/"          },
+      { label: "Avaliações",         href: "/avaliacao/"    },
     ],
     institucional: [
       { label: "Início",        href: "/"                },
-      { label: "Quem somos",    href: "/sobre-a-medfit"  },
-      { label: "Contato",       href: "/contato"         },
-      { label: "Política de agendamento", href: "/politica" },
+      { label: "Quem somos",    href: "/sobre-a-medfit/"  },
+      { label: "Contato",       href: "/contato/"         },
+      { label: "Política de agendamento", href: "/politica/" },
       // { label: "Serviços MedFit", href: "https://avaliacao.medfit.med.br/catalogo" },  // ← removido temporariamente, descomente para reativar
     ],
   },
@@ -293,7 +293,7 @@ export const QUEM_SOMOS_HOME = {
   eyebrow:  "Quem somos",
   title:    "Medicina, movimento e conduta individualizada.",
   body:     "A MedFit nasceu da convicção de Denise e André de que medicina e movimento não devem caminhar separados. Unindo conhecimento médico, fisiologia do exercício, tecnologia e acompanhamento, criamos uma forma mais completa e humana de cuidar da saúde.",
-  cta:      { label: "Conheça a MedFit", href: "/sobre-a-medfit" },
+  cta:      { label: "Conheça a MedFit", href: "/sobre-a-medfit/" },
 };
 
 // ─── SOBRE A MEDFIT (subpágina /sobre-a-medfit) ────────────
