@@ -70,7 +70,8 @@ function articleSchema(key: PageKey) {
     mainEntityOfPage: abs(m.route),
     inLanguage: "pt-BR",
     image: abs(`/og/${key}.jpg`),
-    datePublished: "2026-12-22",
+    datePublished: key.startsWith("artigo-taf-") ? "2026-12-28" : "2026-12-22",
+    dateModified: key.startsWith("artigo-taf-") ? "2026-12-28" : "2026-12-22",
     author: { "@id": `${SITE.url}/#andre` },
     publisher: { "@id": ORG_ID },
   };

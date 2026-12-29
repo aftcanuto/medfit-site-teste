@@ -185,6 +185,14 @@
         "Quanto antes, melhor: assim há tempo para avaliar, treinar e reavaliar antes da data do TAF."
       ],
       [
+        "Procura um especialista em TAF?",
+        "Na área da saúde, não existe uma especialização formal em TAF. O que faz diferença é a experiência de quem prepara você. O treinamento é conduzido por André Canuto, Profissional de Educação Física (CREF 063968-G/MG) e 2º Sargento da Polícia Militar de Minas Gerais, há quase 25 anos na corporação. Ele conhece por dentro as exigências da carreira e os testes físicos dos concursos."
+      ],
+      [
+        "Como perder peso rápido antes do TAF?",
+        "Depende de quanto tempo falta para a prova e do seu ponto de partida, e perder peso rápido demais pode custar força e desempenho nos testes. Agende uma avaliação: o André explica, com os seus dados, o caminho mais seguro para o seu caso, com acompanhamento médico da Dra. Denise quando for indicado."
+      ],
+      [
         "Atendem convênio?",
         "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
       ],
@@ -450,5 +458,21 @@
         "Somente particular. Emitimos recibo ou nota fiscal para você pedir reembolso ao plano, se ele permitir."
       ]
     ]
+  },
+  "artigo-taf-pmmg": {
+    "route": "/artigos/taf-pmmg-indices/",
+    "title": "TAF da PMMG: Índices, Pontuação e o que Elimina",
+    "description": "O teste físico da PMMG tem abdominal remador, barra fixa, corrida de 2.400 m e a PAFPM. Veja os índices mínimos e máximos, a pontuação e o que elimina o candidato.",
+    "faq": [],
+    "article": true,
+    "parent": "artigos"
+  },
+  "artigo-taf-checklist": {
+    "route": "/artigos/convocado-para-o-taf/",
+    "title": "Convocado para o TAF? Checklist dos 15 Dias",
+    "description": "Atestado no prazo do edital, treino mais leve na reta final, sono, alimentação e o que levar no dia: o checklist para chegar ao TAF no seu melhor.",
+    "faq": [],
+    "article": true,
+    "parent": "artigos"
   }
 }

@@ -12,6 +12,108 @@ WA = "https://wa.me/5531995995428?text=Ol%C3%A1%21%20Vim%20pelos%20artigos%20do%
 AUTHOR = ("André Canuto", "Profissional de Educação Física · CREF 063968-G/MG · Antropometrista ISAK nível 1")
 
 ARTS = [
+ dict(key="artigo-taf-pmmg", slug="taf-pmmg-indices", color="var(--z5)",
+  author="Profissional de Educação Física · CREF 063968-G/MG · 2º Sargento da PMMG",
+  title="TAF da PMMG: índices, pontuação e o que elimina",
+  desc="O teste físico da PMMG tem abdominal remador, barra fixa, corrida de 2.400 m e a PAFPM. Veja os índices mínimos e máximos, a pontuação e o que elimina o candidato.",
+  lead="Os índices do Teste de Capacitação Física da Polícia Militar de Minas Gerais, explicados por quem é da caserna.",
+  cta=("/taf/", "Treinamento e atestado para TAF"), extra=("/atestado-medico/", "Atestado com ECG no mesmo dia"), rel=["artigo-taf-checklist", "artigo-atestado-taf"],
+  body="""
+<p>O teste físico da PMMG se chama Teste de Capacitação Física (TCF) e faz parte da Avaliação Física Militar (AFM). Ele tem quatro provas: abdominal remador, barra fixa, corrida de 2.400 metros e a Pista de Aptidão Física Policial Militar (PAFPM). É preciso atingir pelo menos 60% da pontuação em cada prova. Ficar abaixo do mínimo em qualquer uma delas elimina o candidato, mesmo que as outras tenham ido bem.</p>
+<p>Os números abaixo são do Edital DRH/CRS nº 11/2026, do concurso para o Curso de Formação de Oficiais de 2027 (CFO/2027)<sup><a href="#f1">1</a></sup>. O último edital de Soldado usou os mesmos índices mínimos. Índices e regras podem mudar de um edital para outro: confira sempre o edital do seu concurso.</p>
+<h2>Índices mínimos e máximos</h2>
+<div class="tbw"><table>
+<thead><tr><th>Prova</th><th>Mínimo para passar</th><th>Pontuação máxima</th></tr></thead>
+<tbody>
+<tr><td><b>Abdominal remador</b> (30 segundos)</td><td>15 repetições · 12 pontos</td><td>30 repetições · 20 pontos</td></tr>
+<tr><td><b>Barra fixa, masculino</b> (flexão dinâmica)</td><td>2 repetições · 12 pontos</td><td>10 repetições · 20 pontos</td></tr>
+<tr><td><b>Barra fixa, feminino</b> (flexão estática)</td><td>6 segundos · 12 pontos</td><td>38 segundos · 20 pontos</td></tr>
+<tr><td><b>Corrida de 2.400 m, masculino</b></td><td>até 13min00 · 12 pontos</td><td>até 9min00 · 20 pontos</td></tr>
+<tr><td><b>Corrida de 2.400 m, feminino</b></td><td>até 15min00 · 12 pontos</td><td>até 11min00 · 20 pontos</td></tr>
+<tr><td><b>PAFPM</b> (masculino e feminino)</td><td>até 2min45 · 6 pontos</td><td>até 2min33 · 10 pontos</td></tr>
+</tbody></table></div>
+<p>A nota do TCF vai de 42 a 70 pontos e entra na classificação. Passar raspando garante a continuidade no concurso, mas custa posições na classificação.</p>
+<h2>Corrida de 2.400 m: tempo e ritmo</h2>
+<p>A corrida é a prova em que o ritmo faz mais diferença. Veja o tempo de cada faixa de pontos e o ritmo médio por quilômetro que ele exige:</p>
+<div class="tbw"><table>
+<thead><tr><th>Pontos</th><th>Masculino</th><th>Feminino</th></tr></thead>
+<tbody>
+<tr><td>20</td><td>até 9min00 (3min45/km)</td><td>até 11min00 (4min35/km)</td></tr>
+<tr><td>18</td><td>9min31 a 10min00</td><td>11min31 a 12min00</td></tr>
+<tr><td>16</td><td>10min31 a 11min00</td><td>12min31 a 13min00</td></tr>
+<tr><td>14</td><td>11min31 a 12min00</td><td>13min31 a 14min00</td></tr>
+<tr><td>12 (mínimo)</td><td>12min31 a 13min00 (5min25/km)</td><td>14min31 a 15min00 (6min15/km)</td></tr>
+</tbody></table></div>
+<p>Cada faixa intermediária vale 1 ponto a cada 30 segundos. Saber o seu ritmo atual mostra quantos pontos ainda estão em jogo e quanto tempo de treino isso exige.</p>
+<h2>O que elimina o candidato</h2>
+<ul>
+<li><b>Ficar abaixo do mínimo em qualquer prova.</b> A pontuação de uma não compensa a outra.</li>
+<li><b>Não apresentar a avaliação médica.</b> O documento deve ter sido feito até 30 dias antes do TCF e declarar o candidato apto para todas as provas. Sem ele, o candidato não faz o teste.</li>
+<li><b>Faltar ao teste.</b> O não comparecimento elimina o candidato.</li>
+<li><b>Execução incorreta.</b> Só contam as repetições feitas da forma descrita na Resolução nº 5.360/2024, que regula a avaliação física na PMMG<sup><a href="#f2">2</a></sup>. Treinar a técnica exatamente como a banca cobra evita perder repetições no dia.</li>
+<li><b>Substâncias proibidas.</b> O edital prevê exame antidoping por sorteio. Recusar o exame ou ter resultado positivo elimina.</li>
+</ul>
+<h2>Onde concentrar o treino</h2>
+<ul>
+<li><b>Barra fixa:</b> depende da força em relação ao peso do corpo. Ganhar força e ajustar a composição corporal andam juntos.</li>
+<li><b>Corrida:</b> treinar com zonas definidas por um teste de VO₂máx deixa cada sessão na intensidade certa para baixar o tempo.</li>
+<li><b>Abdominal e PAFPM:</b> são provas de ritmo e técnica. O treino específico, cronometrado, mostra a evolução semana a semana.</li>
+</ul>
+<p>Na MedFit, o treinamento para o TAF começa com uma avaliação que usa os mesmos testes do edital. Assim você sabe em que prova está o risco e quantos pontos ainda pode ganhar.</p>
+<h2>Quem escreveu</h2>
+<p>André Canuto é Profissional de Educação Física (CREF 063968-G/MG) e 2º Sargento da Polícia Militar de Minas Gerais, há quase 25 anos na corporação. Conduz na MedFit a avaliação física e o treinamento para TAF.</p>
+<p><i>Atualizado em dezembro de 2026.</i></p>
+<div class="refs"><b>Referências</b><ol>
+<li id="f1">Polícia Militar de Minas Gerais, Centro de Recrutamento e Seleção. Edital DRH/CRS nº 11/2026, concurso para o CFO/2027, itens 7.16 a 7.24. <a href="https://www.policiamilitar.mg.gov.br/site/crs" target="_blank" rel="noopener">Site do CRS</a></li>
+<li id="f2">Polícia Militar de Minas Gerais. Resolução nº 5.360, de 9 de maio de 2024, que dispõe sobre a Avaliação Física Militar. Disponível no site do CRS.</li>
+</ol></div>
+"""),
+ dict(key="artigo-taf-checklist", slug="convocado-para-o-taf", color="var(--z4)",
+  author="Profissional de Educação Física · CREF 063968-G/MG · 2º Sargento da PMMG",
+  title="Convocado para o TAF? Checklist dos últimos 15 dias",
+  desc="Atestado no prazo do edital, treino mais leve na reta final, sono, alimentação e o que levar no dia: o checklist para chegar ao TAF no seu melhor.",
+  lead="O que fazer, e o que evitar, entre a convocação e o dia do teste físico.",
+  cta=("/taf/", "Treinamento e atestado para TAF"), extra=("/atestado-medico/", "Atestado com ECG no mesmo dia"), rel=["artigo-taf-pmmg", "artigo-atestado-taf"],
+  body="""
+<p>Nos últimos 15 dias antes do TAF, o que você ganha de condicionamento é pequeno. O que você pode perder é grande: um atestado fora do prazo, uma lesão na véspera ou chegar cansado ao teste. Este checklist ajuda a chegar no dia com tudo em ordem.</p>
+<h2>1. Atestado ou avaliação médica</h2>
+<ul>
+<li><b>Confira o prazo no edital.</b> Cada concurso define quantos dias antes do teste o documento pode ter sido emitido. No edital do CFO/2027 da PMMG, por exemplo, são até 30 dias antes do teste, declarando o candidato apto para todas as provas.</li>
+<li><b>Use o modelo do edital.</b> Quando o edital traz um modelo próprio, leve-o impresso para a consulta.</li>
+<li><b>Agende com antecedência.</b> Assim sobra tempo se o médico pedir algum exame a mais.</li>
+</ul>
+<h2>2. Treino: menos volume, mesma intensidade</h2>
+<p>Na reta final, o objetivo é chegar descansado sem perder o condicionamento. Uma meta-análise com atletas mostrou que o melhor resultado veio de cerca de duas semanas de redução do volume de treino, entre 41% e 60%, mantendo a intensidade<sup><a href="#f1">1</a></sup>.</p>
+<ul>
+<li>Treine menos tempo, mas mantenha alguns estímulos no ritmo da prova.</li>
+<li>Faça um simulado completo, na ordem das provas do edital, cerca de uma semana antes, e não na véspera.</li>
+<li>Não comece exercício novo nem aumente carga nesta fase.</li>
+<li>Deixe os dois últimos dias para treinos leves ou descanso.</li>
+</ul>
+<h2>3. Sono, alimentação e hidratação</h2>
+<ul>
+<li>Mantenha horários regulares de sono, principalmente nas três últimas noites.</li>
+<li>Coma o que você já está acostumado. O dia do teste não é dia de experimentar suplemento, pré-treino ou alimento novo.</li>
+<li>Beba água ao longo dos dias anteriores, sem exagerar na véspera.</li>
+</ul>
+<h2>4. Dor ou sintoma: não esconda</h2>
+<p>Dor no peito, falta de ar fora do normal, tontura, palpitação ou uma dor muscular que não passa são motivo para procurar avaliação médica antes do teste. Treinar escondendo um sintoma coloca a saúde e a prova em risco.</p>
+<h2>5. O dia do teste</h2>
+<ul>
+<li>Separe documentos, atestado e roupa exigidos pelo edital na noite anterior.</li>
+<li>Use tênis e roupas que você já usou no treino.</li>
+<li>Chegue cedo para não começar o aquecimento com pressa.</li>
+<li>Faça o mesmo aquecimento que você usou nos simulados.</li>
+</ul>
+<h2>6. Nada de substância proibida</h2>
+<p>Editais como o da PMMG preveem exame antidoping por sorteio, e resultado positivo elimina. Use apenas medicamentos prescritos e, se usar algum, leve a receita.</p>
+<h2>Quem escreveu</h2>
+<p>André Canuto é Profissional de Educação Física (CREF 063968-G/MG) e 2º Sargento da Polícia Militar de Minas Gerais, há quase 25 anos na corporação. Conduz na MedFit a avaliação física e o treinamento para TAF.</p>
+<p><i>Atualizado em dezembro de 2026.</i></p>
+<div class="refs"><b>Referências</b><ol>
+<li id="f1">Bosquet L. et al. Effects of tapering on performance: a meta-analysis. <i>Med Sci Sports Exerc</i>, 2007. <a href="https://pubmed.ncbi.nlm.nih.gov/17762369/" target="_blank" rel="noopener">PubMed</a></li>
+</ol></div>
+"""),
  dict(key="artigo-vo2max", slug="o-que-e-vo2max", color="var(--z4)",
   title="O que é VO₂máx e para que serve",
   desc="VO₂máx é a maior quantidade de oxigênio que o corpo consegue usar durante o exercício. Veja como ele é medido e como os resultados orientam o treino.",
@@ -236,7 +338,7 @@ ARTS = [
 """),
 ]
 BY = {a["key"]: a for a in ARTS}
-SEO = {"artigo-atestado-taf": "Atestado Médico para TAF: Quando Tirar", "artigo-composicao": "Composição Corporal no Emagrecimento", "artigo-retorno": "Retorno ao Esporte Após Lesão: Testes", "artigo-ergometrico": "Teste Ergométrico ou Teste de VO₂máx?", "artigo-assimetria": "Assimetria de Força entre as Pernas"}
+SEO = {"artigo-taf-pmmg": "TAF da PMMG: Índices, Pontuação e o que Elimina", "artigo-taf-checklist": "Convocado para o TAF? Checklist dos 15 Dias", "artigo-atestado-taf": "Atestado Médico para TAF: Quando Tirar", "artigo-composicao": "Composição Corporal no Emagrecimento", "artigo-retorno": "Retorno ao Esporte Após Lesão: Testes", "artigo-ergometrico": "Teste Ergométrico ou Teste de VO₂máx?", "artigo-assimetria": "Assimetria de Força entre as Pernas"}
 
 CSS = """<style>
 .ah .hx{font-size:clamp(34px,8.6vw,60px)}
@@ -300,7 +402,7 @@ def article(a):
       <nav class="crumb" aria-label="Você está em" style="position:static;padding:0"><a href="/">Início</a><span>›</span><a href="/artigos/">Artigos</a><span>›</span><span>{a['title']}</span></nav>
       <h1 class="hx">{a['title']}</h1>
       <p class="lead">{a['lead']}</p>
-      <div class="by"><img src="/midia/img/andre-retrato.jpg" alt="André Canuto"><span><b>Por {AUTHOR[0]}</b>{AUTHOR[1]}</span></div>
+      <div class="by"><img src="/midia/img/andre-retrato.jpg" alt="André Canuto"><span><b>Por {AUTHOR[0]}</b>{a.get("author", AUTHOR[1])}</span></div>
     </div>
   </div>
   <div class="sband"></div>
@@ -325,7 +427,7 @@ def index():
   </div>
   <div class="sband"></div>
 </header>
-<section class="bk"><div class="wrap"><div class="arl">{''.join(card(a,i=n) for n,a in enumerate([BY[k] for k in ['artigo-retorno','artigo-composicao','artigo-assimetria','artigo-ergometrico','artigo-atestado-taf','artigo-treino','artigo-vo2max','artigo-zonas','artigo-bioimpedancia']]))}</div></div></section>
+<section class="bk"><div class="wrap"><div class="arl">{''.join(card(a,i=n) for n,a in enumerate([BY[k] for k in ['artigo-taf-pmmg','artigo-taf-checklist','artigo-retorno','artigo-composicao','artigo-assimetria','artigo-ergometrico','artigo-atestado-taf','artigo-treino','artigo-vo2max','artigo-zonas','artigo-bioimpedancia']]))}</div></div></section>
 """ + dark([("/avaliacao/", "Avaliações", "#1D9E75"), ("/vo2/", "Teste de VO₂máx", "#E09A2E"), ("/sobre-a-medfit/", "Quem somos", "#14724F")]) + TAIL
     return h
 

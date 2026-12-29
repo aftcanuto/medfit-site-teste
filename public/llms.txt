@@ -4,7 +4,7 @@
 
 > Consultório em Belo Horizonte (Pampulha) que une medicina e fisiologia do exercício. Atendimento todos os dias, das 7h às 22h, e nos feriados, das 7h às 13h, sempre com agendamento (fechado no Natal e no Ano Novo). Av. Antônio Abrahão Caram, 620, sala 203, Pampulha, Belo Horizonte, MG. WhatsApp (31) 99599-5428.
 
-Responsável técnica: Dra. Denise Nunes Lacerda, médica, CRM-MG 109474. Profissional de Educação Física: André Canuto, pós-graduando em Fisiologia do Exercício, antropometrista ISAK nível 1, CREF 063968-G/MG (Instagram @canuto.saude).
+Responsável técnica: Dra. Denise Nunes Lacerda, médica, CRM-MG 109474. Profissional de Educação Física: André Canuto, antropometrista ISAK nível 1, CREF 063968-G/MG (Instagram @canuto.saude).
 
 ## Serviços
 - [Medicina](https://www.medfit.med.br/medicina/): consulta médica com foco em saúde metabólica e hormonal, emagrecimento, avaliação médica para a prática esportiva e atestado de aptidão física para TAF, com eletrocardiograma (ECG) na consulta.
@@ -30,3 +30,5 @@ Responsável técnica: Dra. Denise Nunes Lacerda, médica, CRM-MG 109474. Profis
 - [Quem somos](https://www.medfit.med.br/sobre-a-medfit/)
 - [Contato e agendamento](https://www.medfit.med.br/contato/)
 - [Política de agendamento](https://www.medfit.med.br/politica/)
+- [TAF da PMMG: índices, pontuação e o que elimina](https://www.medfit.med.br/artigos/taf-pmmg-indices/): tabela de índices mínimos e máximos do TCF (abdominal remador, barra fixa, corrida de 2.400 m e PAFPM), ritmo da corrida e o que elimina, pelo Edital DRH/CRS nº 11/2026; escrito por André Canuto, CREF 063968-G/MG, 2º Sargento da PMMG.
+- [Convocado para o TAF? Checklist dos últimos 15 dias](https://www.medfit.med.br/artigos/convocado-para-o-taf/): prazo do atestado, redução do volume de treino na reta final, sono, alimentação e o dia do teste.
