@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { RedesignPage, pageMetadata } from "@/redesign/site";
 
 // Os serviços vêm da Vitrine do sistema Diagnóstico Fisiometabólico
-// (avaliacao.medfit.med.br/produtos/vitrine), pela função pública vitrine_publica.
+// (avaliacao.medfit.med.br/produtos/vitrine), pela função pública vitrine_publica_v2.
 // A página é refeita a cada 10 minutos: o que for alterado na Vitrine aparece aqui
 // sem publicar o site de novo. O agendamento e o pagamento continuam na Vitrine.
 export const revalidate = 600;
@@ -57,7 +57,7 @@ function duracao(min: number | null) {
 
 async function vitrine(): Promise<Item[] | null> {
   try {
-    const r = await fetch(`${SUPABASE_URL}/rest/v1/rpc/vitrine_publica`, {
+    const r = await fetch(`${SUPABASE_URL}/rest/v1/rpc/vitrine_publica_v2`, {
       method: "POST",
       headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}`, "Content-Type": "application/json" },
       body: JSON.stringify({ p_clinica: CLINICA_ID }),
