@@ -69,22 +69,17 @@ async function vitrine(): Promise<Item[] | null> {
   }
 }
 
-const MAX_ITENS = 6;
-
 function card(p: Item) {
-  const itens = (p.itens_inclusos ?? []).filter(Boolean);
-  const vis = itens.slice(0, MAX_ITENS);
-  const resto = itens.length - vis.length;
   const pos = `${p.imagem_posicao_x ?? 50}% ${p.imagem_posicao_y ?? 50}%`;
   const href = `${VITRINE}?vista=todos#produto-${p.id}`;
   const dur = duracao(p.duracao_minutos);
-  return `<article class="lp${p.destaque ? " fx" : ""}">
-${p.imagem_url ? `<div class="im"><img src="${esc(p.imagem_url)}" alt="${esc(p.nome)}" loading="lazy" style="object-position:${pos}"></div>` : ""}
-<div class="bd">${p.selo ? `<span class="tag">${esc(p.selo)}</span>` : ""}
-<h2>${esc(p.nome)}</h2>${p.subtitulo ? `<p>${esc(p.subtitulo)}</p>` : ""}
-${vis.length ? `<ul>${vis.map((i) => `<li>${esc(i)}</li>`).join("")}${resto > 0 ? `<li class="mais">e mais ${resto} ${resto === 1 ? "item" : "itens"}</li>` : ""}</ul>` : ""}
-<div class="ft"><div class="pr"><b>${preco(p)}</b><small>${esc(dur)}</small></div>
-<a class="btn" href="${esc(href)}" target="_blank" rel="noopener">Agendar <span>→</span></a></div></div></article>`;
+  const img = p.imagem_url
+    ? `<img src="${esc(p.imagem_url)}" alt="${esc(p.nome)}" loading="lazy" style="object-position:${pos}">`
+    : `<span class="ph">MedFit</span>`;
+  return `<a class="lp" href="${esc(href)}" target="_blank" rel="noopener"><div class="im">${img}</div>
+<div class="bd"><span class="tag">${esc(p.selo || (p.tipo_comercial === "combo" ? "Pacote" : "Serviço"))}</span>
+<h2>${esc(p.nome)}</h2><p>${esc(p.subtitulo || "")}</p>
+<div class="ft"><b>${preco(p)}</b><small>${esc(dur)}</small><em><i>Ver e agendar </i>→</em></div></div></a>`;
 }
 
 function secao(titulo: string, itens: Item[]) {
