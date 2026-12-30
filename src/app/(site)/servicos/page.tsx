@@ -29,6 +29,7 @@ type Item = {
   imagem_url: string | null;
   imagem_posicao_x: number | null;
   imagem_posicao_y: number | null;
+  imagem_zoom?: number | null;
   itens_inclusos: string[] | null;
   duracao_minutos: number | null;
   preco: number | string | null;
@@ -73,9 +74,15 @@ function card(p: Item) {
   const pos = `${p.imagem_posicao_x ?? 50}% ${p.imagem_posicao_y ?? 50}%`;
   const href = `${VITRINE}?vista=todos#produto-${p.id}`;
   const dur = duracao(p.duracao_minutos);
-  const img = p.imagem_url
-    ? `<img src="${esc(p.imagem_url)}" alt="${esc(p.nome)}" loading="lazy" style="object-position:${pos}">`
-    : `<span class="ph">MedFit</span>`;
+  // Mesmo enquadramento da Vitrine: ponto de foco (X/Y) e zoom.
+  // Zoom abaixo de 100% mostra a foto inteira sobre um fundo desfocado dela mesma.
+  const zoom = Math.min(180, Math.max(60, Number(p.imagem_zoom) || 100));
+  const src = p.imagem_url ? esc(p.imagem_url) : "";
+  const img = !p.imagem_url
+    ? `<span class="ph">MedFit</span>`
+    : zoom < 100
+      ? `<img class="bg" src="${src}" alt="" aria-hidden="true" loading="lazy"><img class="ct" src="${src}" alt="${esc(p.nome)}" loading="lazy" style="object-position:${pos}">`
+      : `<img src="${src}" alt="${esc(p.nome)}" loading="lazy" style="object-position:${pos};transform:scale(${zoom / 100});transform-origin:${pos}">`;
   return `<a class="lp" href="${esc(href)}" target="_blank" rel="noopener"><div class="im">${img}</div>
 <div class="bd"><span class="tag">${esc(p.selo || (p.tipo_comercial === "combo" ? "Pacote" : "Serviço"))}</span>
 <h2>${esc(p.nome)}</h2><p>${esc(p.subtitulo || "")}</p>
