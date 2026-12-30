@@ -430,6 +430,10 @@
         "Para confirmar que a pessoa pode praticar exercício ou fazer um teste físico com segurança. Ele é pedido por academias, clubes, escolinhas esportivas, provas e concursos com teste físico."
       ],
       [
+        "Atestado de aptidão física, atestado para atividade física e atestado para prática esportiva são a mesma coisa?",
+        "Sim. Academias, clubes, escolinhas, provas e concursos usam nomes diferentes para o mesmo documento: atestado de aptidão física, atestado médico para atividade física, atestado para prática esportiva ou atestado para teste físico. Na consulta, ele é emitido com o nome e o modelo que o local pede."
+      ],
+      [
         "O atestado sai no mesmo dia?",
         "Sim. A consulta inclui o eletrocardiograma (ECG), e o atestado é emitido no mesmo dia, quando a avaliação confirma a aptidão."
       ],
@@ -482,5 +486,11 @@
     "faq": [],
     "article": true,
     "parent": "artigos"
+  },
+  "politica": {
+    "route": "/politica/",
+    "title": "Política de Agendamento e Cancelamento",
+    "description": "Regras da MedFit para reserva de horário, cancelamento, remarcação e devolução de valores de consultas e avaliações.",
+    "faq": []
   }
 }

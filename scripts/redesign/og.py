@@ -18,6 +18,7 @@ P = {
  "sobre": ("equipe.jpg", "Medicina e fisiologia", "do exercício juntas.", "Dra. Denise Lacerda e André Canuto"),
  "contato": ("sala2.jpg", "Fale com", "a MedFit.", "Todos os dias, somente com agendamento"),
  "atestado": ("atestado-ecg.jpg", "Atestado com ECG,", "no mesmo dia.", "Esporte, academia, clubes, escolinhas e TAF"),
+ "politica": ("sala2.jpg", "Política de", "agendamento.", "Reserva, cancelamento e remarcação"),
  "artigos": ("andre-avaliacao.jpg", "Artigos", "MedFit.", "Avaliação física, fisiologia e treino"),
  "artigo-vo2max": ("vo2.jpg", "O que é VO₂máx", "e para que serve.", "Artigo · MedFit"),
  "artigo-treino": ("adipometro.jpg", "Treinar a partir", "da avaliação.", "Artigo · MedFit"),
