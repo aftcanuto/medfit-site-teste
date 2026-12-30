@@ -12,12 +12,98 @@ WA = "https://wa.me/5531995995428?text=Ol%C3%A1%21%20Vim%20pelos%20artigos%20do%
 AUTHOR = ("André Canuto", "Profissional de Educação Física · CREF 063968-G/MG · Antropometrista ISAK nível 1")
 
 ARTS = [
+ dict(key="artigo-taf-mg", slug="taf-minas-gerais", color="var(--z3)",
+  author="Profissional de Educação Física · CREF 063968-G/MG · 2º Sargento da PMMG",
+  title="TAF em Minas Gerais: PMMG, Bombeiros, Polícia Penal e Polícia Civil",
+  desc="Compare as provas e os índices mínimos do teste físico da PMMG, do Corpo de Bombeiros, da Polícia Penal e da Polícia Civil de Minas Gerais, pelos editais mais recentes.",
+  lead="As provas e os índices mínimos dos quatro principais concursos de segurança pública de Minas, lado a lado.",
+  cta=("/taf/", "Treinamento e atestado para TAF"), extra=("/atestado-medico/", "Atestado com ECG no mesmo dia"), rel=["artigo-taf-pmmg", "artigo-taf-checklist"],
+  body="""
+<p>Os quatro principais concursos de segurança pública de Minas Gerais cobram testes físicos diferentes. A Polícia Militar e os Bombeiros medem a corrida pelo tempo nos 2.400 metros. A Polícia Penal e a Polícia Civil medem a distância percorrida em 12 minutos. Só os Bombeiros têm natação, e só a Polícia Civil não tem barra fixa. Em todos, o teste é eliminatório: ficar abaixo do mínimo em uma prova tira o candidato do concurso.</p>
+<p>As tabelas usam o edital mais recente de cada corporação. Índices e provas mudam de um edital para outro: confira sempre o edital do seu concurso.</p>
+<h2>Quais provas cada concurso cobra</h2>
+<div class="tbw"><table>
+<thead><tr><th>Concurso</th><th>Provas</th><th>Para passar</th></tr></thead>
+<tbody>
+<tr><td><b>PMMG</b><br>CFO/2027</td><td>Abdominal remador, barra fixa, corrida de 2.400 m e PAFPM</td><td>60% em cada prova</td></tr>
+<tr><td><b>Bombeiros (CBMMG)</b><br>Soldado 2027</td><td>Corrida de 2.400 m, abdominal, barra fixa, shuttle run e natação de 50 m</td><td>60% em cada prova</td></tr>
+<tr><td><b>Polícia Penal</b><br>2025</td><td>Barra fixa, abdominal, impulsão horizontal, flexão de braço no solo e corrida de 12 minutos</td><td>Índice mínimo em cada prova</td></tr>
+<tr><td><b>Polícia Civil (PCMG)</b><br>Investigador 2024</td><td>Flexão de braço no solo, corrida de 50 m, impulsão horizontal e corrida de 12 minutos</td><td>Mínimo em cada prova e 60 dos 100 pontos no total</td></tr>
+</tbody></table></div>
+<h2>Corrida e barra: os índices mínimos</h2>
+<p>Corrida e barra são as provas que mais pesam na preparação. Estes são os mínimos para não ser eliminado:</p>
+<h3>Corrida</h3>
+<div class="tbw"><table>
+<thead><tr><th>Concurso</th><th>Masculino</th><th>Feminino</th></tr></thead>
+<tbody>
+<tr><td><b>PMMG</b></td><td>2.400 m em até 13min00</td><td>2.400 m em até 15min00</td></tr>
+<tr><td><b>Bombeiros</b></td><td>2.400 m em até 12min45</td><td>2.400 m em até 16min26</td></tr>
+<tr><td><b>Polícia Penal</b></td><td>2.300 m em 12 minutos</td><td>2.000 m em 12 minutos</td></tr>
+<tr><td><b>Polícia Civil</b></td><td>1.401 m em 12 minutos</td><td>1.301 m em 12 minutos</td></tr>
+</tbody></table></div>
+<h3>Barra fixa</h3>
+<div class="tbw"><table>
+<thead><tr><th>Concurso</th><th>Masculino</th><th>Feminino</th></tr></thead>
+<tbody>
+<tr><td><b>PMMG</b></td><td>2 repetições</td><td>6 segundos</td></tr>
+<tr><td><b>Bombeiros</b></td><td>3 repetições</td><td>1 segundo</td></tr>
+<tr><td><b>Polícia Penal</b></td><td>3 repetições</td><td>10 segundos</td></tr>
+<tr><td><b>Polícia Civil</b></td><td colspan="2">Não tem barra fixa</td></tr>
+</tbody></table></div>
+<p>Na barra, os homens fazem flexão dinâmica, contando repetições, e as mulheres fazem flexão estática, contando o tempo suspensas.</p>
+<h2>Os demais índices de cada concurso</h2>
+<h3>PMMG (Edital DRH/CRS nº 11/2026, CFO/2027)</h3>
+<ul>
+<li>Abdominal remador: 15 repetições em 30 segundos, para homens e mulheres.</li>
+<li>PAFPM: percurso em até 2min45, para homens e mulheres.</li>
+</ul>
+<p>A tabela completa de pontos está no nosso <a href="/artigos/taf-pmmg-indices/">guia do TAF da PMMG</a>.</p>
+<h3>Bombeiros (Edital CBMMG nº 10/2026, Soldado 2027)<sup><a href="#f2">2</a></sup></h3>
+<ul>
+<li>Abdominal em 60 segundos: 40 repetições (masc.) e 32 (fem.).</li>
+<li>Shuttle run: até 10s84 (masc.) e 12s22 (fem.).</li>
+<li>Natação de 50 m: até 58 segundos (masc.) e 1min10 (fem.).</li>
+</ul>
+<h3>Polícia Penal (Edital SEJUSP nº 01/2025)<sup><a href="#f3">3</a></sup></h3>
+<ul>
+<li>Abdominal em 1 minuto: 31 repetições (masc.) e 25 (fem.).</li>
+<li>Impulsão horizontal: 1,86 m (masc.) e 1,46 m (fem.).</li>
+<li>Flexão de braço no solo: 16 repetições (masc.) e 12 (fem.).</li>
+</ul>
+<h3>Polícia Civil (Edital nº 04/2024, Investigador de Polícia I)<sup><a href="#f4">4</a></sup></h3>
+<ul>
+<li>Flexão de braço em 60 segundos: 16 repetições (masc., com apoio nos pés) e 9 (fem., com joelhos apoiados).</li>
+<li>Corrida de 50 m: até 10,3 segundos (masc.) e 11,9 (fem.).</li>
+<li>Impulsão horizontal: 1,65 m (masc.) e 1,25 m (fem.).</li>
+</ul>
+<p>Na Polícia Civil, atingir o mínimo de cada prova não basta. Cada prova vale até 25 pontos e é preciso somar pelo menos 60 pontos no total, bem acima da soma dos mínimos.</p>
+<h2>O que muda na preparação</h2>
+<ul>
+<li><b>Corrida por tempo ou por distância:</b> nos 2.400 m da PMMG e dos Bombeiros, o treino mira um ritmo para fechar a distância no tempo. Nos 12 minutos da Polícia Penal e da Polícia Civil, mira a maior distância possível. Em ambos, as zonas de um teste de VO₂máx deixam cada treino na intensidade certa.</li>
+<li><b>Barra fixa:</b> pesa na PMMG, nos Bombeiros e na Polícia Penal. Depende da força em relação ao peso do corpo.</li>
+<li><b>Potência e velocidade:</b> impulsão horizontal e corrida de 50 m, na Polícia Civil e na Polícia Penal, pedem treino de força e de explosão.</li>
+<li><b>Natação:</b> só nos Bombeiros, e precisa entrar no plano desde o início.</li>
+</ul>
+<p>Em todos os casos, o primeiro passo é saber em que prova está o risco. Na MedFit, a avaliação para TAF usa os testes do edital do seu concurso.</p>
+<h2>Atestado médico</h2>
+<p>Todos os quatro concursos exigem documento médico de aptidão para o teste físico. Na PMMG, nos Bombeiros e na Polícia Civil, ele deve ter sido emitido até 30 dias antes do teste. O prazo e o modelo mudam a cada edital: confira os do seu.</p>
+<h2>Quem escreveu</h2>
+<p>André Canuto é Profissional de Educação Física (CREF 063968-G/MG) e 2º Sargento da Polícia Militar de Minas Gerais, há quase 25 anos na corporação. Conduz na MedFit a avaliação física e o treinamento para TAF.</p>
+<p><i>Atualizado em dezembro de 2026.</i></p>
+<div class="refs"><b>Referências</b><ol>
+<li id="f1">Polícia Militar de Minas Gerais. Edital DRH/CRS nº 11/2026, CFO/2027. <a href="https://www.policiamilitar.mg.gov.br/site/crs" target="_blank" rel="noopener">Site do CRS</a></li>
+<li id="f2">Corpo de Bombeiros Militar de Minas Gerais. Edital CBMMG nº 10/2026, CFSd 2027, Anexo III. <a href="https://bombeiros.mg.gov.br/storage/files/303/EDITAL%2010%20de%202026_CFSD__2027.pdf" target="_blank" rel="noopener">Edital</a></li>
+<li id="f3">Secretaria de Estado de Justiça e Segurança Pública de Minas Gerais. Edital nº 01/2025, concurso para Policial Penal (Instituto AOCP).</li>
+<li id="f4">Polícia Civil de Minas Gerais. Edital nº 04/2024, Investigador de Polícia I (FGV), Anexo III. <a href="https://conhecimento.fgv.br/sites/default/files/concursos/investigador-de-policia-edital-retificado-1_0.pdf" target="_blank" rel="noopener">Edital</a></li>
+</ol></div>
+"""),
+
  dict(key="artigo-taf-pmmg", slug="taf-pmmg-indices", color="var(--z5)",
   author="Profissional de Educação Física · CREF 063968-G/MG · 2º Sargento da PMMG",
   title="TAF da PMMG: índices, pontuação e o que elimina",
   desc="O teste físico da PMMG tem abdominal remador, barra fixa, corrida de 2.400 m e a PAFPM. Veja os índices mínimos e máximos, a pontuação e o que elimina o candidato.",
   lead="Os índices do Teste de Capacitação Física da Polícia Militar de Minas Gerais, explicados por quem é da caserna.",
-  cta=("/taf/", "Treinamento e atestado para TAF"), extra=("/atestado-medico/", "Atestado com ECG no mesmo dia"), rel=["artigo-taf-checklist", "artigo-atestado-taf"],
+  cta=("/taf/", "Treinamento e atestado para TAF"), extra=("/atestado-medico/", "Atestado com ECG no mesmo dia"), rel=["artigo-taf-checklist", "artigo-taf-mg"],
   body="""
 <p>O teste físico da PMMG se chama Teste de Capacitação Física (TCF) e faz parte da Avaliação Física Militar (AFM). Ele tem quatro provas: abdominal remador, barra fixa, corrida de 2.400 metros e a Pista de Aptidão Física Policial Militar (PAFPM). É preciso atingir pelo menos 60% da pontuação em cada prova. Ficar abaixo do mínimo em qualquer uma delas elimina o candidato, mesmo que as outras tenham ido bem.</p>
 <p>Os números abaixo são do Edital DRH/CRS nº 11/2026, do concurso para o Curso de Formação de Oficiais de 2027 (CFO/2027)<sup><a href="#f1">1</a></sup>. O último edital de Soldado usou os mesmos índices mínimos. Índices e regras podem mudar de um edital para outro: confira sempre o edital do seu concurso.</p>
@@ -73,7 +159,7 @@ ARTS = [
   title="Convocado para o TAF? Checklist dos últimos 15 dias",
   desc="Atestado no prazo do edital, treino mais leve na reta final, sono, alimentação e o que levar no dia: o checklist para chegar ao TAF no seu melhor.",
   lead="O que fazer, e o que evitar, entre a convocação e o dia do teste físico.",
-  cta=("/taf/", "Treinamento e atestado para TAF"), extra=("/atestado-medico/", "Atestado com ECG no mesmo dia"), rel=["artigo-taf-pmmg", "artigo-atestado-taf"],
+  cta=("/taf/", "Treinamento e atestado para TAF"), extra=("/atestado-medico/", "Atestado com ECG no mesmo dia"), rel=["artigo-taf-pmmg", "artigo-taf-mg"],
   body="""
 <p>Nos últimos 15 dias antes do TAF, o que você ganha de condicionamento é pequeno. O que você pode perder é grande: um atestado fora do prazo, uma lesão na véspera ou chegar cansado ao teste. Este checklist ajuda a chegar no dia com tudo em ordem.</p>
 <h2>1. Atestado ou avaliação médica</h2>
@@ -338,7 +424,7 @@ ARTS = [
 """),
 ]
 BY = {a["key"]: a for a in ARTS}
-SEO = {"artigo-taf-pmmg": "TAF da PMMG: Índices, Pontuação e o que Elimina", "artigo-taf-checklist": "Convocado para o TAF? Checklist dos 15 Dias", "artigo-atestado-taf": "Atestado Médico para TAF: Quando Tirar", "artigo-composicao": "Composição Corporal no Emagrecimento", "artigo-retorno": "Retorno ao Esporte Após Lesão: Testes", "artigo-ergometrico": "Teste Ergométrico ou Teste de VO₂máx?", "artigo-assimetria": "Assimetria de Força entre as Pernas"}
+SEO = {"artigo-taf-mg": "TAF em MG: PMMG, Bombeiros, Polícia Penal e Civil", "artigo-taf-pmmg": "TAF da PMMG: Índices, Pontuação e o que Elimina", "artigo-taf-checklist": "Convocado para o TAF? Checklist dos 15 Dias", "artigo-atestado-taf": "Atestado Médico para TAF: Quando Tirar", "artigo-composicao": "Composição Corporal no Emagrecimento", "artigo-retorno": "Retorno ao Esporte Após Lesão: Testes", "artigo-ergometrico": "Teste Ergométrico ou Teste de VO₂máx?", "artigo-assimetria": "Assimetria de Força entre as Pernas"}
 
 CSS = """<style>
 .ah .hx{font-size:clamp(34px,8.6vw,60px)}
@@ -427,7 +513,7 @@ def index():
   </div>
   <div class="sband"></div>
 </header>
-<section class="bk"><div class="wrap"><div class="arl">{''.join(card(a,i=n) for n,a in enumerate([BY[k] for k in ['artigo-taf-pmmg','artigo-taf-checklist','artigo-retorno','artigo-composicao','artigo-assimetria','artigo-ergometrico','artigo-atestado-taf','artigo-treino','artigo-vo2max','artigo-zonas','artigo-bioimpedancia']]))}</div></div></section>
+<section class="bk"><div class="wrap"><div class="arl">{''.join(card(a,i=n) for n,a in enumerate([BY[k] for k in ['artigo-taf-mg','artigo-taf-pmmg','artigo-taf-checklist','artigo-retorno','artigo-composicao','artigo-assimetria','artigo-ergometrico','artigo-atestado-taf','artigo-treino','artigo-vo2max','artigo-zonas','artigo-bioimpedancia']]))}</div></div></section>
 """ + dark([("/avaliacao/", "Avaliações", "#1D9E75"), ("/vo2/", "Teste de VO₂máx", "#E09A2E"), ("/sobre-a-medfit/", "Quem somos", "#14724F")]) + TAIL
     return h
 

@@ -474,5 +474,13 @@
     "faq": [],
     "article": true,
     "parent": "artigos"
+  },
+  "artigo-taf-mg": {
+    "route": "/artigos/taf-minas-gerais/",
+    "title": "TAF em MG: PMMG, Bombeiros, Polícia Penal e Civil",
+    "description": "Compare as provas e os índices mínimos do teste físico da PMMG, do Corpo de Bombeiros, da Polícia Penal e da Polícia Civil de Minas Gerais, pelos editais mais recentes.",
+    "faq": [],
+    "article": true,
+    "parent": "artigos"
   }
 }

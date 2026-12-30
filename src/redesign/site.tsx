@@ -70,8 +70,8 @@ function articleSchema(key: PageKey) {
     mainEntityOfPage: abs(m.route),
     inLanguage: "pt-BR",
     image: abs(`/og/${key}.jpg`),
-    datePublished: key.startsWith("artigo-taf-") ? "2026-12-28" : "2026-12-22",
-    dateModified: key.startsWith("artigo-taf-") ? "2026-12-28" : "2026-12-22",
+    datePublished: key === "artigo-taf-mg" ? "2026-12-30" : key.startsWith("artigo-taf-") ? "2026-12-28" : "2026-12-22",
+    dateModified: key === "artigo-taf-mg" ? "2026-12-30" : key.startsWith("artigo-taf-") ? "2026-12-28" : "2026-12-22",
     author: { "@id": `${SITE.url}/#andre` },
     publisher: { "@id": ORG_ID },
   };

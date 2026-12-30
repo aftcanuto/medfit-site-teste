@@ -28,6 +28,7 @@ P = {
  "artigo-assimetria": ("andre-avaliacao.jpg", "Assimetria de força", "entre as pernas.", "Artigo · MedFit"),
  "artigo-composicao": ("adipometro.jpg", "Composição corporal", "no emagrecimento.", "Artigo · MedFit"),
  "artigo-retorno": ("andre-avaliacao.jpg", "Retorno ao esporte", "depois de lesão.", "Artigo · MedFit"),
+ "artigo-taf-mg": ("taf-wells.jpg", "TAF em Minas:", "4 concursos comparados.", "Artigo · MedFit"),
  "artigo-taf-pmmg": ("taf-wells.jpg", "TAF da PMMG:", "índices e pontuação.", "Artigo · MedFit"),
  "artigo-taf-checklist": ("taf-wells.jpg", "Convocado para o TAF?", "Checklist final.", "Artigo · MedFit"),
 }
