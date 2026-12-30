@@ -89,7 +89,6 @@ ARTS = [
 <p>Todos os quatro concursos exigem documento médico de aptidão para o teste físico. Na PMMG, nos Bombeiros e na Polícia Civil, ele deve ter sido emitido até 30 dias antes do teste. O prazo e o modelo mudam a cada edital: confira os do seu.</p>
 <h2>Quem escreveu</h2>
 <p>André Canuto é Profissional de Educação Física (CREF 063968-G/MG) e 2º Sargento da Polícia Militar de Minas Gerais, há quase 25 anos na corporação. Conduz na MedFit a avaliação física e o treinamento para TAF.</p>
-<p><i>Atualizado em dezembro de 2026.</i></p>
 <div class="refs"><b>Referências</b><ol>
 <li id="f1">Polícia Militar de Minas Gerais. Edital DRH/CRS nº 11/2026, CFO/2027. <a href="https://www.policiamilitar.mg.gov.br/site/crs" target="_blank" rel="noopener">Site do CRS</a></li>
 <li id="f2">Corpo de Bombeiros Militar de Minas Gerais. Edital CBMMG nº 10/2026, CFSd 2027, Anexo III. <a href="https://bombeiros.mg.gov.br/storage/files/303/EDITAL%2010%20de%202026_CFSD__2027.pdf" target="_blank" rel="noopener">Edital</a></li>
@@ -148,7 +147,6 @@ ARTS = [
 <p>Na MedFit, o treinamento para o TAF começa com uma avaliação que usa os mesmos testes do edital. Assim você sabe em que prova está o risco e quantos pontos ainda pode ganhar.</p>
 <h2>Quem escreveu</h2>
 <p>André Canuto é Profissional de Educação Física (CREF 063968-G/MG) e 2º Sargento da Polícia Militar de Minas Gerais, há quase 25 anos na corporação. Conduz na MedFit a avaliação física e o treinamento para TAF.</p>
-<p><i>Atualizado em dezembro de 2026.</i></p>
 <div class="refs"><b>Referências</b><ol>
 <li id="f1">Polícia Militar de Minas Gerais, Centro de Recrutamento e Seleção. Edital DRH/CRS nº 11/2026, concurso para o CFO/2027, itens 7.16 a 7.24. <a href="https://www.policiamilitar.mg.gov.br/site/crs" target="_blank" rel="noopener">Site do CRS</a></li>
 <li id="f2">Polícia Militar de Minas Gerais. Resolução nº 5.360, de 9 de maio de 2024, que dispõe sobre a Avaliação Física Militar. Disponível no site do CRS.</li>
@@ -195,7 +193,6 @@ ARTS = [
 <p>Editais como o da PMMG preveem exame antidoping por sorteio, e resultado positivo elimina. Use apenas medicamentos prescritos e, se usar algum, leve a receita.</p>
 <h2>Quem escreveu</h2>
 <p>André Canuto é Profissional de Educação Física (CREF 063968-G/MG) e 2º Sargento da Polícia Militar de Minas Gerais, há quase 25 anos na corporação. Conduz na MedFit a avaliação física e o treinamento para TAF.</p>
-<p><i>Atualizado em dezembro de 2026.</i></p>
 <div class="refs"><b>Referências</b><ol>
 <li id="f1">Bosquet L. et al. Effects of tapering on performance: a meta-analysis. <i>Med Sci Sports Exerc</i>, 2007. <a href="https://pubmed.ncbi.nlm.nih.gov/17762369/" target="_blank" rel="noopener">PubMed</a></li>
 </ol></div>
@@ -424,6 +421,7 @@ ARTS = [
 """),
 ]
 BY = {a["key"]: a for a in ARTS}
+DATES = {"artigo-taf-mg": ("2026-12-30", "30 de dezembro de 2026"), "artigo-taf-pmmg": ("2026-12-28", "28 de dezembro de 2026"), "artigo-taf-checklist": ("2026-12-28", "28 de dezembro de 2026")}
 SEO = {"artigo-taf-mg": "TAF em MG: PMMG, Bombeiros, Polícia Penal e Civil", "artigo-taf-pmmg": "TAF da PMMG: Índices, Pontuação e o que Elimina", "artigo-taf-checklist": "Convocado para o TAF? Checklist dos 15 Dias", "artigo-atestado-taf": "Atestado Médico para TAF: Quando Tirar", "artigo-composicao": "Composição Corporal no Emagrecimento", "artigo-retorno": "Retorno ao Esporte Após Lesão: Testes", "artigo-ergometrico": "Teste Ergométrico ou Teste de VO₂máx?", "artigo-assimetria": "Assimetria de Força entre as Pernas"}
 
 CSS = """<style>
@@ -432,7 +430,7 @@ CSS = """<style>
 .ah{padding-bottom:34px}
 .by{display:flex;gap:12px;align-items:center;margin-top:18px;font-size:13.5px;color:var(--muted);line-height:1.4}
 .by img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:50% 30%;flex:none}
-.by b{display:block;color:var(--ink);font-size:15px}
+.by b{display:block;color:var(--ink);font-size:15px}.by .dt{display:block;font-size:12.5px;color:var(--soft,#7a857f);margin-top:2px}
 .art{max-width:760px;font-size:17.5px;line-height:1.72;color:#26312c}
 .art p{margin:0 0 18px}
 .art h2{font-family:"Playfair Display",serif;font-weight:800;font-size:clamp(25px,5.6vw,32px);line-height:1.15;color:var(--ink);margin:38px 0 12px;padding-left:14px;border-left:5px solid var(--ac)}
@@ -488,7 +486,7 @@ def article(a):
       <nav class="crumb" aria-label="Você está em" style="position:static;padding:0"><a href="/">Início</a><span>›</span><a href="/artigos/">Artigos</a><span>›</span><span>{a['title']}</span></nav>
       <h1 class="hx">{a['title']}</h1>
       <p class="lead">{a['lead']}</p>
-      <div class="by"><img src="/midia/img/andre-retrato.jpg" alt="André Canuto"><span><b>Por {AUTHOR[0]}</b>{a.get("author", AUTHOR[1])}</span></div>
+      <div class="by"><img src="/midia/img/andre-retrato.jpg" alt="André Canuto"><span><b>Por {AUTHOR[0]}</b>{a.get("author", AUTHOR[1])}<small class="dt">Atualizado em <time datetime="{DATES.get(a["key"], ("2026-12-22",))[0]}">{DATES.get(a["key"], ("2026-12-22","22 de dezembro de 2026"))[1]}</time></small></span></div>
     </div>
   </div>
   <div class="sband"></div>
