@@ -492,5 +492,11 @@
     "title": "Política de Agendamento e Cancelamento",
     "description": "Regras da MedFit para reserva de horário, cancelamento, remarcação e devolução de valores de consultas e avaliações.",
     "faq": []
+  },
+  "servicos": {
+    "route": "/servicos/",
+    "title": "Serviços e Pacotes",
+    "description": "Consultas, avaliações e pacotes da MedFit, na Pampulha, BH: veja o que cada serviço inclui e agende pelo WhatsApp.",
+    "faq": []
   }
 }

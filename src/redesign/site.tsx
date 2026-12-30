@@ -189,8 +189,9 @@ export function schemas(key: PageKey): object[] {
   return out;
 }
 
-export function RedesignPage({ name }: { name: PageKey }) {
-  const html = fs.readFileSync(path.join(process.cwd(), "src/redesign/pages", `${name}.html`), "utf8");
+export function RedesignPage({ name, replace }: { name: PageKey; replace?: Record<string, string> }) {
+  let html = fs.readFileSync(path.join(process.cwd(), "src/redesign/pages", `${name}.html`), "utf8");
+  for (const [k, v] of Object.entries(replace ?? {})) html = html.split(k).join(v);
   return (
     <>
       {schemas(name).map((s, i) => (
