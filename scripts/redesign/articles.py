@@ -15,7 +15,7 @@ ARTS = [
  dict(key="artigo-taf-mg", slug="taf-minas-gerais", color="var(--z3)",
   author="Profissional de Educação Física · CREF 063968-G/MG · 2º Sargento da PMMG",
   title="TAF em Minas Gerais: PMMG, Bombeiros, Polícia Penal e Polícia Civil",
-  desc="Compare as provas e os índices mínimos do teste físico da PMMG, do Corpo de Bombeiros, da Polícia Penal e da Polícia Civil de Minas Gerais, pelos editais mais recentes.",
+  desc="Provas e índices mínimos do TAF da PMMG, Bombeiros, Polícia Penal e Polícia Civil de Minas Gerais, lado a lado, pelos editais mais recentes.",
   lead="As provas e os índices mínimos dos quatro principais concursos de segurança pública de Minas, lado a lado.",
   cta=("/taf/", "Treinamento e atestado para TAF"), extra=("/atestado-medico/", "Atestado com ECG no mesmo dia"), rel=["artigo-taf-pmmg", "artigo-taf-checklist"],
   body="""
@@ -101,7 +101,7 @@ ARTS = [
  dict(key="artigo-taf-pmmg", slug="taf-pmmg-indices", color="var(--z5)",
   author="Profissional de Educação Física · CREF 063968-G/MG · 2º Sargento da PMMG",
   title="TAF da PMMG: índices, pontuação e o que elimina",
-  desc="O teste físico da PMMG tem abdominal remador, barra fixa, corrida de 2.400 m e a PAFPM. Veja os índices mínimos e máximos, a pontuação e o que elimina o candidato.",
+  desc="TAF da PMMG: abdominal remador, barra fixa, corrida de 2.400 m e PAFPM. Veja os índices mínimos e máximos, a pontuação e o que elimina.",
   lead="Os índices do Teste de Capacitação Física da Polícia Militar de Minas Gerais, explicados por quem é da caserna.",
   cta=("/taf/", "Treinamento e atestado para TAF"), extra=("/atestado-medico/", "Atestado com ECG no mesmo dia"), rel=["artigo-taf-checklist", "artigo-taf-mg"],
   body="""
